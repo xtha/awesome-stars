@@ -27,7 +27,7 @@
 - [Elixir (2)](#elixir)
 - [Erlang (5)](#erlang)
 - [Gherkin (1)](#gherkin)
-- [Go (1074)](#go)
+- [Go (1073)](#go)
 - [Go Template (26)](#go-template)
 - [Groovy (3)](#groovy)
 - [HCL (31)](#hcl)
@@ -64,7 +64,7 @@
 - [Racket (1)](#racket)
 - [Riot (1)](#riot)
 - [Ruby (64)](#ruby)
-- [Rust (94)](#rust)
+- [Rust (95)](#rust)
 - [SCSS (1)](#scss)
 - [SaltStack (5)](#saltstack)
 - [Scala (8)](#scala)
@@ -94,7 +94,7 @@
 ## Astro
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) | 🚨 Collection of Prometheus alerting rules | samber | 8287 |
+| 1 |  [awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) | 🚨 Collection of Prometheus alerting rules | samber | 8288 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -131,69 +131,69 @@
 ## C
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [r8152](https://github.com/bb-qq/r8152) | Synology DSM driver for Realtek RTL8152/RTL8153/RTL8156 based adapters | bb-qq | 3160 |
-| 2 |  [minisign](https://github.com/jedisct1/minisign) | A dead simple tool to sign files and verify digital signatures. | jedisct1 | 2984 |
-| 3 |  [chsrc](https://github.com/RubyMetric/chsrc) | chsrc 全平台通用换源工具与框架. Change Source everywhere for every software | RubyMetric | 6928 |
-| 4 |  [tmate](https://github.com/tmate-io/tmate) | Instant Terminal Sharing | tmate-io | 6140 |
+| 1 |  [r8152](https://github.com/bb-qq/r8152) | Synology DSM driver for Realtek RTL8152/RTL8153/RTL8156 based adapters | bb-qq | 3161 |
+| 2 |  [minisign](https://github.com/jedisct1/minisign) | A dead simple tool to sign files and verify digital signatures. | jedisct1 | 2990 |
+| 3 |  [chsrc](https://github.com/RubyMetric/chsrc) | chsrc 全平台通用换源工具与框架. Change Source everywhere for every software | RubyMetric | 6929 |
+| 4 |  [tmate](https://github.com/tmate-io/tmate) | Instant Terminal Sharing | tmate-io | 6141 |
 | 5 |  [GmSSL](https://github.com/guanzhi/GmSSL) | 支持国密SM2/SM3/SM4/SM9/SSL的密码工具箱 | guanzhi | 6195 |
 | 6 |  [zps](https://github.com/orhun/zps) | A small utility for listing and reaping zombie processes on GNU/Linux. | orhun | 220 |
 | 7 |  [nanomq](https://github.com/nanomq/nanomq) | An ultra-lightweight and blazing-fast Messaging  Bus/MQTT Broker for Edge &amp; SDV | nanomq | 2679 |
 | 8 |  [pglogical](https://github.com/2ndQuadrant/pglogical) | Logical Replication extension for PostgreSQL 17, 16, 15, 14, 13, 12, 11, 10, 9.6, 9.5, 9.4 (Postgres), providing much faster replication than Slony, Bucardo or Londiste, as well as cross-version upgrades. | 2ndQuadrant | 1243 |
-| 9 |  [endlessh](https://github.com/skeeto/endlessh) | SSH tarpit that slowly sends an endless banner | skeeto | 8606 |
-| 10 |  [hstr](https://github.com/dvorka/hstr) | Bash and Zsh shell history TUI suggest box - easily view, navigate, search and manage your command history. | dvorka | 4472 |
+| 9 |  [endlessh](https://github.com/skeeto/endlessh) | SSH tarpit that slowly sends an endless banner | skeeto | 8605 |
+| 10 |  [hstr](https://github.com/dvorka/hstr) | Bash and Zsh shell history TUI suggest box - easily view, navigate, search and manage your command history. | dvorka | 4473 |
 | 11 |  [sslh](https://github.com/yrutschle/sslh) | Applicative Protocol Multiplexer (e.g. share SSH and HTTPS on the same port) | yrutschle | 5134 |
 | 12 |  [SystemExplorer](https://github.com/zodiacon/SystemExplorer) | Windows System Explorer | zodiacon | 892 |
 | 13 |  [opengnb](https://github.com/opengnb/opengnb) | GNB is open source de-centralized SDVN to achieve layer3 network via p2p with the ultimate capability of NAT Traversal.GNB是一个开源的去中心化的具有极致内网穿透能力的通过P2P进行三层网络交换的SDVN。 | opengnb | 1210 |
 | 14 |  [n2n](https://github.com/happynlab/n2n) | Peer-to-peer VPN | happynlab | 3 |
-| 15 |  [dropbear](https://github.com/mkj/dropbear) | Dropbear SSH | mkj | 2517 |
+| 15 |  [dropbear](https://github.com/mkj/dropbear) | Dropbear SSH | mkj | 2518 |
 | 16 |  [softflowd](https://github.com/irino/softflowd) | softflowd:  A flow-based network traffic analyser capable of Cisco NetFlow data export software. | irino | 221 |
-| 17 |  [jo](https://github.com/jpmens/jo) | JSON output from a shell | jpmens | 4874 |
-| 18 |  [seafile](https://github.com/haiwen/seafile) | Beyond file syncing and sharing, a new way to organize your files with extensible file properties and flexible views | haiwen | 15534 |
+| 17 |  [jo](https://github.com/jpmens/jo) | JSON output from a shell | jpmens | 4872 |
+| 18 |  [seafile](https://github.com/haiwen/seafile) | Beyond file syncing and sharing, a new way to organize your files with extensible file properties and flexible views | haiwen | 15536 |
 | 19 |  [unarr](https://github.com/selmf/unarr) | A decompression library for rar, tar, zip and 7z archives | selmf | 93 |
 | 20 |  [tini](https://github.com/krallin/tini) | A tiny but valid `init` for containers | krallin | 11332 |
-| 21 |  [WindTerm](https://github.com/kingToolbox/WindTerm) | A professional cross-platform SSH/Sftp/Shell/Telnet/Tmux/Serial terminal. | kingToolbox | 32856 |
-| 22 |  [istoreos](https://github.com/istoreos/istoreos) | 提供一个人人会用的的路由、NAS系统 （目前活跃的分支是 istoreos-24.10，main或master分支不维护请勿使用） | istoreos | 8375 |
+| 21 |  [WindTerm](https://github.com/kingToolbox/WindTerm) | A professional cross-platform SSH/Sftp/Shell/Telnet/Tmux/Serial terminal. | kingToolbox | 32861 |
+| 22 |  [istoreos](https://github.com/istoreos/istoreos) | 提供一个人人会用的的路由、NAS系统 （目前活跃的分支是 istoreos-24.10，main或master分支不维护请勿使用） | istoreos | 8378 |
 | 23 |  [ServerStatus-Toyo](https://github.com/ToyoDAdoubi/ServerStatus-Toyo) | 云探针、多服务器探针、云监控、多服务器云监控，演示： | ToyoDAdoubi | 365 |
 | 24 |  [awesome-nginx](https://github.com/agile6v/awesome-nginx) | A curated list of awesome Nginx distributions, 3rd party modules, Active developers, etc. :octocat: | agile6v | 1303 |
 | 25 |  [kcat](https://github.com/edenhill/kcat) | Generic command line non-JVM Apache Kafka producer and consumer | edenhill | 5790 |
 | 26 |  [exfat](https://github.com/relan/exfat) | Free exFAT file system implementation | relan | 891 |
 | 27 |  [go-sshtunnel](https://github.com/dueckminor/go-sshtunnel) |  | dueckminor | 6 |
 | 28 |  [lean-lede](https://github.com/immortalwrt-collections/lean-lede) | Mirror of Lean&#39;s OpenWrt Source | immortalwrt-collections | 129 |
-| 29 |  [lmbench](https://github.com/intel/lmbench) |  | intel | 389 |
+| 29 |  [lmbench](https://github.com/intel/lmbench) |  | intel | 390 |
 | 30 |  [rinetd](https://github.com/boutell/rinetd) | ARCHIVED: rinetd: a user-mode TCP port redirection server. You should use Sam Hocevar&#39;s version (see website link). | boutell | 196 |
-| 31 |  [ngrep](https://github.com/jpr5/ngrep) | ngrep is like GNU grep applied to the network layer. It&#39;s a PCAP-based tool that allows you to specify an extended regular or hexadecimal expression to match against data payloads of packets. It understands many kinds of protocols, including IPv4/6, TCP, UDP, ICMPv4/6, IGMP and Raw, across a wide variety of interface types, and understands BPF filter logic in the same fashion as more common packet sniffing tools, such as tcpdump and snoop. | jpr5 | 1028 |
+| 31 |  [ngrep](https://github.com/jpr5/ngrep) | ngrep is like GNU grep applied to the network layer. It&#39;s a PCAP-based tool that allows you to specify an extended regular or hexadecimal expression to match against data payloads of packets. It understands many kinds of protocols, including IPv4/6, TCP, UDP, ICMPv4/6, IGMP and Raw, across a wide variety of interface types, and understands BPF filter logic in the same fashion as more common packet sniffing tools, such as tcpdump and snoop. | jpr5 | 1029 |
 | 32 |  [openwrt](https://github.com/openwrt-mirror/openwrt) | Mirror of the OpenWRT repository | openwrt-mirror | 529 |
-| 33 |  [tmux](https://github.com/tmux/tmux) | tmux source code | tmux | 50967 |
-| 34 |  [rufus](https://github.com/pbatard/rufus) | The Reliable USB Formatting Utility | pbatard | 38655 |
+| 33 |  [tmux](https://github.com/tmux/tmux) | tmux source code | tmux | 50958 |
+| 34 |  [rufus](https://github.com/pbatard/rufus) | The Reliable USB Formatting Utility | pbatard | 38670 |
 | 35 |  [naxsi](https://github.com/nbs-system/naxsi) | NAXSI is an open-source, high performance, low rules maintenance WAF for NGINX | nbs-system | 4787 |
 | 36 |  [nsd](https://github.com/NLnetLabs/nsd) | The NLnet Labs Name Server Daemon (NSD) is an authoritative, RFC compliant DNS nameserver. | NLnetLabs | 580 |
-| 37 |  [unbound](https://github.com/NLnetLabs/unbound) | Unbound is a validating, recursive, and caching DNS resolver. | NLnetLabs | 5146 |
-| 38 |  [Ventoy](https://github.com/ventoy/Ventoy) | A new bootable USB solution. | ventoy | 81782 |
+| 37 |  [unbound](https://github.com/NLnetLabs/unbound) | Unbound is a validating, recursive, and caching DNS resolver. | NLnetLabs | 5152 |
+| 38 |  [Ventoy](https://github.com/ventoy/Ventoy) | A new bootable USB solution. | ventoy | 81828 |
 | 39 |  [envchain](https://github.com/sorah/envchain) | Environment variables meet macOS Keychain and gnome-keyring &amp;lt;3 | sorah | 1347 |
-| 40 |  [htop](https://github.com/htop-dev/htop) | htop - an interactive process viewer | htop-dev | 8509 |
+| 40 |  [htop](https://github.com/htop-dev/htop) | htop - an interactive process viewer | htop-dev | 8510 |
 | 41 |  [micro-config-drive](https://github.com/clearlinux/micro-config-drive) | An alternative and small cloud-init implementation in C | clearlinux | 48 |
 | 42 |  [OpenWAF](https://github.com/titansec/OpenWAF) | Web security protection system based on openresty | titansec | 777 |
 | 43 |  [hihttps](https://github.com/qq4108863/hihttps) | hihttps是一款完整源码的高性能web应用防火墙，既支持传统WAF的所有功能如SQL注入、XSS、恶意漏洞扫描、密码暴力破解、CC、DDOS等ModSecurity正则规则，又支持无监督机器学习，自主对抗未知攻击。 | qq4108863 | 571 |
 | 44 |  [shellinabox](https://github.com/shellinabox/shellinabox) | Official-ish Fork of Shell In A Box | shellinabox | 3084 |
-| 45 |  [coturn](https://github.com/coturn/coturn) | coturn TURN server project | coturn | 14619 |
-| 46 |  [ttyd](https://github.com/tsl0922/ttyd) | Share your terminal over the web | tsl0922 | 12727 |
+| 45 |  [coturn](https://github.com/coturn/coturn) | coturn TURN server project | coturn | 14621 |
+| 46 |  [ttyd](https://github.com/tsl0922/ttyd) | Share your terminal over the web | tsl0922 | 12730 |
 | 47 |  [httperf](https://github.com/httperf/httperf) | The httperf HTTP load generator | httperf | 1016 |
 | 48 |  [siege](https://github.com/JoeDog/siege) | Siege is an http load tester and benchmarking utility | JoeDog | 6215 |
 | 49 |  [gluster-block](https://github.com/gluster/gluster-block) | A framework for gluster block storage | gluster | 74 |
-| 50 |  [goaccess](https://github.com/allinurl/goaccess) | GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or through your browser. | allinurl | 21205 |
-| 51 |  [tinc](https://github.com/gsliepen/tinc) | a VPN daemon | gsliepen | 2272 |
+| 50 |  [goaccess](https://github.com/allinurl/goaccess) | GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or through your browser. | allinurl | 21206 |
+| 51 |  [tinc](https://github.com/gsliepen/tinc) | a VPN daemon | gsliepen | 2273 |
 | 52 |  [wireguard-tools](https://github.com/WireGuard/wireguard-tools) | Mirror only. Official repository is at https://git.zx2c4.com/wireguard-tools | WireGuard | 756 |
 | 53 |  [libneo4j-client](https://github.com/cleishm/libneo4j-client) | neo4j-client -- Neo4j Command Line Interface (CLI) | cleishm | 160 |
-| 54 |  [ossec-hids](https://github.com/ossec/ossec-hids) | OSSEC is an Open Source Host-based Intrusion Detection System that performs log analysis, file integrity checking, policy monitoring, rootkit detection, real-time alerting and active response. | ossec | 5083 |
-| 55 |  [yugabyte-db](https://github.com/yugabyte/yugabyte-db) | YugabyteDB - the cloud native distributed SQL database for mission-critical applications. | yugabyte | 10691 |
+| 54 |  [ossec-hids](https://github.com/ossec/ossec-hids) | OSSEC is an Open Source Host-based Intrusion Detection System that performs log analysis, file integrity checking, policy monitoring, rootkit detection, real-time alerting and active response. | ossec | 5085 |
+| 55 |  [yugabyte-db](https://github.com/yugabyte/yugabyte-db) | YugabyteDB - the cloud native distributed SQL database for mission-critical applications. | yugabyte | 10692 |
 | 56 |  [pam-oauth2](https://github.com/CyberDem0n/pam-oauth2) | OAuth2 pam module | CyberDem0n | 157 |
 | 57 |  [nginx-module-vts](https://github.com/vozlt/nginx-module-vts) | Nginx virtual host traffic status module | vozlt | 3509 |
 | 58 |  [minijail](https://github.com/google/minijail) | sandboxing and containment tool used in ChromeOS and Android | google | 402 |
 | 59 |  [reptyr](https://github.com/nelhage/reptyr) | Reparent a running program to a new terminal | nelhage | 6380 |
-| 60 |  [yara](https://github.com/VirusTotal/yara) | The pattern matching swiss knife | VirusTotal | 10108 |
-| 61 |  [tetragon](https://github.com/cilium/tetragon) | eBPF-based Security Observability and Runtime Enforcement | cilium | 5280 |
+| 60 |  [yara](https://github.com/VirusTotal/yara) | The pattern matching swiss knife | VirusTotal | 10111 |
+| 61 |  [tetragon](https://github.com/cilium/tetragon) | eBPF-based Security Observability and Runtime Enforcement | cilium | 5283 |
 | 62 |  [barnyard2](https://github.com/firnsy/barnyard2) | Barnyard2 is a dedicated spooler for Snort&#39;s unified2 binary output format. | firnsy | 348 |
-| 63 |  [TDengine](https://github.com/taosdata/TDengine) | High-performance, scalable time-series database designed for Industrial IoT (IIoT) scenarios | taosdata | 25225 |
+| 63 |  [TDengine](https://github.com/taosdata/TDengine) | High-performance, scalable time-series database designed for Industrial IoT (IIoT) scenarios | taosdata | 25226 |
 | 64 |  [vlmcsd](https://github.com/Wind4/vlmcsd) | KMS Emulator in C (currently runs on Linux including Android, FreeBSD, Solaris, Minix, Mac OS, iOS, Windows with or without Cygwin) | Wind4 | 8794 |
 | 65 |  [fuse-nfs](https://github.com/sahlberg/fuse-nfs) | A FUSE module for NFSv3/4 | sahlberg | 206 |
 | 66 |  [winvblock](https://github.com/Sha0/winvblock) | WinVBlock (derived from WinAoE) AoE, MEMDISK, GRUB4DOS RAM Disk, File-Backed Disk Driver | Sha0 | 94 |
@@ -204,13 +204,13 @@
 | 71 |  [windrbd](https://github.com/LINBIT/windrbd) | DRBD driver for windows | LINBIT | 63 |
 | 72 |  [lastpass-cli](https://github.com/lastpass/lastpass-cli) | LastPass command line interface tool | lastpass | 2916 |
 | 73 |  [ipxe](https://github.com/TritonDataCenter/ipxe) |  | TritonDataCenter | 16 |
-| 74 |  [proxychains-ng](https://github.com/rofl0r/proxychains-ng) | proxychains ng (new generation) - a preloader which hooks calls to sockets in dynamically linked programs and redirects it through one or more socks/http proxies. continuation of the unmaintained proxychains project. the sf.net page is currently not updated, use releases from github release page instead. | rofl0r | 10722 |
-| 75 |  [tinyproxy](https://github.com/tinyproxy/tinyproxy) | tinyproxy - a light-weight HTTP/HTTPS proxy daemon for POSIX operating systems | tinyproxy | 6096 |
+| 74 |  [proxychains-ng](https://github.com/rofl0r/proxychains-ng) | proxychains ng (new generation) - a preloader which hooks calls to sockets in dynamically linked programs and redirects it through one or more socks/http proxies. continuation of the unmaintained proxychains project. the sf.net page is currently not updated, use releases from github release page instead. | rofl0r | 10724 |
+| 75 |  [tinyproxy](https://github.com/tinyproxy/tinyproxy) | tinyproxy - a light-weight HTTP/HTTPS proxy daemon for POSIX operating systems | tinyproxy | 6095 |
 | 76 |  [cpulimit](https://github.com/opsengine/cpulimit) | CPU usage limiter for Linux | opsengine | 1777 |
 | 77 |  [enhanced-duc](https://github.com/uhlin/enhanced-duc) | Secure DDNS update client | uhlin | 10 |
 | 78 |  [UVP-Tools](https://github.com/UVP-Tools/UVP-Tools) | UVP Tools is a tool that integrates the Xen front-end driver and uvp-monitor (virtual machine monitoring program). It is designed for use on virtual machines (VMs) equipped with a 32-bit x86-based CPU (386 or higher) or x86_64 CPU. | UVP-Tools | 26 |
 | 79 |  [aushape](https://github.com/Scribery/aushape) | A library and a tool for converting audit logs to XML and JSON | Scribery | 50 |
-| 80 |  [nnn](https://github.com/jarun/nnn) | n³ The unorthodox terminal file manager | jarun | 22176 |
+| 80 |  [nnn](https://github.com/jarun/nnn) | n³ The unorthodox terminal file manager | jarun | 22177 |
 | 81 |  [physlock](https://github.com/xyb3rt/physlock) | Lightweight linux console locking tool | xyb3rt | 309 |
 | 82 |  [openssh-portable](https://github.com/PowerShell/openssh-portable) | Portable OpenSSH, all Win32-OpenSSH releases and wiki are managed at https://github.com/powershell/Win32-OpenSSH | PowerShell | 2091 |
 | 83 |  [host-sflow](https://github.com/sflow/host-sflow) | host-sflow agent | sflow | 170 |
@@ -218,18 +218,18 @@
 | 85 |  [hidapi](https://github.com/signal11/hidapi) | A Simple library for communicating with USB and Bluetooth HID devices on Linux, Mac, and Windows. | signal11 | 2537 |
 | 86 |  [TEMPered](https://github.com/edorfaus/TEMPered) | C library and program for reading the TEMPer family of thermometer and hygrometer devices. | edorfaus | 89 |
 | 87 |  [sysbench](https://github.com/akopytov/sysbench) | Scriptable database and system performance benchmark | akopytov | 6817 |
-| 88 |  [netperf](https://github.com/HewlettPackard/netperf) | Netperf is a benchmark that can be used to measure the performance of many different types of networking. It provides tests for both unidirectional throughput, and end-to-end latency. | HewlettPackard | 978 |
-| 89 |  [audit-userspace](https://github.com/linux-audit/audit-userspace) | Linux audit userspace repository | linux-audit | 750 |
+| 88 |  [netperf](https://github.com/HewlettPackard/netperf) | Netperf is a benchmark that can be used to measure the performance of many different types of networking. It provides tests for both unidirectional throughput, and end-to-end latency. | HewlettPackard | 979 |
+| 89 |  [audit-userspace](https://github.com/linux-audit/audit-userspace) | Linux audit userspace repository | linux-audit | 752 |
 | 90 |  [fio](https://github.com/axboe/fio) | Flexible I/O Tester | axboe | 6454 |
 | 91 |  [cloudsuite](https://github.com/parsa-epfl/cloudsuite) | A Benchmark Suite for Cloud Services. | parsa-epfl | 239 |
-| 92 |  [timescaledb](https://github.com/timescale/timescaledb) | A time-series database for high-performance real-time analytics packaged as a Postgres extension | timescale | 23957 |
+| 92 |  [timescaledb](https://github.com/timescale/timescaledb) | A time-series database for high-performance real-time analytics packaged as a Postgres extension | timescale | 23961 |
 | 93 |  [vhd2img](https://github.com/tg90nor/vhd2img) | Converts Windows VHD files to QEMU IMG files | tg90nor | 1 |
 | 94 |  [duc](https://github.com/zevv/duc) | Dude, where are my bytes: Duc, a library and suite of tools for inspecting disk usage | zevv | 722 |
 | 95 |  [fping](https://github.com/schweikert/fping) | High performance ping tool | schweikert | 1243 |
-| 96 |  [kvm-guest-drivers-windows](https://github.com/virtio-win/kvm-guest-drivers-windows) | Windows paravirtualized drivers for QEMU\KVM | virtio-win | 2780 |
+| 96 |  [kvm-guest-drivers-windows](https://github.com/virtio-win/kvm-guest-drivers-windows) | Windows paravirtualized drivers for QEMU\KVM | virtio-win | 2779 |
 | 97 |  [nicstat](https://github.com/scotte/nicstat) | Fork of https://sourceforge.net/projects/nicstat/ to fix bugs | scotte | 64 |
 | 98 |  [ply](https://github.com/iovisor/ply) | Dynamic Tracing in Linux | iovisor | 1033 |
-| 99 |  [bcc](https://github.com/iovisor/bcc) | BCC - Tools for BPF-based Linux IO analysis, networking, monitoring, and more | iovisor | 22778 |
+| 99 |  [bcc](https://github.com/iovisor/bcc) | BCC - Tools for BPF-based Linux IO analysis, networking, monitoring, and more | iovisor | 22782 |
 | 100 |  [zabbix-docker-monitoring](https://github.com/monitoringartist/zabbix-docker-monitoring) | :whale: Docker/Kubernetes/Mesos/Marathon/Chronos/LXC/LXD/Swarm container monitoring - Docker image, Zabbix template and C module | monitoringartist | 1186 |
 | 101 |  [zabbix-module-systemd](https://github.com/zabbix-tools/zabbix-module-systemd) | Native systemd monitoring for Zabbix | zabbix-tools | 90 |
 | 102 |  [vallumd](https://github.com/stintel/vallumd) | Centralize or distribute IPset blacklists | stintel | 132 |
@@ -240,7 +240,7 @@
 | 107 |  [ltp](https://github.com/linux-test-project/ltp) | Linux Test Project (mailing list: https://lists.linux.it/listinfo/ltp) | linux-test-project | 2624 |
 | 108 |  [conman](https://github.com/dun/conman) | ConMan: The Console Manager | dun | 112 |
 | 109 |  [snoopy](https://github.com/a2o/snoopy) | Snoopy Command Logger is a small library that logs all program executions on your Linux/BSD system. | a2o | 1299 |
-| 110 |  [systemd](https://github.com/systemd/systemd) | The systemd System and Service Manager | systemd | 17116 |
+| 110 |  [systemd](https://github.com/systemd/systemd) | The systemd System and Service Manager | systemd | 17117 |
 | 111 |  [uperf](https://github.com/uperf/uperf) |  | uperf | 83 |
 | 112 |  [hping](https://github.com/antirez/hping) | hping network tool | antirez | 1736 |
 | 113 |  [collectd](https://github.com/collectd/collectd) | The system statistics collection daemon. Please send Pull Requests here! | collectd | 3373 |
@@ -250,53 +250,53 @@
 | 117 |  [mod_auth_openidc](https://github.com/OpenIDC/mod_auth_openidc) | OpenID Certified™ OpenID Connect and FAPI 2 Relying Party module for Apache HTTPd | OpenIDC | 1102 |
 | 118 |  [selinux](https://github.com/SELinuxProject/selinux) | This is the upstream repository for the Security Enhanced Linux (SELinux) userland libraries and tools. The software provided by this project complements the SELinux features integrated into the Linux kernel and is used by Linux distributions. All bugs and patches should be submitted to selinux@vger.kernel.org | SELinuxProject | 1696 |
 | 119 |  [growl-for-linux](https://github.com/mattn/growl-for-linux) | Growl Implementation For Linux #growl4linux | mattn | 209 |
-| 120 |  [SoftEtherVPN](https://github.com/SoftEtherVPN/SoftEtherVPN) | Cross-platform multi-protocol VPN software. Pull requests are welcome. The stable version is available at https://github.com/SoftEtherVPN/SoftEtherVPN_Stable. | SoftEtherVPN | 13866 |
+| 120 |  [SoftEtherVPN](https://github.com/SoftEtherVPN/SoftEtherVPN) | Cross-platform multi-protocol VPN software. Pull requests are welcome. The stable version is available at https://github.com/SoftEtherVPN/SoftEtherVPN_Stable. | SoftEtherVPN | 13872 |
 | 121 |  [gopro-fw-tools](https://github.com/evilwombat/gopro-fw-tools) | Unofficial firmware tools for my favorite sports camera(s). | evilwombat | 71 |
 | 122 |  [gopro-usb-tools](https://github.com/evilwombat/gopro-usb-tools) | Tools for booting an otherwise hard-bricked GoPro Hero2 / Hero3+Black / Hero4 camera using its built-in USB command mode, to its RTOS or to a standalone Linux environment. | evilwombat | 148 |
 | 123 |  [monitor-core](https://github.com/ganglia/monitor-core) | Ganglia Monitoring core | ganglia | 496 |
 | 124 |  [tsar](https://github.com/kongjian/tsar) | Taobao System Activity Reporter | kongjian | 120 |
 | 125 |  [monitoring-plugins](https://github.com/monitoring-plugins/monitoring-plugins) | A suite of Monitoring Plugins (formerly known as nagios-plugins) | monitoring-plugins | 517 |
 | 126 |  [boot.rackspace.com](https://github.com/rackerlabs/boot.rackspace.com) | This repo is no longer maintained, see: | rackerlabs | 100 |
-| 127 |  [ipxe](https://github.com/ipxe/ipxe) | iPXE network bootloader | ipxe | 2122 |
+| 127 |  [ipxe](https://github.com/ipxe/ipxe) | iPXE network bootloader | ipxe | 2123 |
 | 128 |  [salt-states](https://github.com/SS-archive/salt-states) | Collection of salt state files for use and testing | SS-archive | 335 |
-| 129 |  [jq](https://github.com/jqlang/jq) | Command-line JSON processor | jqlang | 36649 |
+| 129 |  [jq](https://github.com/jqlang/jq) | Command-line JSON processor | jqlang | 36635 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## C#
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [nekodrop](https://github.com/zheznanohana/nekodrop) | 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop&#39;s built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac | zheznanohana | 3424 |
+| 1 |  [nekodrop](https://github.com/zheznanohana/nekodrop) | 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop&#39;s built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac | zheznanohana | 3493 |
 | 2 |  [gh-actions-importer](https://github.com/github/gh-actions-importer) | GitHub Actions Importer helps you plan and automate the migration of Azure DevOps, Bamboo, Bitbucket, CircleCI, GitLab, Jenkins, and Travis CI pipelines to GitHub Actions. | github | 1236 |
-| 3 |  [certify](https://github.com/webprofusion/certify) | Professional ACME Client for Windows (and now cross-platform via Certify Management Hub). Certificate Management UI, powered by Let&#39;s Encrypt and compatible with all ACME v2 CAs. Used by over 150,000 organisations. Download from certifytheweb.com | webprofusion | 1718 |
+| 3 |  [certify](https://github.com/webprofusion/certify) | Professional ACME Client for Windows (and now cross-platform via Certify Management Hub). Certificate Management UI, powered by Let&#39;s Encrypt and compatible with all ACME v2 CAs. Used by over 150,000 organisations. Download from certifytheweb.com | webprofusion | 1717 |
 | 4 |  [clashN](https://github.com/2dust/clashN) | A clash client for Windows, support Mihomo | 2dust | 4949 |
 | 5 |  [PEASS-ng](https://github.com/peass-ng/PEASS-ng) | PEASS - Privilege Escalation Awesome Scripts SUITE (with colors) | peass-ng | 20959 |
-| 6 |  [usbipd-win](https://github.com/dorssel/usbipd-win) | Windows software for sharing locally connected USB devices to other machines, including Hyper-V guests and WSL 2. | dorssel | 6373 |
-| 7 |  [v2rayN](https://github.com/2dust/v2rayN) | A GUI client for Windows, Linux and macOS, support Xray and sing-box and others | 2dust | 122622 |
-| 8 |  [Files](https://github.com/files-community/Files) | A modern file manager that helps users organize their files and folders. | files-community | 47185 |
+| 6 |  [usbipd-win](https://github.com/dorssel/usbipd-win) | Windows software for sharing locally connected USB devices to other machines, including Hyper-V guests and WSL 2. | dorssel | 6376 |
+| 7 |  [v2rayN](https://github.com/2dust/v2rayN) | A GUI client for Windows, Linux and macOS, support Xray and sing-box and others | 2dust | 122674 |
+| 8 |  [Files](https://github.com/files-community/Files) | A modern file manager that helps users organize their files and folders. | files-community | 47213 |
 | 9 |  [HostsSwitcher](https://github.com/svejdo1/HostsSwitcher) |  | svejdo1 | 33 |
 | 10 |  [chat-gpt-console](https://github.com/cavecafe/chat-gpt-console) | ChatGPT as a terminal app | cavecafe | 80 |
 | 11 |  [Taos.Studio](https://github.com/maikebing/Taos.Studio) | A GUI tool for viewing and editing data  for TDengine | maikebing | 85 |
-| 12 |  [ScreenToGif](https://github.com/NickeManarin/ScreenToGif) | 🎬 ScreenToGif allows you to record a selected area of your screen, edit and save it as a gif or video. | NickeManarin | 28069 |
+| 12 |  [ScreenToGif](https://github.com/NickeManarin/ScreenToGif) | 🎬 ScreenToGif allows you to record a selected area of your screen, edit and save it as a gif or video. | NickeManarin | 28072 |
 | 13 |  [cv4pve-cli](https://github.com/Corsinvest/cv4pve-cli) | kubectl-style remote CLI for Proxmox VE with multi-cluster support and shell completion | Corsinvest | 89 |
 | 14 |  [growl-for-windows](https://github.com/briandunnington/growl-for-windows) | Automatically exported from code.google.com/p/growl-for-windows | briandunnington | 54 |
 | 15 |  [license-server](https://github.com/Cryptolens/license-server) | License server that can be installed by your clients on-premise, especially if they have machines that need to be offline. | Cryptolens | 36 |
-| 16 |  [yarp](https://github.com/dotnet/yarp) | A toolkit for developing high-performance HTTP reverse proxy applications. | dotnet | 9671 |
+| 16 |  [yarp](https://github.com/dotnet/yarp) | A toolkit for developing high-performance HTTP reverse proxy applications. | dotnet | 9672 |
 | 17 |  [kamus](https://github.com/Soluto/kamus) | An open source, git-ops, zero-trust secret encryption and decryption solution for Kubernetes applications | Soluto | 935 |
-| 18 |  [CMWTAT_Digital_Edition](https://github.com/TGSAN/CMWTAT_Digital_Edition) | CloudMoe Windows 10/11 Activation Toolkit get digital license, the best open source Win 10/11 activator in GitHub. GitHub 上最棒的开源 Win10/Win11 数字权利（数字许可证）激活工具！ | TGSAN | 19827 |
+| 18 |  [CMWTAT_Digital_Edition](https://github.com/TGSAN/CMWTAT_Digital_Edition) | CloudMoe Windows 10/11 Activation Toolkit get digital license, the best open source Win 10/11 activator in GitHub. GitHub 上最棒的开源 Win10/Win11 数字权利（数字许可证）激活工具！ | TGSAN | 19833 |
 | 19 |  [pebakery](https://github.com/pebakery/pebakery) | PEBakery is a script engine that specializes in customizing the Windows Preinstalled Environment (WinPE/WinRE). | pebakery | 374 |
 | 20 |  [PECmd](https://github.com/EricZimmerman/PECmd) | Prefetch Explorer Command Line | EricZimmerman | 318 |
 | 21 |  [NFSClient](https://github.com/DeCoRawr/NFSClient) | NFSClient is an application for Microsoft Windows. It&#39;s an client for NFS server supporting protocols NFS 2, NFS 3 and NFS 4.1 | DeCoRawr | 93 |
 | 22 |  [keepass-vault-sync-plugin](https://github.com/Orange-OpenSource/keepass-vault-sync-plugin) | Keepass plugin to synchronize Hashicorp Vault secrets | Orange-OpenSource | 81 |
 | 23 |  [keepassrpc](https://github.com/kee-org/keepassrpc) | The KeePassRPC plugin that needs to be installed inside KeePass in order for Kee to be able to connect your browser to your passwords | kee-org | 680 |
-| 24 |  [PowerShell](https://github.com/PowerShell/PowerShell) | PowerShell for every system! | PowerShell | 56489 |
+| 24 |  [PowerShell](https://github.com/PowerShell/PowerShell) | PowerShell for every system! | PowerShell | 56505 |
 | 25 |  [SidebarDiagnostics](https://github.com/ArcadeRenegade/SidebarDiagnostics) | A simple sidebar for Windows desktop that displays hardware diagnostic information. | ArcadeRenegade | 2584 |
 | 26 |  [KPEntryTemplates](https://github.com/mitchcapper/KPEntryTemplates) | KeePass Entry Templates for custom gui displays of your entries. | mitchcapper | 338 |
 | 27 |  [KeeTrayTOTP](https://github.com/KeeTrayTOTP/KeeTrayTOTP) | Tray TOTP Plugin for KeePass2. | KeeTrayTOTP | 511 |
 | 28 |  [scada-community](https://github.com/RapidScada/scada-community) | Modules and tools for Rapid SCADA developed by the community | RapidScada | 72 |
 | 29 |  [scada](https://github.com/RapidScada/scada) | Contains Rapid SCADA sources | RapidScada | 748 |
 | 30 |  [windows-sosreport](https://github.com/davemulford/windows-sosreport) |  | davemulford | 3 |
-| 31 |  [shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows) | A C# port of shadowsocks | shadowsocks | 59465 |
+| 31 |  [shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows) | A C# port of shadowsocks | shadowsocks | 59464 |
 | 32 |  [SyncTrayzor](https://github.com/canton7/SyncTrayzor) | Windows tray utility / filesystem watcher / launcher for Syncthing | canton7 | 6168 |
 | 33 |  [netuitive-windows-agent](https://github.com/Netuitive/netuitive-windows-agent) |  | Netuitive | 2 |
 | 34 |  [xen-api-sdk](https://github.com/xapi-project/xen-api-sdk) | Xen API SDK generation code. | xapi-project | 34 |
@@ -306,20 +306,20 @@
 ## C++
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [nssm](https://github.com/kirillkovalenko/nssm) | Non-Sucking Service Manager | kirillkovalenko | 1211 |
-| 2 |  [winget-cli](https://github.com/microsoft/winget-cli) | WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface). | microsoft | 26702 |
+| 1 |  [nssm](https://github.com/kirillkovalenko/nssm) | Non-Sucking Service Manager | kirillkovalenko | 1212 |
+| 2 |  [winget-cli](https://github.com/microsoft/winget-cli) | WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface). | microsoft | 26706 |
 | 3 |  [openconnect-gui](https://github.com/openconnect/openconnect-gui) | MOVED TO https://gitlab.com/openconnect/openconnect-gui | openconnect | 1346 |
-| 4 |  [aria2](https://github.com/aria2/aria2) | aria2 is a lightweight multi-protocol &amp; multi-source, cross platform download utility operated in command-line. It supports HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink. | aria2 | 43787 |
+| 4 |  [aria2](https://github.com/aria2/aria2) | aria2 is a lightweight multi-protocol &amp; multi-source, cross platform download utility operated in command-line. It supports HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink. | aria2 | 43799 |
 | 5 |  [boringssl](https://github.com/google/boringssl) | Mirror of BoringSSL | google | 2322 |
-| 6 |  [redpanda](https://github.com/redpanda-data/redpanda) | Redpanda is a streaming data platform for developers. Kafka API compatible. 10x faster. No ZooKeeper. No JVM! | redpanda-data | 12667 |
+| 6 |  [redpanda](https://github.com/redpanda-data/redpanda) | Redpanda is a streaming data platform for developers. Kafka API compatible. 10x faster. No ZooKeeper. No JVM! | redpanda-data | 12666 |
 | 7 |  [bareos](https://github.com/bareos/bareos) | Bareos is a cross-network Open Source backup solution (licensed under AGPLv3) which preserves, archives, and recovers data from all major operating systems. | bareos | 1286 |
 | 8 |  [AutoHotkey](https://github.com/AutoHotkey/AutoHotkey) | AutoHotkey - macro-creation and automation-oriented scripting utility for Windows. | AutoHotkey | 13627 |
-| 9 |  [ClickHouse](https://github.com/ClickHouse/ClickHouse) | ClickHouse® is a real-time analytics database management system | ClickHouse | 51524 |
-| 10 |  [pgmodeler](https://github.com/nullptrlabs/pgmodeler) | Open-source data modeling tool designed for PostgreSQL. No more typing DDL commands. Let pgModeler do the work for you! | nullptrlabs | 3669 |
-| 11 |  [KasmVNC](https://github.com/kasmtech/KasmVNC) | Modern VNC Server and client, web based and secure | kasmtech | 5421 |
+| 9 |  [ClickHouse](https://github.com/ClickHouse/ClickHouse) | ClickHouse® is a real-time analytics database management system | ClickHouse | 51528 |
+| 10 |  [pgmodeler](https://github.com/nullptrlabs/pgmodeler) | Open-source data modeling tool designed for PostgreSQL. No more typing DDL commands. Let pgModeler do the work for you! | nullptrlabs | 3670 |
+| 11 |  [KasmVNC](https://github.com/kasmtech/KasmVNC) | Modern VNC Server and client, web based and secure | kasmtech | 5420 |
 | 12 |  [sshping](https://github.com/spook/sshping) | ssh-based ping: measure character echo latency and bandwidth | spook | 337 |
-| 13 |  [naiveproxy](https://github.com/klzgrad/naiveproxy) | Make a fortune quietly | klzgrad | 9715 |
-| 14 |  [async-profiler](https://github.com/async-profiler/async-profiler) | Sampling CPU and HEAP profiler for Java featuring AsyncGetCallTrace + perf_events | async-profiler | 9204 |
+| 13 |  [naiveproxy](https://github.com/klzgrad/naiveproxy) | Make a fortune quietly | klzgrad | 9718 |
+| 14 |  [async-profiler](https://github.com/async-profiler/async-profiler) | Sampling CPU and HEAP profiler for Java featuring AsyncGetCallTrace + perf_events | async-profiler | 9206 |
 | 15 |  [pixie](https://github.com/pixie-io/pixie) | Instant Kubernetes-Native Application Observability | pixie-io | 6567 |
 | 16 |  [proxysql](https://github.com/sysown/proxysql) | High-performance proxy for MySQL and PostgreSQL | sysown | 6981 |
 | 17 |  [nginx-opentracing](https://github.com/opentracing-contrib/nginx-opentracing) | NGINX plugin for OpenTracing | opentracing-contrib | 512 |
@@ -333,46 +333,46 @@
 | 25 |  [stressapptest](https://github.com/stressapptest/stressapptest) | Stressful Application Test - userspace memory and IO test | stressapptest | 742 |
 | 26 |  [qterminal](https://github.com/lxqt/qterminal) | A lightweight Qt-based terminal emulator | lxqt | 729 |
 | 27 |  [pipy](https://github.com/flomesh-io/pipy) | Pipy is a programmable proxy for the cloud, edge and IoT. | flomesh-io | 830 |
-| 28 |  [keepassxc](https://github.com/keepassxreboot/keepassxc) | KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”. | keepassxreboot | 30530 |
-| 29 |  [cherrytree](https://github.com/giuspen/cherrytree) | cherrytree | giuspen | 4021 |
+| 28 |  [keepassxc](https://github.com/keepassxreboot/keepassxc) | KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”. | keepassxreboot | 30552 |
+| 29 |  [cherrytree](https://github.com/giuspen/cherrytree) | cherrytree | giuspen | 4022 |
 | 30 |  [nebula](https://github.com/vesoft-inc/nebula) | A distributed, fast open-source graph database featuring horizontal scalability and high availability | vesoft-inc | 12498 |
 | 31 |  [xrootd](https://github.com/xrootd/xrootd) | XRootD Official Repository | xrootd | 183 |
 | 32 |  [xcache](https://github.com/XimalayaCloud/xcache) | 喜马拉雅xcache缓存系统 | XimalayaCloud | 201 |
 | 33 |  [curve](https://github.com/opencurve/curve) | Curve is a sandbox project hosted by the CNCF Foundation. It&#39;s cloud-native, high-performance, and easy to operate. Curve is an open-source distributed storage system for block and shared file storage. | opencurve | 2384 |
-| 34 |  [mender](https://github.com/mendersoftware/mender) | Mender over-the-air software updater client. | mendersoftware | 1268 |
-| 35 |  [udp2raw](https://github.com/wangyu-/udp2raw) | A Tunnel which Turns UDP Traffic into Encrypted UDP/FakeTCP/ICMP Traffic by using Raw Socket,helps you Bypass UDP FireWalls(or Unstable UDP Environment) | wangyu- | 8603 |
-| 36 |  [meshlab](https://github.com/cnr-isti-vclab/meshlab) | The open source mesh processing system | cnr-isti-vclab | 5959 |
+| 34 |  [mender](https://github.com/mendersoftware/mender) | Mender over-the-air software updater client. | mendersoftware | 1269 |
+| 35 |  [udp2raw](https://github.com/wangyu-/udp2raw) | A Tunnel which Turns UDP Traffic into Encrypted UDP/FakeTCP/ICMP Traffic by using Raw Socket,helps you Bypass UDP FireWalls(or Unstable UDP Environment) | wangyu- | 8605 |
+| 36 |  [meshlab](https://github.com/cnr-isti-vclab/meshlab) | The open source mesh processing system | cnr-isti-vclab | 5962 |
 | 37 |  [hotspot](https://github.com/KDAB/hotspot) | The Linux perf GUI for performance analysis. | KDAB | 5223 |
-| 38 |  [btop](https://github.com/aristocratos/btop) | A monitor of resources | aristocratos | 35712 |
+| 38 |  [btop](https://github.com/aristocratos/btop) | A monitor of resources | aristocratos | 35727 |
 | 39 |  [lshw](https://github.com/lyonel/lshw) | lshw: HardWare LiSter for Linux | lyonel | 334 |
-| 40 |  [RcloneBrowser](https://github.com/kapitainsky/RcloneBrowser) | Simple cross platform GUI for rclone. Supports macOS, GNU/Linux, BSD family and Windows. | kapitainsky | 2966 |
-| 41 |  [upx](https://github.com/upx/upx) | UPX - the Ultimate Packer for eXecutables | upx | 18066 |
+| 40 |  [RcloneBrowser](https://github.com/kapitainsky/RcloneBrowser) | Simple cross platform GUI for rclone. Supports macOS, GNU/Linux, BSD family and Windows. | kapitainsky | 2965 |
+| 41 |  [upx](https://github.com/upx/upx) | UPX - the Ultimate Packer for eXecutables | upx | 18067 |
 | 42 |  [zpaq](https://github.com/zpaq/zpaq) | ZPAQ&#39;s complete code history mirror | zpaq | 647 |
 | 43 |  [scap-workbench](https://github.com/OpenSCAP/scap-workbench) | SCAP Scanner And Tailoring Graphical User Interface | OpenSCAP | 237 |
 | 44 |  [winnfsd](https://github.com/winnfsd/winnfsd) |  | winnfsd | 543 |
 | 45 |  [shadowsocks-c](https://github.com/shadowsocks/shadowsocks-c) | Self-contained Shadowsocks implementation in C with libuv, asynchronous DNS, and portable static builds for Linux, macOS, Windows, and FreeBSD. | shadowsocks | 16185 |
 | 46 |  [fswatch](https://github.com/emcrisostomo/fswatch) | A cross-platform file change monitor with multiple backends: Apple macOS File System Events, *BSD kqueue, Solaris/Illumos File Events Notification, Linux inotify and fanotify, Microsoft Windows and a stat()-based backend. | emcrisostomo | 5618 |
 | 47 |  [RcloneBrowser](https://github.com/mmozeiko/RcloneBrowser) | Simple cross platform GUI for rclone | mmozeiko | 1360 |
-| 48 |  [lnav](https://github.com/tstack/lnav) | Log file navigator | tstack | 10846 |
+| 48 |  [lnav](https://github.com/tstack/lnav) | Log file navigator | tstack | 10845 |
 | 49 |  [console](https://github.com/cbucher/console) | This is a modified version of Console 2 for a better experience under Windows Vista/7/8/10 and a better visual rendering. | cbucher | 2914 |
 | 50 |  [ConEmu](https://github.com/ConEmu/ConEmu) | ConEmu: Customizable Windows terminal with tabs, splits, quake-style, hotkeys and more | ConEmu | 9308 |
 | 51 |  [WolkGatewayModule-Modbus](https://github.com/Wolkabout/WolkGatewayModule-Modbus) | WolkGateway module for connecting Modbus devices to WolkAbout IoT Platform by communicating with WolkGateway. | Wolkabout | 5 |
 | 52 |  [WolkGateway](https://github.com/Wolkabout/WolkGateway) | WolkGateway bridges communication between WolkAbout IoT platform and multiple devices connected to it | Wolkabout | 12 |
-| 53 |  [zeek](https://github.com/zeek/zeek) | Zeek is a powerful network analysis framework that is much different from the typical IDS you may know. | zeek | 8356 |
-| 54 |  [falco](https://github.com/falcosecurity/falco) | Cloud Native Runtime Security | falcosecurity | 9683 |
-| 55 |  [UDPspeeder](https://github.com/wangyu-/UDPspeeder) | A Tunnel which Improves your Network Quality on a High-latency Lossy Link by using Forward Error Correction, possible for All Traffics(TCP/UDP/ICMP) | wangyu- | 5202 |
-| 56 |  [ZeroTierOne](https://github.com/zerotier/ZeroTierOne) | A Smart Ethernet Switch for Earth | zerotier | 17325 |
-| 57 |  [olive](https://github.com/olive-editor/olive) | Free open-source non-linear video editor | olive-editor | 9169 |
-| 58 |  [wazuh](https://github.com/wazuh/wazuh) | Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads. | wazuh | 18185 |
+| 53 |  [zeek](https://github.com/zeek/zeek) | Zeek is a powerful network analysis framework that is much different from the typical IDS you may know. | zeek | 8361 |
+| 54 |  [falco](https://github.com/falcosecurity/falco) | Cloud Native Runtime Security | falcosecurity | 9685 |
+| 55 |  [UDPspeeder](https://github.com/wangyu-/UDPspeeder) | A Tunnel which Improves your Network Quality on a High-latency Lossy Link by using Forward Error Correction, possible for All Traffics(TCP/UDP/ICMP) | wangyu- | 5203 |
+| 56 |  [ZeroTierOne](https://github.com/zerotier/ZeroTierOne) | A Smart Ethernet Switch for Earth | zerotier | 17330 |
+| 57 |  [olive](https://github.com/olive-editor/olive) | Free open-source non-linear video editor | olive-editor | 9170 |
+| 58 |  [wazuh](https://github.com/wazuh/wazuh) | Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads. | wazuh | 18196 |
 | 59 |  [FreeRDP-WebConnect](https://github.com/FreeRDP/FreeRDP-WebConnect) | A gateway for seamless access to your RDP-Sessions in any HTML5-compliant browser | FreeRDP | 593 |
 | 60 |  [naemon-livestatus](https://github.com/naemon/naemon-livestatus) | Naemon - Livestatus Eventbroker Module | naemon | 28 |
 | 61 |  [bmcweb](https://github.com/openbmc/bmcweb) | A do everything Redfish, KVM, GUI, and DBus webserver for OpenBMC | openbmc | 246 |
 | 62 |  [sysdig](https://github.com/draios/sysdig) | Linux system exploration and troubleshooting tool with first class support for containers | draios | 8324 |
-| 63 |  [mosh](https://github.com/mobile-shell/mosh) | Mobile Shell | mobile-shell | 14710 |
-| 64 |  [osquery](https://github.com/osquery/osquery) | SQL powered operating system instrumentation, monitoring, and analytics. | osquery | 23869 |
+| 63 |  [mosh](https://github.com/mobile-shell/mosh) | Mobile Shell | mobile-shell | 14713 |
+| 64 |  [osquery](https://github.com/osquery/osquery) | SQL powered operating system instrumentation, monitoring, and analytics. | osquery | 23872 |
 | 65 |  [zbackup](https://github.com/zbackup/zbackup) | ZBackup, a versatile deduplicating backup tool | zbackup | 840 |
-| 66 |  [icinga2](https://github.com/Icinga/icinga2) | The core of our monitoring platform with a powerful configuration language and REST API. | Icinga | 2253 |
-| 67 |  [pdns](https://github.com/PowerDNS/pdns) | PowerDNS Authoritative, PowerDNS Recursor, dnsdist | PowerDNS | 4539 |
+| 66 |  [icinga2](https://github.com/Icinga/icinga2) | The core of our monitoring platform with a powerful configuration language and REST API. | Icinga | 2254 |
+| 67 |  [pdns](https://github.com/PowerDNS/pdns) | PowerDNS Authoritative, PowerDNS Recursor, dnsdist | PowerDNS | 4540 |
 | 68 |  [deepin-boot-maker](https://github.com/linuxdeepin/deepin-boot-maker) |  | linuxdeepin | 791 |
 
 **[⬆ Back to Index](#-contents)**
@@ -388,8 +388,8 @@
 | 6 |  [Ward](https://github.com/Rudolf-Barbu/Ward) | Server dashboard that enables you to monitor and track the status of your server. | Rudolf-Barbu | 2308 |
 | 7 |  [ServerStatus](https://github.com/stilleshan/ServerStatus) | 集成美化主题的 ServerStatus 服务器监控程序 docker 版.更新支持 ARM 架构 | stilleshan | 241 |
 | 8 |  [DX-DMP-Public-Docs](https://github.com/DaoCloud-Labs/DX-DMP-Public-Docs) | Awesome DaoCloud Microservices Platform Document | DaoCloud-Labs | 12 |
-| 9 |  [dockerfiles](https://github.com/stilleshan/dockerfiles) | 不定期收集,整理和编写常用优秀软件和服务的 Dockerfile 文件.  https://docker.ioiox.com | stilleshan | 1301 |
-| 10 |  [nerd-fonts](https://github.com/ryanoasis/nerd-fonts) | Iconic font aggregator, collection, &amp; patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph collections: Font Awesome, Material Design Icons, Octicons, &amp; more | ryanoasis | 65456 |
+| 9 |  [dockerfiles](https://github.com/stilleshan/dockerfiles) | 不定期收集,整理和编写常用优秀软件和服务的 Dockerfile 文件.  https://docker.ioiox.com | stilleshan | 1300 |
+| 10 |  [nerd-fonts](https://github.com/ryanoasis/nerd-fonts) | Iconic font aggregator, collection, &amp; patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph collections: Font Awesome, Material Design Icons, Octicons, &amp; more | ryanoasis | 65462 |
 | 11 |  [examples](https://github.com/caddyserver/examples) | OBSOLETE. This repo was for Caddy v1. For v2 and newer, see our forum&#39;s wiki category. | caddyserver | 970 |
 | 12 |  [caddy-cn-doc](https://github.com/phpple/caddy-cn-doc) | Caddy中文文档 | phpple | 150 |
 | 13 |  [sageo](https://github.com/smlacombe/sageo) | A rewriting of check_mk multisite web interface with the Flask web framework | smlacombe | 16 |
@@ -409,7 +409,7 @@
 ## CoffeeScript
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | No longer maintained, see pinned issues | FelisCatus | 22596 |
+| 1 |  [SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | No longer maintained, see pinned issues | FelisCatus | 22595 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -423,15 +423,15 @@
 ## D
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [onedrive](https://github.com/skilion/onedrive) | Free Client for OneDrive on Linux | skilion | 3940 |
-| 2 |  [onedrive](https://github.com/abraunegg/onedrive) | OneDrive Client for Linux | abraunegg | 13073 |
+| 1 |  [onedrive](https://github.com/skilion/onedrive) | Free Client for OneDrive on Linux | skilion | 3939 |
+| 2 |  [onedrive](https://github.com/abraunegg/onedrive) | OneDrive Client for Linux | abraunegg | 13074 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## Dart
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [karing](https://github.com/KaringX/karing) | Simple &amp; Powerful proxy utility, Support routing rules for clash/sing-box | KaringX | 16593 |
+| 1 |  [karing](https://github.com/KaringX/karing) | Simple &amp; Powerful proxy utility, Support routing rules for clash/sing-box | KaringX | 16606 |
 | 2 |  [kubenav](https://github.com/kubenav/kubenav) | kubenav is the navigator for your Kubernetes clusters right in your pocket. | kubenav | 2293 |
 | 3 |  [charts](https://github.com/google/charts) |  | google | 2770 |
 
@@ -447,16 +447,16 @@
 ## Dockerfile
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [hadron](https://github.com/kairos-io/hadron) | Hadron is a minimal, from-scratch Linux distro using vanilla components, engineered for trusted and flexible boot environments. | kairos-io | 77 |
+| 1 |  [hadron](https://github.com/kairos-io/hadron) | Hadron is a minimal, from-scratch Linux distro using vanilla components, engineered for trusted and flexible boot environments. | kairos-io | 78 |
 | 2 |  [sphinx-docker-images](https://github.com/sphinx-doc/sphinx-docker-images) | Container images for Sphinx | sphinx-doc | 60 |
 | 3 |  [gmssl-build](https://github.com/lizhineng/gmssl-build) | Crypto toolbox for national commercial password algorithms. | lizhineng | 1 |
 | 4 |  [postgresql-patroni-container](https://github.com/canonical/postgresql-patroni-container) | PostgreSQL + Patroni Container | canonical | 3 |
-| 5 |  [Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) | Self-Hosting Guide. Learn all about  locally hosting (on premises &amp; private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking. | mikeroyal | 23796 |
+| 5 |  [Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) | Self-Hosting Guide. Learn all about  locally hosting (on premises &amp; private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking. | mikeroyal | 23798 |
 | 6 |  [dockerfiles](https://github.com/instructure/dockerfiles) | base docker images and files used by Instructure | instructure | 59 |
 | 7 |  [devcon](https://github.com/nicolaka/devcon) | Personal Development Container | nicolaka | 33 |
 | 8 |  [alpine-xfce-vnc](https://github.com/edgelevel/alpine-xfce-vnc) | Alpine docker image with Xfce4, x11vnc and noVNC | edgelevel | 38 |
 | 9 |  [ubuntu-vnc-xfce](https://github.com/accetto/ubuntu-vnc-xfce) | Headless Ubuntu/Xfce containers with VNC/noVNC (G1v2) | accetto | 118 |
-| 10 |  [docker-webtop](https://github.com/linuxserver/docker-webtop) | Ubuntu, Alpine, Arch, Debian, and Fedora based Webtop images, Linux in a web browser supporting popular desktop environments. | linuxserver | 4539 |
+| 10 |  [docker-webtop](https://github.com/linuxserver/docker-webtop) | Ubuntu, Alpine, Arch, Debian, and Fedora based Webtop images, Linux in a web browser supporting popular desktop environments. | linuxserver | 4540 |
 | 11 |  [docker-swag](https://github.com/linuxserver/docker-swag) | Nginx webserver and reverse proxy with php support and a built-in Certbot (Let&#39;s Encrypt) client. It also contains fail2ban for intrusion prevention. | linuxserver | 3771 |
 | 12 |  [ubuntu-vnc-xfce-g3](https://github.com/accetto/ubuntu-vnc-xfce-g3) | Headless Ubuntu/Xfce containers with VNC/noVNC (G3v9). | accetto | 325 |
 | 13 |  [chrome-remote-desktop-image](https://github.com/cardinalby/chrome-remote-desktop-image) | Docker image with Chrome Remote Desktop | cardinalby | 112 |
@@ -466,7 +466,7 @@
 | 17 |  [koolkits](https://github.com/lightrun-platform/koolkits) | 🧰 Opinionated, language-specific, batteries-included debug container images for Kubernetes. | lightrun-platform | 407 |
 | 18 |  [docker-code-server](https://github.com/linuxserver/docker-code-server) |  | linuxserver | 2010 |
 | 19 |  [squid_proxy](https://github.com/salrashid123/squid_proxy) | Multi-mode Squid Proxy container running SSL intercept | salrashid123 | 130 |
-| 20 |  [vulhub](https://github.com/vulhub/vulhub) | Pre-Built Vulnerable Environments Based on Docker-Compose | vulhub | 21577 |
+| 20 |  [vulhub](https://github.com/vulhub/vulhub) | Pre-Built Vulnerable Environments Based on Docker-Compose | vulhub | 21579 |
 | 21 |  [java](https://github.com/vulhub/java) | Java every minor versions. | vulhub | 76 |
 | 22 |  [aptly-docker](https://github.com/mikepurvis/aptly-docker) | Aptly containers for Docker | mikepurvis | 45 |
 | 23 |  [mkit](https://github.com/darkbitio/mkit) | MKIT is a Managed Kubernetes Inspection Tool that validates several common security-related configuration settings of managed Kubernetes cluster objects and the workloads/resources running inside the cluster. | darkbitio | 395 |
@@ -502,7 +502,7 @@
 |---	|---	|---	|---	|---	|
 | 1 |  [mzbench](https://github.com/mzbench/mzbench) | Distributed Benchmarking | mzbench | 50 |
 | 2 |  [vmq_mzbench](https://github.com/vernemq/vmq_mzbench) | An MQTT loadtest and usage scenario tool for VerneMQ and other MQTT systems. | vernemq | 42 |
-| 3 |  [emqx](https://github.com/emqx/emqx) | The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles | emqx | 17005 |
+| 3 |  [emqx](https://github.com/emqx/emqx) | The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles | emqx | 17010 |
 | 4 |  [emqtt-bench](https://github.com/emqx/emqtt-bench) | Lightweight MQTT benchmark tool written in Erlang | emqx | 573 |
 | 5 |  [vernemq](https://github.com/vernemq/vernemq) | A distributed MQTT message broker based on Erlang/OTP. Built for high quality &amp; Industrial use cases. The VerneMQ mission is active &amp; the project maintained. Thank you for your support! | vernemq | 3667 |
 
@@ -511,36 +511,36 @@
 ## Gherkin
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [Zenko](https://github.com/scality/Zenko) | Zenko is the open source multi-cloud data controller: own and keep control of your data on any cloud. | scality | 672 |
+| 1 |  [Zenko](https://github.com/scality/Zenko) | Zenko is the open source multi-cloud data controller: own and keep control of your data on any cloud. | scality | 673 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## Go
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [ongrid](https://github.com/ongridio/ongrid) | An ops AI Agent that understands your infrastructure, finds the root cause, and fixes it — right from Slack, Telegram, Lark or DingTalk. | ongridio | 1315 |
-| 2 |  [dae](https://github.com/daeuniverse/dae) | eBPF-based Linux high-performance transparent proxy solution. | daeuniverse | 6545 |
-| 3 |  [github-mcp-server](https://github.com/github/github-mcp-server) | GitHub&#39;s official MCP Server | github | 35188 |
-| 4 |  [sing-box](https://github.com/SagerNet/sing-box) | The universal proxy platform | SagerNet | 40833 |
+| 1 |  [ongrid](https://github.com/ongridio/ongrid) | An ops AI Agent that understands your infrastructure, finds the root cause, and fixes it — right from Slack, Telegram, Lark or DingTalk. | ongridio | 1322 |
+| 2 |  [dae](https://github.com/daeuniverse/dae) | eBPF-based Linux high-performance transparent proxy solution. | daeuniverse | 6547 |
+| 3 |  [github-mcp-server](https://github.com/github/github-mcp-server) | GitHub&#39;s official MCP Server | github | 35227 |
+| 4 |  [sing-box](https://github.com/SagerNet/sing-box) | The universal proxy platform | SagerNet | 40852 |
 | 5 |  [remotedialer](https://github.com/rancher/remotedialer) | HTTP in TCP in Websockets in HTTP in TCP, Tunnel all the things! | rancher | 328 |
 | 6 |  [sigma](https://github.com/go-sigma/sigma) | OCI-Native artifact manager | go-sigma | 181 |
 | 7 |  [eksctl](https://github.com/eksctl-io/eksctl) | The official CLI for Amazon EKS | eksctl-io | 5221 |
-| 8 |  [lucky](https://github.com/gdy666/lucky) | 软硬路由公网神器,ipv6/ipv4 端口转发,反向代理,DDNS,WOL,ipv4 stun内网穿透,cron,acme,rclone,ftp,webdav,filebrowser | gdy666 | 8454 |
-| 9 |  [k0s](https://github.com/k0sproject/k0s) | k0s - The Zero Friction Kubernetes | k0sproject | 6637 |
+| 8 |  [lucky](https://github.com/gdy666/lucky) | 软硬路由公网神器,ipv6/ipv4 端口转发,反向代理,DDNS,WOL,ipv4 stun内网穿透,cron,acme,rclone,ftp,webdav,filebrowser | gdy666 | 8457 |
+| 9 |  [k0s](https://github.com/k0sproject/k0s) | k0s - The Zero Friction Kubernetes | k0sproject | 6639 |
 | 10 |  [eks-anywhere](https://github.com/aws/eks-anywhere) | Run Amazon EKS on your own infrastructure 🚀 | aws | 2096 |
 | 11 |  [kairos](https://github.com/kairos-io/kairos) | The immutable Linux meta-distribution for edge Kubernetes. | kairos-io | 1886 |
-| 12 |  [certimate](https://github.com/certimate-go/certimate) | An open-source and free self-hosted SSL certificates ACME tool, automates the full-cycle of issuance, deployment, renewal, and monitoring visually. 完全开源免费的自托管 SSL 证书 ACME 工具，申请、部署、续期、监控全流程自动化可视化，支持各大主流云厂商。 | certimate-go | 9509 |
-| 13 |  [helmify](https://github.com/arttor/helmify) | Creates Helm chart from Kubernetes yaml | arttor | 1743 |
-| 14 |  [backrest](https://github.com/garethgeorge/backrest) | Backrest is a web UI and orchestrator for restic backup. | garethgeorge | 8107 |
+| 12 |  [certimate](https://github.com/certimate-go/certimate) | An open-source and free self-hosted SSL certificates ACME tool, automates the full-cycle of issuance, deployment, renewal, and monitoring visually. 完全开源免费的自托管 SSL 证书 ACME 工具，申请、部署、续期、监控全流程自动化可视化，支持各大主流云厂商。 | certimate-go | 9510 |
+| 13 |  [helmify](https://github.com/arttor/helmify) | Creates Helm chart from Kubernetes yaml | arttor | 1744 |
+| 14 |  [backrest](https://github.com/garethgeorge/backrest) | Backrest is a web UI and orchestrator for restic backup. | garethgeorge | 8117 |
 | 15 |  [volume-syncing-controller](https://github.com/riotkit-org/volume-syncing-controller) | Container image + controller to synchronize data periodically to cloud storage and retrieve back | riotkit-org | 9 |
-| 16 |  [kserve](https://github.com/kserve/kserve) | Standardized Distributed Generative and Predictive AI Inference Platform for Scalable, Multi-Framework Deployment on Kubernetes | kserve | 6312 |
+| 16 |  [kserve](https://github.com/kserve/kserve) | Standardized Distributed Generative and Predictive AI Inference Platform for Scalable, Multi-Framework Deployment on Kubernetes | kserve | 6315 |
 | 17 |  [seldon-core](https://github.com/SeldonIO/seldon-core) | An MLOps framework to package, deploy, monitor and manage thousands of production machine learning models | SeldonIO | 4787 |
 | 18 |  [skbn](https://github.com/maorfr/skbn) | Copy files and directories between Kubernetes and cloud storage | maorfr | 65 |
 | 19 |  [datashim](https://github.com/datashim-io/datashim) | A kubernetes based framework for hassle free handling of datasets | datashim-io | 527 |
 | 20 |  [oneterm](https://github.com/veops/oneterm) | Provide secure access and control over all infrastructure | veops | 2031 |
 | 21 |  [vault-operator](https://github.com/bank-vaults/vault-operator) | Kubernetes operator for Hashicorp Vault | bank-vaults | 139 |
 | 22 |  [clash-exporter](https://github.com/zxh326/clash-exporter) | A prometheus exporter for clash | zxh326 | 178 |
-| 23 |  [chaos-mesh](https://github.com/chaos-mesh/chaos-mesh) | A Chaos Engineering Platform for Kubernetes. | chaos-mesh | 8012 |
+| 23 |  [chaos-mesh](https://github.com/chaos-mesh/chaos-mesh) | A Chaos Engineering Platform for Kubernetes. | chaos-mesh | 8013 |
 | 24 |  [docker-bench](https://github.com/aquasecurity/docker-bench) | Checks whether Docker is deployed according to security best practices as defined in the CIS Docker Benchmark | aquasecurity | 220 |
 | 25 |  [pumba](https://github.com/alexei-led/pumba) | Chaos testing, network emulation, and stress testing tool for containers | alexei-led | 3190 |
 | 26 |  [pulumictl](https://github.com/pulumi/pulumictl) | A swiss army knife for Pulumi development | pulumi | 38 |
@@ -550,15 +550,15 @@
 | 30 |  [secrets-store-csi-driver](https://github.com/kubernetes-sigs/secrets-store-csi-driver) | Secrets Store CSI driver for Kubernetes secrets - Integrates secrets stores with Kubernetes via a CSI volume. | kubernetes-sigs | 1577 |
 | 31 |  [kurtosis](https://github.com/kurtosis-tech/kurtosis) | A platform for packaging and launching blockchain infra. Think docker compose for blockchain | kurtosis-tech | 561 |
 | 32 |  [kt-connect](https://github.com/alibaba/kt-connect) | A toolkit for Integrating with your kubernetes dev environment more efficiently | alibaba | 1679 |
-| 33 |  [ollama](https://github.com/ollama/ollama) | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | ollama | 189901 |
+| 33 |  [ollama](https://github.com/ollama/ollama) | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | ollama | 189995 |
 | 34 |  [dockerfile-templater](https://github.com/bossm8/dockerfile-templater) | GO utility to generate Dockerfiles in different variants from yml data | bossm8 | 20 |
 | 35 |  [Dingtalk-Wenxin](https://github.com/ConnectAI-E/Dingtalk-Wenxin) | 🍍  钉钉 × 文心一言 = 擅长中文超级伙伴 | ConnectAI-E | 12 |
 | 36 |  [aws-auth-operator](https://github.com/gp42/aws-auth-operator) | Kubernetes operator to manage aws-auth ConfigMap for AWS EKS | gp42 | 18 |
-| 37 |  [aws-iam-authenticator](https://github.com/kubernetes-sigs/aws-iam-authenticator) | A tool to use AWS IAM credentials to authenticate to a Kubernetes cluster | kubernetes-sigs | 2338 |
-| 38 |  [devbox](https://github.com/jetify-com/devbox) | Instant, easy, and predictable development environments | jetify-com | 12515 |
+| 37 |  [aws-iam-authenticator](https://github.com/kubernetes-sigs/aws-iam-authenticator) | A tool to use AWS IAM credentials to authenticate to a Kubernetes cluster | kubernetes-sigs | 2337 |
+| 38 |  [devbox](https://github.com/jetify-com/devbox) | Instant, easy, and predictable development environments | jetify-com | 12517 |
 | 39 |  [pulumi-aws](https://github.com/pulumi/pulumi-aws) | An Amazon Web Services (AWS) Pulumi resource package, providing multi-language access to AWS | pulumi | 580 |
-| 40 |  [LocalAI](https://github.com/mudler/LocalAI) | LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. | mudler | 50822 |
-| 41 |  [pulumi](https://github.com/pulumi/pulumi) | Pulumi - Infrastructure as Code in any programming language 🚀 | pulumi | 25993 |
+| 40 |  [LocalAI](https://github.com/mudler/LocalAI) | LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. | mudler | 50836 |
+| 41 |  [pulumi](https://github.com/pulumi/pulumi) | Pulumi - Infrastructure as Code in any programming language 🚀 | pulumi | 25998 |
 | 42 |  [dockle](https://github.com/goodwithtech/dockle) | Container Image Linter for Security, Helping build the Best-Practice Docker Image, Easy to start | goodwithtech | 3305 |
 | 43 |  [mindthegap](https://github.com/mesosphere/mindthegap) | Easily create and use bundles for air-gapped environments | mesosphere | 93 |
 | 44 |  [gojq](https://github.com/itchyny/gojq) | Pure Go implementation of jq | itchyny | 3827 |
@@ -568,30 +568,30 @@
 | 48 |  [kaniko](https://github.com/cloudbees-io/kaniko) |  | cloudbees-io | 1 |
 | 49 |  [envplate](https://github.com/kreuzwerker/envplate) | Docker-friendly trivial templating for configuration files using environment keys | kreuzwerker | 342 |
 | 50 |  [checkout](https://github.com/cloudbees-io/checkout) |  | cloudbees-io | 2 |
-| 51 |  [act](https://github.com/nektos/act) | Run your GitHub Actions locally 🚀 | nektos | 72917 |
+| 51 |  [act](https://github.com/nektos/act) | Run your GitHub Actions locally 🚀 | nektos | 72924 |
 | 52 |  [manifest-tool](https://github.com/estesp/manifest-tool) | Command line tool to create and query container image manifest list/indexes | estesp | 842 |
 | 53 |  [dingtalk](https://github.com/zhaoyunxing92/dingtalk) | go版本的钉钉开发api | zhaoyunxing92 | 172 |
 | 54 |  [gitlab-dingtalk-webhook](https://github.com/AGou-ops/gitlab-dingtalk-webhook) | golang开发的Gitlab钉钉机器人通知 | AGou-ops | 8 |
 | 55 |  [practical-crypto](https://github.com/warm3snow/practical-crypto) |  | warm3snow | 15 |
 | 56 |  [gendry](https://github.com/didi/gendry) | a golang library for sql builder | didi | 1627 |
-| 57 |  [cfssl](https://github.com/cloudflare/cfssl) | CFSSL: Cloudflare&#39;s PKI and TLS toolkit | cloudflare | 9538 |
+| 57 |  [cfssl](https://github.com/cloudflare/cfssl) | CFSSL: Cloudflare&#39;s PKI and TLS toolkit | cloudflare | 9539 |
 | 58 |  [patch-operator](https://github.com/redhat-cop/patch-operator) | An operator to apply patches to Kubernetes objects in a declarative way. | redhat-cop | 130 |
 | 59 |  [aperture](https://github.com/fluxninja/aperture) | Rate limiting, caching, and request prioritization for modern workloads | fluxninja | 731 |
 | 60 |  [packer-plugin-arm-image](https://github.com/solo-io/packer-plugin-arm-image) | Packer plugin for ARM images | solo-io | 435 |
 | 61 |  [packer-plugin-builder-arm](https://github.com/mkaczanowski/packer-plugin-builder-arm) | Packer plugin to build ARM images | mkaczanowski | 330 |
 | 62 |  [packer-plugin-qemu](https://github.com/hashicorp/packer-plugin-qemu) | Packer plugin for QEMU Builder | hashicorp | 87 |
-| 63 |  [sh](https://github.com/mvdan/sh) | A shell parser, formatter, and interpreter with bash and zsh support; includes shfmt | mvdan | 9264 |
+| 63 |  [sh](https://github.com/mvdan/sh) | A shell parser, formatter, and interpreter with bash and zsh support; includes shfmt | mvdan | 9265 |
 | 64 |  [kube-trigger](https://github.com/kubevela/kube-trigger) | kube-trigger watches events and triggers actions in a programmable way. | kubevela | 55 |
 | 65 |  [configurator](https://github.com/gopaddle-io/configurator) | Synchronize and Version Control ConfigMaps &amp; Secrets across Deployment Rollouts. | gopaddle-io | 114 |
 | 66 |  [github-datasource](https://github.com/grafana/github-datasource) | The GitHub data source lets you visualize GitHub data in Grafana dashboards | grafana | 311 |
 | 67 |  [terraform-provider-cloudinit](https://github.com/hashicorp/terraform-provider-cloudinit) | Utility provider that exposes the cloudinit_config data source which renders a multipart MIME configuration for use with cloud-init (previously available as the template_cloudinit_config resource in the template provider) | hashicorp | 132 |
-| 68 |  [zitadel](https://github.com/zitadel/zitadel) | ZITADEL - Identity infrastructure, simplified for you. | zitadel | 15789 |
-| 69 |  [casdoor](https://github.com/casdoor/casdoor) | An open-source Agent-first Identity and Access Management (IAM) /LLM MCP &amp; agent gateway and auth server with web UI supporting OpenClaw, MCP, OAuth, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, Face ID, Google Workspace, Azure AD | casdoor | 15077 |
+| 68 |  [zitadel](https://github.com/zitadel/zitadel) | ZITADEL - Identity infrastructure, simplified for you. | zitadel | 15802 |
+| 69 |  [casdoor](https://github.com/casdoor/casdoor) | An open-source Agent-first Identity and Access Management (IAM) /LLM MCP &amp; agent gateway and auth server with web UI supporting OpenClaw, MCP, OAuth, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, Face ID, Google Workspace, Azure AD | casdoor | 15079 |
 | 70 |  [crdoc](https://github.com/fybrik/crdoc) | Generate markdown documentation from Kubernetes Custom Resource Definition (CRD) YAML files | fybrik | 88 |
 | 71 |  [grpcurl](https://github.com/fullstorydev/grpcurl) | Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers | fullstorydev | 12902 |
 | 72 |  [juicesync](https://github.com/juicedata/juicesync) | A tool to move your data between any clouds or regions. | juicedata | 596 |
-| 73 |  [ketch](https://github.com/theketchio/ketch) | Ketch is an application delivery framework that facilitates the deployment and management of applications on Kubernetes using a simple command line interface | theketchio | 658 |
-| 74 |  [kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) | Kubebuilder - SDK for building Kubernetes APIs using CRDs | kubernetes-sigs | 9389 |
+| 73 |  [ketch](https://github.com/theketchio/ketch) | Ketch is an application delivery framework that facilitates the deployment and management of applications on Kubernetes using a simple command line interface | theketchio | 657 |
+| 74 |  [kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) | Kubebuilder - SDK for building Kubernetes APIs using CRDs | kubernetes-sigs | 9391 |
 | 75 |  [kubeclipper](https://github.com/kubeclipper/kubeclipper) | Manage kubernetes in the most light and convenient way ☸️ | kubeclipper | 450 |
 | 76 |  [kubeconform](https://github.com/yannh/kubeconform) | A FAST Kubernetes manifests validator, with support for Custom Resources! | yannh | 3285 |
 | 77 |  [loft](https://github.com/loft-sh/loft) | Namespace &amp; Virtual Cluster Manager for Kubernetes - Lightweight Virtual Clusters, Self-Service Provisioning for Engineers and 70% Cost Savings with Sleep Mode | loft-sh | 850 |
@@ -600,14 +600,14 @@
 | 80 |  [grpc-client-cli](https://github.com/vadimi/grpc-client-cli) | generic gRPC command line client | vadimi | 309 |
 | 81 |  [http-downloader](https://github.com/LinuxSuRen/http-downloader) | hd — a threaded HTTP downloader and CLI installer for GitHub release assets: install, search and upgrade tools by short name via the hd-home registry, with GitHub proxy acceleration and a built-in web console. | LinuxSuRen | 52 |
 | 82 |  [layerform](https://github.com/briefercloud/layerform) | Layerform helps engineers create reusable environment stacks using plain .tf files. Ideal for multiple &#34;staging&#34; environments. | briefercloud | 1200 |
-| 83 |  [k2tf](https://github.com/sl1pm4t/k2tf) | Kubernetes YAML to Terraform HCL converter | sl1pm4t | 1232 |
+| 83 |  [k2tf](https://github.com/sl1pm4t/k2tf) | Kubernetes YAML to Terraform HCL converter | sl1pm4t | 1231 |
 | 84 |  [pluralith-cli](https://github.com/Pluralith/pluralith-cli) | A tool for Terraform state visualisation and automated generation of infrastructure documentation | Pluralith | 859 |
 | 85 |  [rover](https://github.com/im2nguyen/rover) | Interactive Terraform visualization. State and configuration explorer. | im2nguyen | 3355 |
 | 86 |  [terraboard](https://github.com/camptocamp/terraboard) | :earth_africa: :clipboard:  A web dashboard to inspect Terraform States | camptocamp | 2011 |
 | 87 |  [terraform-operator](https://github.com/GalleyBytes/terraform-operator) | A Kubernetes CRD to handle terraform operations | GalleyBytes | 378 |
-| 88 |  [terraformer](https://github.com/GoogleCloudPlatform/terraformer) | CLI tool to generate terraform files from existing infrastructure (reverse Terraform). Infrastructure to Code | GoogleCloudPlatform | 14538 |
-| 89 |  [terragrunt](https://github.com/gruntwork-io/terragrunt) | Terragrunt is a flexible orchestration tool that allows Infrastructure as Code written in OpenTofu/Terraform to scale. | gruntwork-io | 9958 |
-| 90 |  [opentofu](https://github.com/opentofu/opentofu) | OpenTofu lets you declaratively manage your cloud infrastructure. | opentofu | 31174 |
+| 88 |  [terraformer](https://github.com/GoogleCloudPlatform/terraformer) | CLI tool to generate terraform files from existing infrastructure (reverse Terraform). Infrastructure to Code | GoogleCloudPlatform | 14537 |
+| 89 |  [terragrunt](https://github.com/gruntwork-io/terragrunt) | Terragrunt is a flexible orchestration tool that allows Infrastructure as Code written in OpenTofu/Terraform to scale. | gruntwork-io | 9959 |
+| 90 |  [opentofu](https://github.com/opentofu/opentofu) | OpenTofu lets you declaratively manage your cloud infrastructure. | opentofu | 31183 |
 | 91 |  [otf](https://github.com/leg100/otf) | An open source alternative to terraform enterprise. | leg100 | 716 |
 | 92 |  [kube-oidc-proxy](https://github.com/jetstack/kube-oidc-proxy) | Reverse proxy to authenticate to managed Kubernetes API servers via OIDC. | jetstack | 474 |
 | 93 |  [IngressMonitorController](https://github.com/stakater/IngressMonitorController) | A Kubernetes controller to watch ingresses and create liveness alerts for your apps/microservices in UptimeRobot, StatusCake, Pingdom, etc.  – [✩Star] if you&#39;re using it! | stakater | 752 |
@@ -617,19 +617,19 @@
 | 97 |  [net-exporter](https://github.com/giantswarm/net-exporter) | A Prometheus exporter for exposing network information in Kubernetes clusters | giantswarm | 46 |
 | 98 |  [k8s-event-logger](https://github.com/max-rocket-internet/k8s-event-logger) | Watches k8s cluster events and logs them to stdout in JSON | max-rocket-internet | 269 |
 | 99 |  [goflow2](https://github.com/netsampler/goflow2) | High performance sFlow/IPFIX/NetFlow Collector | netsampler | 836 |
-| 100 |  [kube-bench](https://github.com/aquasecurity/kube-bench) | Checks whether Kubernetes is deployed according to security best practices as defined in the CIS Kubernetes Benchmark | aquasecurity | 8295 |
+| 100 |  [kube-bench](https://github.com/aquasecurity/kube-bench) | Checks whether Kubernetes is deployed according to security best practices as defined in the CIS Kubernetes Benchmark | aquasecurity | 8296 |
 | 101 |  [missing-container-metrics](https://github.com/draganm/missing-container-metrics) | Prometheus exporter for container metrics cAdvisor won&#39;t give you | draganm | 176 |
 | 102 |  [scope](https://github.com/weaveworks/scope) | Monitoring, visualisation &amp; management for Docker &amp; Kubernetes | weaveworks | 5903 |
-| 103 |  [kubeshark](https://github.com/kubeshark/kubeshark) | eBPF-powered network observability for Kubernetes. Indexes L4/L7 traffic with full K8s context, decrypts TLS without keys. Queryable by AI agents via MCP and humans via dashboard. | kubeshark | 12174 |
+| 103 |  [kubeshark](https://github.com/kubeshark/kubeshark) | eBPF-powered network observability for Kubernetes. Indexes L4/L7 traffic with full K8s context, decrypts TLS without keys. Queryable by AI agents via MCP and humans via dashboard. | kubeshark | 12178 |
 | 104 |  [goalert](https://github.com/target/goalert) | Open source on-call scheduling, automated escalations, and notifications so you never miss a critical alert | target | 2906 |
-| 105 |  [woodpecker](https://github.com/woodpecker-ci/woodpecker) | Woodpecker is a simple, yet powerful CI/CD engine with great extensibility. | woodpecker-ci | 8367 |
+| 105 |  [woodpecker](https://github.com/woodpecker-ci/woodpecker) | Woodpecker is a simple, yet powerful CI/CD engine with great extensibility. | woodpecker-ci | 8368 |
 | 106 |  [zadig](https://github.com/koderover/zadig) | Zadig: An AI-powered, cloud-native, distributed DevOps platform designed for developers | koderover | 3292 |
 | 107 |  [kor](https://github.com/yonahd/kor) | A Golang Tool to discover unused Kubernetes Resources | yonahd | 1914 |
 | 108 |  [aws-service-operator](https://github.com/amazon-archives/aws-service-operator) | AWS Service Operator allows you to create AWS resources using kubectl. | amazon-archives | 725 |
 | 109 |  [amazon-vpc-resource-controller-k8s](https://github.com/aws/amazon-vpc-resource-controller-k8s) | Controller for managing Trunk &amp; Branch Network Interfaces on EKS Cluster using Security Group For Pod feature and IPv4 Addresses for Windows Node. | aws | 106 |
 | 110 |  [iam-controller](https://github.com/aws-controllers-k8s/iam-controller) | ACK service controller for AWS Identity and Access Management (IAM) | aws-controllers-k8s | 65 |
-| 111 |  [atlantis](https://github.com/runatlantis/atlantis) | Terraform Pull Request Automation | runatlantis | 9395 |
-| 112 |  [helmfile](https://github.com/helmfile/helmfile) | Declaratively deploy your Kubernetes manifests, Kustomize configs, and Charts as Helm releases. Generate all-in-one manifests for use with ArgoCD. | helmfile | 5242 |
+| 111 |  [atlantis](https://github.com/runatlantis/atlantis) | Terraform Pull Request Automation | runatlantis | 9397 |
+| 112 |  [helmfile](https://github.com/helmfile/helmfile) | Declaratively deploy your Kubernetes manifests, Kustomize configs, and Charts as Helm releases. Generate all-in-one manifests for use with ArgoCD. | helmfile | 5243 |
 | 113 |  [netobserv-operator](https://github.com/netobserv/netobserv-operator) | A Kubernetes operator for network observability | netobserv | 274 |
 | 114 |  [warrant](https://github.com/warrant-dev/warrant) | Warrant is a highly scalable, centralized authorization service based on Google Zanzibar. Use it to define, enforce, query, and audit application authorization and access control. | warrant-dev | 1338 |
 | 115 |  [nixery](https://github.com/tazjin/nixery) | Container registry which transparently builds images using the Nix package manager. Canonical repository is https://cs.tvl.fyi/depot/-/tree/tools/nixery | tazjin | 2029 |
@@ -647,65 +647,65 @@
 | 127 |  [hajimari](https://github.com/toboshii/hajimari) | Hajimari is a beautiful &amp; customizable browser startpage/dashboard with Kubernetes application discovery. | toboshii | 821 |
 | 128 |  [ingress-operator](https://github.com/openfaas/ingress-operator) | Custom domains, paths and TLS for your OpenFaaS Functions | openfaas | 71 |
 | 129 |  [yaml-vault](https://github.com/Jimdo/yaml-vault) | yaml-vault is a small utility to import data from a YAML file to Vault or export keys from Vault into a YAML file | Jimdo | 7 |
-| 130 |  [vault-secrets-webhook](https://github.com/bank-vaults/vault-secrets-webhook) | A Kubernetes mutating webhook that makes direct secret injection into Pods possible. | bank-vaults | 89 |
+| 130 |  [vault-secrets-webhook](https://github.com/bank-vaults/vault-secrets-webhook) | A Kubernetes mutating webhook that makes direct secret injection into Pods possible. | bank-vaults | 88 |
 | 131 |  [error-pages](https://github.com/tarampampam/error-pages) | 🪂 Tiny, zero-dep HTTP server &amp; Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more | tarampampam | 1520 |
-| 132 |  [coroot](https://github.com/coroot/coroot) | Coroot is an open-source observability and APM tool with AI-powered Root Cause Analysis. It combines metrics, logs, traces, continuous profiling, and SLO-based alerting with predefined dashboards and inspections. | coroot | 8052 |
-| 133 |  [coraza](https://github.com/corazawaf/coraza) | OWASP Coraza WAF is a golang modsecurity compatible web application firewall library | corazawaf | 4103 |
+| 132 |  [coroot](https://github.com/coroot/coroot) | Coroot is an open-source observability and APM tool with AI-powered Root Cause Analysis. It combines metrics, logs, traces, continuous profiling, and SLO-based alerting with predefined dashboards and inspections. | coroot | 8051 |
+| 133 |  [coraza](https://github.com/corazawaf/coraza) | OWASP Coraza WAF is a golang modsecurity compatible web application firewall library | corazawaf | 4104 |
 | 134 |  [config-reloader-sidecar](https://github.com/Pluies/config-reloader-sidecar) | Sidecar to watch a config folder and reload a process when it changes | Pluies | 54 |
-| 135 |  [1Panel](https://github.com/1Panel-dev/1Panel) | 🔥 1Panel is a modern, open-source Linux server management panel and a lightweight AI management platform. 1Panel 是专门为 AI 服务器打造的管理面板。 | 1Panel-dev | 37634 |
-| 136 |  [digger](https://github.com/diggerhq/digger) | Digger is an open source IaC orchestration tool. Digger allows you to run IaC in your existing CI pipeline ⚡️ | diggerhq | 5110 |
-| 137 |  [NTrace-core](https://github.com/nxtrace/NTrace-core) | NextTrace, an open source visual route tracking CLI tool | nxtrace | 8413 |
-| 138 |  [pop](https://github.com/charmbracelet/pop) | Send emails from your terminal 📬 | charmbracelet | 2941 |
+| 135 |  [1Panel](https://github.com/1Panel-dev/1Panel) | 🔥 1Panel is a modern, open-source Linux server management panel and a lightweight AI management platform. 1Panel 是专门为 AI 服务器打造的管理面板。 | 1Panel-dev | 37641 |
+| 136 |  [digger](https://github.com/diggerhq/digger) | Digger is an open source IaC orchestration tool. Digger allows you to run IaC in your existing CI pipeline ⚡️ | diggerhq | 5115 |
+| 137 |  [NTrace-core](https://github.com/nxtrace/NTrace-core) | NextTrace, an open source visual route tracking CLI tool | nxtrace | 8417 |
+| 138 |  [pop](https://github.com/charmbracelet/pop) | Send emails from your terminal 📬 | charmbracelet | 2943 |
 | 139 |  [consul-registration-hook](https://github.com/allegro/consul-registration-hook) | Hook that can be used for synchronous registration and deregistration in Consul discovery service on Kubernetes or Mesos cluster with Allegro executor | allegro | 17 |
-| 140 |  [sops-secrets-operator](https://github.com/isindir/sops-secrets-operator) | Kubernetes SOPS secrets operator | isindir | 479 |
+| 140 |  [sops-secrets-operator](https://github.com/isindir/sops-secrets-operator) | Kubernetes SOPS secrets operator | isindir | 480 |
 | 141 |  [mods](https://github.com/charmbracelet/mods) | AI on the command line | charmbracelet | 4519 |
-| 142 |  [vhs](https://github.com/charmbracelet/vhs) | Your CLI home video recorder 📼 | charmbracelet | 21655 |
+| 142 |  [vhs](https://github.com/charmbracelet/vhs) | Your CLI home video recorder 📼 | charmbracelet | 21648 |
 | 143 |  [container-canary](https://github.com/NVIDIA/container-canary) | A tool for testing and validating container requirements against versioned manifests | NVIDIA | 308 |
 | 144 |  [clive](https://github.com/koki-develop/clive) | ⚡ Automates terminal operations. | koki-develop | 395 |
-| 145 |  [chezmoi](https://github.com/twpayne/chezmoi) | Manage your dotfiles across multiple diverse machines, securely. | twpayne | 22535 |
-| 146 |  [bubbletea](https://github.com/charmbracelet/bubbletea) | A powerful little TUI framework 🏗 | charmbracelet | 46128 |
+| 145 |  [chezmoi](https://github.com/twpayne/chezmoi) | Manage your dotfiles across multiple diverse machines, securely. | twpayne | 22542 |
+| 146 |  [bubbletea](https://github.com/charmbracelet/bubbletea) | A powerful little TUI framework 🏗 | charmbracelet | 46130 |
 | 147 |  [wishlist](https://github.com/charmbracelet/wishlist) | The SSH directory ✨ | charmbracelet | 1679 |
-| 148 |  [wish](https://github.com/charmbracelet/wish) | Make SSH apps, just like that! 💫 | charmbracelet | 5626 |
+| 148 |  [wish](https://github.com/charmbracelet/wish) | Make SSH apps, just like that! 💫 | charmbracelet | 5627 |
 | 149 |  [chroma](https://github.com/alecthomas/chroma) | A general purpose syntax highlighter in pure Go | alecthomas | 5099 |
 | 150 |  [goldmark](https://github.com/yuin/goldmark) | :trophy: The Golden Swiss Army Knife for markdown processing. 100% CommonMark compliant, AST w/ CST, Extensible, Fast, CJK-friendly. | yuin | 5130 |
-| 151 |  [litestream](https://github.com/benbjohnson/litestream) | Streaming replication for SQLite. | benbjohnson | 14888 |
+| 151 |  [litestream](https://github.com/benbjohnson/litestream) | Streaming replication for SQLite. | benbjohnson | 14875 |
 | 152 |  [csi-driver](https://github.com/cert-manager/csi-driver) | A Kubernetes CSI plugin to automatically mount signed certificates to Pods using ephemeral volumes | cert-manager | 249 |
 | 153 |  [pack](https://github.com/buildpacks/pack) | CLI for building apps using Cloud Native Buildpacks | buildpacks | 3033 |
 | 154 |  [dockerize](https://github.com/powerman/dockerize) | Utility to simplify running applications in docker containers | powerman | 194 |
 | 155 |  [dlayer](https://github.com/orisano/dlayer) | dlayer is docker layer analyzer. | orisano | 448 |
 | 156 |  [swirl](https://github.com/cuigh/swirl) | A web UI for Docker, focused on swarm cluster. | cuigh | 666 |
 | 157 |  [devpod](https://github.com/loft-sh/devpod) | Codespaces but open-source, client-only and unopinionated: Works with any IDE and lets you use any cloud, kubernetes or just localhost docker. | loft-sh | 15366 |
-| 158 |  [nginx-ui](https://github.com/0xJacky/nginx-ui) | Yet another WebUI for Nginx | 0xJacky | 11962 |
+| 158 |  [nginx-ui](https://github.com/0xJacky/nginx-ui) | Yet another WebUI for Nginx | 0xJacky | 11964 |
 | 159 |  [blueking-apigateway-operator](https://github.com/TencentBlueKing/blueking-apigateway-operator) | 蓝鲸 API 网关 - Operator  (Archived, moved to https://github.com/TencentBlueKing/blueking-apigateway) | TencentBlueKing | 16 |
 | 160 |  [soft-serve](https://github.com/charmbracelet/soft-serve) | The mighty, self-hostable Git server for the command line🍦 | charmbracelet | 7268 |
 | 161 |  [stackrox](https://github.com/stackrox/stackrox) | The StackRox Kubernetes Security Platform performs a risk analysis of the container environment, delivers visibility and runtime alerts, and provides recommendations to proactively improve security by hardening the environment. | stackrox | 1314 |
 | 162 |  [snclient](https://github.com/ConSol-Monitoring/snclient) | SNClient - Cross platform monitoring agent | ConSol-Monitoring | 77 |
-| 163 |  [migrate](https://github.com/golang-migrate/migrate) | Database migrations. CLI and Golang library. | golang-migrate | 19253 |
+| 163 |  [migrate](https://github.com/golang-migrate/migrate) | Database migrations. CLI and Golang library. | golang-migrate | 19241 |
 | 164 |  [flintlock](https://github.com/liquidmetal-dev/flintlock) | Lock, Stock, and Two Smoking MicroVMs. Create and manage the lifecycle of MicroVMs backed by containerd. | liquidmetal-dev | 1541 |
-| 165 |  [atmos](https://github.com/cloudposse/atmos) | 👽 Terraform Orchestration Tool for DevOps. Keep environment configuration DRY with hierarchical imports of configurations, inheritance, and WAY more. Native support for Terraform and Helmfile. | cloudposse | 1430 |
-| 166 |  [incus](https://github.com/lxc/incus) | Powerful system container and virtual machine manager | lxc | 6885 |
-| 167 |  [kopia](https://github.com/kopia/kopia) | Cross-platform backup tool for Windows, macOS &amp; Linux with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication. CLI and GUI included. | kopia | 15139 |
+| 165 |  [atmos](https://github.com/cloudposse/atmos) | 👽 Terraform Orchestration Tool for DevOps. Keep environment configuration DRY with hierarchical imports of configurations, inheritance, and WAY more. Native support for Terraform and Helmfile. | cloudposse | 1432 |
+| 166 |  [incus](https://github.com/lxc/incus) | Powerful system container and virtual machine manager | lxc | 6892 |
+| 167 |  [kopia](https://github.com/kopia/kopia) | Cross-platform backup tool for Windows, macOS &amp; Linux with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication. CLI and GUI included. | kopia | 15129 |
 | 168 |  [gimlet](https://github.com/gimlet-io/gimlet) | Deployment tool built on Kubernetes to make the deploy, preview and rollback workflows accessible to everyone. | gimlet-io | 351 |
-| 169 |  [excelize](https://github.com/qax-os/excelize) | Go language library for reading and writing Microsoft Excel™ (XLAM / XLSM / XLSX / XLTM / XLTX) spreadsheets | qax-os | 21175 |
+| 169 |  [excelize](https://github.com/qax-os/excelize) | Go language library for reading and writing Microsoft Excel™ (XLAM / XLSM / XLSX / XLTM / XLTX) spreadsheets | qax-os | 21177 |
 | 170 |  [shardingsphere-on-cloud](https://github.com/apache/shardingsphere-on-cloud) | A collection of tools and best practices to take ShardingSphere into the cloud | apache | 87 |
-| 171 |  [tsuru](https://github.com/tsuru/tsuru) | Open source and extensible Platform as a Service (PaaS). | tsuru | 5336 |
+| 171 |  [tsuru](https://github.com/tsuru/tsuru) | Open source and extensible Platform as a Service (PaaS). | tsuru | 5335 |
 | 172 |  [policy-reporter](https://github.com/kyverno/policy-reporter) | Monitoring and Observability Tool for the PolicyReport CRD with an optional UI. | kyverno | 396 |
-| 173 |  [dbmate](https://github.com/amacneil/dbmate) | 🚀 A lightweight, framework-agnostic database migration tool. | amacneil | 7595 |
-| 174 |  [goose](https://github.com/pressly/goose) | A database migration tool. Supports SQL migrations and Go functions. | pressly | 11928 |
-| 175 |  [atlas](https://github.com/ariga/atlas) | Declarative schema migrations with schema-as-code workflows | ariga | 8873 |
-| 176 |  [database-lab-engine](https://github.com/postgres-ai/database-lab-engine) | DBLab enables 🖖 database branching and ⚡️ thin cloning for any Postgres database and empowers DB testing in CI/CD. This optimizes database-related costs while improving time-to-market and software quality. Follow to stay updated. | postgres-ai | 2817 |
+| 173 |  [dbmate](https://github.com/amacneil/dbmate) | 🚀 A lightweight, framework-agnostic database migration tool. | amacneil | 7596 |
+| 174 |  [goose](https://github.com/pressly/goose) | A database migration tool. Supports SQL migrations and Go functions. | pressly | 11925 |
+| 175 |  [atlas](https://github.com/ariga/atlas) | Declarative schema migrations with schema-as-code workflows | ariga | 8874 |
+| 176 |  [database-lab-engine](https://github.com/postgres-ai/database-lab-engine) | DBLab enables 🖖 database branching and ⚡️ thin cloning for any Postgres database and empowers DB testing in CI/CD. This optimizes database-related costs while improving time-to-market and software quality. Follow to stay updated. | postgres-ai | 2819 |
 | 177 |  [pg-syncer](https://github.com/willyrgf/pg-syncer) | [DEPRECATED] PG-Sync is a query-based syncer between PostgreSQL databases. | willyrgf | 8 |
 | 178 |  [webhook](https://github.com/adnanh/webhook) | webhook is a lightweight incoming webhook server to run shell commands | adnanh | 12265 |
 | 179 |  [mqtt-mirror](https://github.com/4nte/mqtt-mirror) | Fork MQTT traffic from broker A to B like it&#39;s potatoes 🥔. | 4nte | 43 |
 | 180 |  [slo-computer](https://github.com/last9/slo-computer) | SLOs, Error windows and alerts are complicated. Here an attempt to make it easy | last9 | 132 |
 | 181 |  [slo-exporter](https://github.com/seznam/slo-exporter) | Slo-exporter computes standardized SLI and SLO metrics based on events coming from various data sources. | seznam | 190 |
-| 182 |  [awesome-cli](https://github.com/umutphp/awesome-cli) | A simple command line tool to give you a fancy command line interface to dive into Awesome lists. | umutphp | 862 |
-| 183 |  [certstrap](https://github.com/square/certstrap) | Tools to bootstrap CAs, certificate requests, and signed certificates. | square | 2461 |
+| 182 |  [awesome-cli](https://github.com/umutphp/awesome-cli) | A simple command line tool to give you a fancy command line interface to dive into Awesome lists. | umutphp | 863 |
+| 183 |  [certstrap](https://github.com/square/certstrap) | Tools to bootstrap CAs, certificate requests, and signed certificates. | square | 2462 |
 | 184 |  [doozerd](https://github.com/ha/doozerd) | A consistent distributed data store. | ha | 3245 |
 | 185 |  [fx](https://github.com/antonmedv/fx) | Terminal JSON viewer &amp; processor | antonmedv | 20741 |
-| 186 |  [cloudnative-pg](https://github.com/cloudnative-pg/cloudnative-pg) | The most popular Kubernetes Operator for PostgreSQL. | cloudnative-pg | 9730 |
-| 187 |  [pgroll](https://github.com/xataio/pgroll) | PostgreSQL zero-downtime migrations made easy | xataio | 6642 |
-| 188 |  [dagger](https://github.com/dagger/dagger) | Automation engine to build, test and ship any codebase. Runs locally, in CI, or directly in the cloud | dagger | 16691 |
+| 186 |  [cloudnative-pg](https://github.com/cloudnative-pg/cloudnative-pg) | The most popular Kubernetes Operator for PostgreSQL. | cloudnative-pg | 9734 |
+| 187 |  [pgroll](https://github.com/xataio/pgroll) | PostgreSQL zero-downtime migrations made easy | xataio | 6643 |
+| 188 |  [dagger](https://github.com/dagger/dagger) | Automation engine to build, test and ship any codebase. Runs locally, in CI, or directly in the cloud | dagger | 16692 |
 | 189 |  [kpng](https://github.com/kubernetes-retired/kpng) | [EOL] Reworking kube-proxy&#39;s architecture | kubernetes-retired | 240 |
 | 190 |  [eraser](https://github.com/eraser-dev/eraser) | 🧹 Cleaning up images from Kubernetes nodes | eraser-dev | 628 |
 | 191 |  [kube-burner](https://github.com/kube-burner/kube-burner) | Kubernetes performance and scale test orchestration framework written in golang | kube-burner | 817 |
@@ -718,16 +718,16 @@
 | 198 |  [build](https://github.com/shipwright-io/build) | Shipwright - a framework for building container images on Kubernetes | shipwright-io | 831 |
 | 199 |  [ksctl](https://github.com/ksctl/ksctl) | Simplified Kubernetes Clusters Lifecycle Management (Core) | ksctl | 267 |
 | 200 |  [timoni](https://github.com/stefanprodan/timoni) | Timoni is a package manager for Kubernetes, powered by CUE and inspired by Helm. | stefanprodan | 2033 |
-| 201 |  [unlocker](https://github.com/DrDonk/unlocker) | VMware macOS utilities | DrDonk | 4430 |
+| 201 |  [unlocker](https://github.com/DrDonk/unlocker) | VMware macOS utilities | DrDonk | 4432 |
 | 202 |  [casbin-gateway](https://github.com/apache/casbin-gateway) | See what every AI coding agent on your machine is doing, and whether the API behind it is the one you paid for. Claude Code, Codex, Cursor, Gemini CLI and more: one endpoint for 44 model vendors, A–F API authenticity grading, per-agent permissions, usage and prompt records. | apache | 657 |
 | 203 |  [bfe](https://github.com/bfenetworks/bfe) | A modern layer 7 load balancer from baidu | bfenetworks | 6278 |
 | 204 |  [neko-rooms](https://github.com/m1k1o/neko-rooms) | Selfhosted collaborative browser - room management for n.eko | m1k1o | 781 |
 | 205 |  [homer-service-discovery](https://github.com/calvinbui/homer-service-discovery) | 🔍 Automatically discover new self-hosted Docker services for your Homer dashboard | calvinbui | 20 |
 | 206 |  [terramate](https://github.com/terramate-io/terramate) | Open-source Infrastructure as Code (IaC) orchestration platform: GitOps workflows, orchestration, code generation, observability, drift detection, asset management, policies, Slack notifications, and more. Integrates with Terraform, OpenTofu, Terragrunt, Kubernetes, GitHub Actions, GitLab CI/CD, BitBucket Pipelines, and any other CI/CD platform. | terramate-io | 3652 |
-| 207 |  [sloth](https://github.com/slok/sloth) | 🦥 Easy and simple Prometheus SLO (service level objectives) generator | slok | 2585 |
-| 208 |  [v2rayA](https://github.com/v2rayA/v2rayA) | A web client for its own Xray-based core with global transparent proxy on Linux, Windows and macOS. | v2rayA | 15962 |
-| 209 |  [zarf](https://github.com/zarf-dev/zarf) | The Airgap Native Package Manager for Kubernetes | zarf-dev | 2125 |
-| 210 |  [v2ray-core](https://github.com/v2fly/v2ray-core) | A platform for building proxies to bypass network restrictions. | v2fly | 34849 |
+| 207 |  [sloth](https://github.com/slok/sloth) | 🦥 Easy and simple Prometheus SLO (service level objectives) generator | slok | 2586 |
+| 208 |  [v2rayA](https://github.com/v2rayA/v2rayA) | A web client for its own Xray-based core with global transparent proxy on Linux, Windows and macOS. | v2rayA | 15965 |
+| 209 |  [zarf](https://github.com/zarf-dev/zarf) | The Airgap Native Package Manager for Kubernetes | zarf-dev | 2126 |
+| 210 |  [v2ray-core](https://github.com/v2fly/v2ray-core) | A platform for building proxies to bypass network restrictions. | v2fly | 34855 |
 | 211 |  [rig](https://github.com/rigdev/rig) | The DevEx &amp; Application-layer for your Internal Developer Platform ⛵ | rigdev | 1059 |
 | 212 |  [k8s-sentry](https://github.com/wichert/k8s-sentry) | Report kubernetes events to Sentry | wichert | 99 |
 | 213 |  [pvc-autoresizer](https://github.com/topolvm/pvc-autoresizer) | Auto-resize PersistentVolumeClaim objects based on Prometheus metrics | topolvm | 426 |
@@ -736,35 +736,35 @@
 | 216 |  [kubenurse](https://github.com/postfinance/kubenurse) | Kubernetes network monitoring | postfinance | 501 |
 | 217 |  [go-ldap-admin](https://github.com/opsre/go-ldap-admin) | 🌉 基于Go+Vue实现的openLDAP后台管理项目 | opsre | 2032 |
 | 218 |  [skywalking-kubernetes-event-exporter](https://github.com/apache/skywalking-kubernetes-event-exporter) | Export Kubernetes events to Apache SkyWalking OAP. | apache | 39 |
-| 219 |  [filestash](https://github.com/mickael-kerjean/filestash) | :file_folder: Universal File Management Platform (for humans and agents) | mickael-kerjean | 14973 |
-| 220 |  [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | VictoriaMetrics: fast, cost-effective monitoring solution and time series database | VictoriaMetrics | 18420 |
-| 221 |  [gluetun](https://github.com/passteque/gluetun) | VPN client in a thin Docker container for multiple VPN providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a few proxy servers built-in. | passteque | 16385 |
+| 219 |  [filestash](https://github.com/mickael-kerjean/filestash) | :file_folder: Universal File Management Platform (for humans and agents) | mickael-kerjean | 14976 |
+| 220 |  [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | VictoriaMetrics: fast, cost-effective monitoring solution and time series database | VictoriaMetrics | 18417 |
+| 221 |  [gluetun](https://github.com/passteque/gluetun) | VPN client in a thin Docker container for multiple VPN providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a few proxy servers built-in. | passteque | 16393 |
 | 222 |  [yet-another-cloudwatch-exporter](https://github.com/prometheus-community/yet-another-cloudwatch-exporter) | Prometheus exporter for AWS CloudWatch - Discovers services through AWS tags, gets CloudWatch metrics data and provides them as Prometheus metrics with AWS tags as labels | prometheus-community | 1247 |
 | 223 |  [k8s_gateway](https://github.com/ori-edge/k8s_gateway) | A CoreDNS plugin developed by Ori to resolve all types of external Kubernetes resources | ori-edge | 357 |
-| 224 |  [CHAOS](https://github.com/tiagorlampert/CHAOS) | :fire: CHAOS is a free and open-source Remote Administration Tool that allow generate binaries to control remote operating systems. | tiagorlampert | 2864 |
-| 225 |  [neko](https://github.com/m1k1o/neko) | A self hosted virtual browser that runs in docker and uses WebRTC. | m1k1o | 22796 |
+| 224 |  [CHAOS](https://github.com/tiagorlampert/CHAOS) | :fire: CHAOS is a free and open-source Remote Administration Tool that allow generate binaries to control remote operating systems. | tiagorlampert | 2866 |
+| 225 |  [neko](https://github.com/m1k1o/neko) | A self hosted virtual browser that runs in docker and uses WebRTC. | m1k1o | 22803 |
 | 226 |  [Spark](https://github.com/XZB-1248/Spark) | ✨Spark is a web-based, cross-platform and full-featured Remote Administration Tool (RAT) written in Go that allows you control all your devices anywhere. Spark是一个Go编写的，网页UI、跨平台以及多功能的远程控制和监控工具，你可以随时随地监控和控制所有设备。 | XZB-1248 | 2415 |
-| 227 |  [concourse](https://github.com/concourse/concourse) | Concourse is a container-based automation system written in Go. It&#39;s mostly used for CI/CD. | concourse | 7946 |
+| 227 |  [concourse](https://github.com/concourse/concourse) | Concourse is a container-based automation system written in Go. It&#39;s mostly used for CI/CD. | concourse | 7947 |
 | 228 |  [miller](https://github.com/johnkerl/miller) | Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON | johnkerl | 10075 |
 | 229 |  [netmak8s](https://github.com/gravitl/netmak8s) | Cross-cluster service discovery over the fastest possible VPN connections. | gravitl | 35 |
 | 230 |  [vals-operator](https://github.com/digitalis-io/vals-operator) | Kubernetes Operator to sync secrets between different secret backends and Kubernetes | digitalis-io | 169 |
 | 231 |  [addon-controller](https://github.com/projectsveltos/addon-controller) | Sveltos Kubernetes add-on controller programmatically deploys add-ons and applications in tens of clusters. Support for ClusterAPI powered clusters, Helm charts, kustomize ,YAMLs. Sveltos has built-in support for multi-tenancy. | projectsveltos | 601 |
 | 232 |  [ytt-controller](https://github.com/gianlucam76/ytt-controller) | A Carvel YTT  controller. Get ytt files from either Flux source or ConfigMap/Secret. Process them using ytt module. Make output available for Sveltos | gianlucam76 | 6 |
-| 233 |  [openp2p](https://github.com/openp2p-cn/openp2p) | OpenP2P is a lightweight P2P sharing network. Support Cone,Symmetric(NAT1-NAT4),UPNP,IPv6,both UDP&amp;TCP punch. NAT travelsal, sdwan.(P2P内网穿透，组网，联机) | openp2p-cn | 2054 |
+| 233 |  [openp2p](https://github.com/openp2p-cn/openp2p) | OpenP2P is a lightweight P2P sharing network. Support Cone,Symmetric(NAT1-NAT4),UPNP,IPv6,both UDP&amp;TCP punch. NAT travelsal, sdwan.(P2P内网穿透，组网，联机) | openp2p-cn | 2055 |
 | 234 |  [Mirage](https://github.com/gps949/Mirage) | 蜃境：基于Headscale修改的带WebUI开源版本Tailscale控制器 | gps949 | 29 |
-| 235 |  [go-zero](https://github.com/zeromicro/go-zero) | A cloud-native Go microservices framework with cli tool for productivity. | zeromicro | 33465 |
-| 236 |  [opencost](https://github.com/opencost/opencost) | Cost monitoring for Kubernetes workloads and cloud costs | opencost | 6853 |
+| 235 |  [go-zero](https://github.com/zeromicro/go-zero) | A cloud-native Go microservices framework with cli tool for productivity. | zeromicro | 33468 |
+| 236 |  [opencost](https://github.com/opencost/opencost) | Cost monitoring for Kubernetes workloads and cloud costs | opencost | 6855 |
 | 237 |  [KubeCube](https://github.com/kubecube-io/KubeCube) | KubeCube is an open source enterprise-level container platform | kubecube-io | 524 |
-| 238 |  [caddy-security](https://github.com/greenpau/caddy-security) | 🔐 Authentication, Authorization, and Accounting (AAA) App and Plugin for Caddy v2. 💎 Implements Form-Based, Basic, Local, LDAP, OpenID Connect, OAuth 2.0 (Github, Google, Facebook, Okta, etc.), SAML Authentication. MFA/2FA with App Authenticators and Yubico. 💎 Authorization with JWT/PASETO tokens. 🔐 | greenpau | 2295 |
+| 238 |  [caddy-security](https://github.com/greenpau/caddy-security) | 🔐 Authentication, Authorization, and Accounting (AAA) App and Plugin for Caddy v2. 💎 Implements Form-Based, Basic, Local, LDAP, OpenID Connect, OAuth 2.0 (Github, Google, Facebook, Okta, etc.), SAML Authentication. MFA/2FA with App Authenticators and Yubico. 💎 Authorization with JWT/PASETO tokens. 🔐 | greenpau | 2296 |
 | 239 |  [etcd-cloud-operator](https://github.com/Quentin-M/etcd-cloud-operator) | Deploying and managing production-grade etcd clusters on cloud providers: failure recovery, disaster recovery, backups and resizing. | Quentin-M | 232 |
 | 240 |  [helm-patch](https://github.com/bakito/helm-patch) | This plugin helps fixing helm 3 charts | bakito | 9 |
 | 241 |  [ElasticView](https://github.com/1340691923/ElasticView) | 这是一个简单易用的数据治理平台。目前，官方插件支持ElasticSearch，mysql，mongodb,redis,json管理(不再维护) | 1340691923 | 1234 |
 | 242 |  [kubeswitch](https://github.com/danielb42/kubeswitch) | visually select kubernetes context/namespace from tree | danielb42 | 25 |
 | 243 |  [zookeeper-exporter](https://github.com/dabealu/zookeeper-exporter) | zookeeper exporter for prometheus | dabealu | 146 |
-| 244 |  [grafana-operator](https://github.com/grafana/grafana-operator) | An operator for Grafana that installs and manages Grafana instances, Dashboards and Datasources through Kubernetes/OpenShift CRs | grafana | 1395 |
-| 245 |  [kafka_exporter](https://github.com/danielqsj/kafka_exporter) | Kafka exporter for Prometheus | danielqsj | 2543 |
+| 244 |  [grafana-operator](https://github.com/grafana/grafana-operator) | An operator for Grafana that installs and manages Grafana instances, Dashboards and Datasources through Kubernetes/OpenShift CRs | grafana | 1396 |
+| 245 |  [kafka_exporter](https://github.com/danielqsj/kafka_exporter) | Kafka exporter for Prometheus | danielqsj | 2542 |
 | 246 |  [chart-testing](https://github.com/helm/chart-testing) | CLI tool for linting and testing Helm charts | helm | 1648 |
-| 247 |  [gpu-operator](https://github.com/NVIDIA/gpu-operator) | NVIDIA GPU Operator creates, configures, and manages GPUs in Kubernetes | NVIDIA | 3007 |
+| 247 |  [gpu-operator](https://github.com/NVIDIA/gpu-operator) | NVIDIA GPU Operator creates, configures, and manages GPUs in Kubernetes | NVIDIA | 3008 |
 | 248 |  [k8s-device-plugin](https://github.com/NVIDIA/k8s-device-plugin) | NVIDIA device plugin for Kubernetes | NVIDIA | 3942 |
 | 249 |  [koperator](https://github.com/banzaicloud/koperator) | Oh no! Yet another Apache Kafka operator for Kubernetes | banzaicloud | 787 |
 | 250 |  [chartify](https://github.com/kubepack/chartify) | 📈 Generate Helm Charts from Kubernetes objects | kubepack | 231 |
@@ -773,8 +773,8 @@
 | 253 |  [kind](https://github.com/kubernetes-sigs/kind) | Kubernetes IN Docker - local clusters for testing Kubernetes | kubernetes-sigs | 15684 |
 | 254 |  [fortio](https://github.com/fortio/fortio) | Fortio load testing library, command line tool, advanced echo server and web UI in go (golang). Allows to specify a set query-per-second load and record latency histograms and other useful stats. | fortio | 3744 |
 | 255 |  [argo-events](https://github.com/argoproj/argo-events) | Event-driven Automation Framework for Kubernetes | argoproj | 2720 |
-| 256 |  [task](https://github.com/go-task/task) | A fast, cross-platform build tool inspired by Make, designed for modern workflows. | go-task | 16460 |
-| 257 |  [SafeLine](https://github.com/chaitin/SafeLine) | SafeLine is a self-hosted WAF(Web Application Firewall) / reverse proxy to protect your web apps from attacks and exploits. | chaitin | 23596 |
+| 256 |  [task](https://github.com/go-task/task) | A fast, cross-platform build tool inspired by Make, designed for modern workflows. | go-task | 16461 |
+| 257 |  [SafeLine](https://github.com/chaitin/SafeLine) | SafeLine is a self-hosted WAF(Web Application Firewall) / reverse proxy to protect your web apps from attacks and exploits. | chaitin | 23597 |
 | 258 |  [IOXY](https://github.com/NVISOsecurity/IOXY) | MQTT intercepting proxy | NVISOsecurity | 143 |
 | 259 |  [mqtt-proxy](https://github.com/grepplabs/mqtt-proxy) | MQTT Proxy allows MQTT clients to send messages to other messaging systems | grepplabs | 37 |
 | 260 |  [certinfo](https://github.com/pete911/certinfo) | print x509 certificate info | pete911 | 238 |
@@ -782,7 +782,7 @@
 | 262 |  [gitlab-ci-linter](https://github.com/orobardet/gitlab-ci-linter) | This is an automated mirror of the gitlab project. Please use gitlab project as reference: https://gitlab.com/orobardet/gitlab-ci-linter | orobardet | 66 |
 | 263 |  [sshdog](https://github.com/Matir/sshdog) | Small portable SSH server in Go. | Matir | 144 |
 | 264 |  [amazon-eks-ami](https://github.com/awslabs/amazon-eks-ami) | Packer configuration for building a custom EKS AMI | awslabs | 2687 |
-| 265 |  [direnv](https://github.com/direnv/direnv) | unclutter your .profile | direnv | 15586 |
+| 265 |  [direnv](https://github.com/direnv/direnv) | unclutter your .profile | direnv | 15589 |
 | 266 |  [emqx-operator](https://github.com/emqx/emqx-operator) | A Kubernetes Operator for EMQX | emqx | 253 |
 | 267 |  [yamlfmt](https://github.com/google/yamlfmt) | An extensible command line tool or library to format yaml files. | google | 1856 |
 | 268 |  [helmfile-operator](https://github.com/mumoshu/helmfile-operator) | Kubernetes operator that continuously syncs any set of Chart/Kustomize/Manifest fetched from S3/Git/GCS to your cluster | mumoshu | 78 |
@@ -801,14 +801,14 @@
 | 281 |  [kubelogin](https://github.com/int128/kubelogin) | kubectl plugin for Kubernetes OpenID Connect authentication (kubectl oidc-login) | int128 | 2418 |
 | 282 |  [kuberhealthy](https://github.com/kuberhealthy/kuberhealthy) | A Kubernetes operator for running synthetic checks as pods. Works great with Prometheus! | kuberhealthy | 2282 |
 | 283 |  [kube-no-trouble](https://github.com/doitintl/kube-no-trouble) | Easily check your clusters for use of deprecated APIs | doitintl | 3702 |
-| 284 |  [kcp](https://github.com/kcp-dev/kcp) | Kubernetes-like control planes for form-factors and use-cases beyond Kubernetes and container workloads. | kcp-dev | 2863 |
+| 284 |  [kcp](https://github.com/kcp-dev/kcp) | Kubernetes-like control planes for form-factors and use-cases beyond Kubernetes and container workloads. | kcp-dev | 2865 |
 | 285 |  [kube-score](https://github.com/zegl/kube-score) | Kubernetes object analysis with recommendations for improved reliability and security. kube-score actively prevents downtime and bugs in your Kubernetes YAML and Charts. Static code analysis for Kubernetes. | zegl | 3107 |
 | 286 |  [ContainerSSH](https://github.com/ContainerSSH/ContainerSSH) | ContainerSSH: Launch containers on demand | ContainerSSH | 3111 |
-| 287 |  [gatekeeper](https://github.com/open-policy-agent/gatekeeper) | 🐊 Policy Controller for Kubernetes | open-policy-agent | 4308 |
-| 288 |  [coder](https://github.com/coder/coder) | Secure environments for developers and their agents | coder | 17631 |
+| 287 |  [gatekeeper](https://github.com/open-policy-agent/gatekeeper) | 🐊 Policy Controller for Kubernetes | open-policy-agent | 4309 |
+| 288 |  [coder](https://github.com/coder/coder) | Secure environments for developers and their agents | coder | 17635 |
 | 289 |  [opa](https://github.com/open-policy-agent/opa) | Open Policy Agent (OPA) is an open source, general-purpose policy engine. | open-policy-agent | 12580 |
-| 290 |  [dex](https://github.com/dexidp/dex) | OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors | dexidp | 11304 |
-| 291 |  [apptainer](https://github.com/apptainer/apptainer) | Apptainer: Application containers for Linux | apptainer | 2046 |
+| 290 |  [dex](https://github.com/dexidp/dex) | OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors | dexidp | 11306 |
+| 291 |  [apptainer](https://github.com/apptainer/apptainer) | Apptainer: Application containers for Linux | apptainer | 2047 |
 | 292 |  [kubeswitch](https://github.com/danielfoehrKn/kubeswitch) | The kubectx  for operators. | danielfoehrKn | 1208 |
 | 293 |  [tracetest](https://github.com/kubeshop/tracetest) | 🔭 Tracetest - Build integration and end-to-end tests in minutes, instead of days, using OpenTelemetry and trace-based testing. | kubeshop | 1330 |
 | 294 |  [ketall](https://github.com/corneliusweig/ketall) | Like `kubectl get all`, but get really all resources | corneliusweig | 755 |
@@ -817,781 +817,780 @@
 | 297 |  [clusterlint](https://github.com/digitalocean/clusterlint) | A best practices checker for Kubernetes clusters. 🤠 | digitalocean | 599 |
 | 298 |  [kalm](https://github.com/kalmhq/kalm) | Kalm \| Kubernetes AppLication Manager | kalmhq | 431 |
 | 299 |  [skydive](https://github.com/skydive-project/skydive) | An open source real-time network topology and protocols analyzer | skydive-project | 2802 |
-| 300 |  [kiali](https://github.com/kiali/kiali) | Kiali project, observability for the Istio service mesh | kiali | 3652 |
+| 300 |  [kiali](https://github.com/kiali/kiali) | Kiali project, observability for the Istio service mesh | kiali | 3653 |
 | 301 |  [cassandra-operator](https://github.com/instaclustr/cassandra-operator) | Kubernetes operator for Apache Cassandra | instaclustr | 241 |
 | 302 |  [kong-to-apisix](https://github.com/api7/kong-to-apisix) |  | api7 | 20 |
 | 303 |  [xq](https://github.com/sibprogrammer/xq) | Command-line XML and HTML beautifier and content extractor | sibprogrammer | 1166 |
-| 304 |  [caretta](https://github.com/groundcover-com/caretta) | Instant K8s service dependency map, right to your Grafana. | groundcover-com | 2076 |
-| 305 |  [kaf](https://github.com/birdayz/kaf) | Modern CLI for Apache Kafka, written in Go. | birdayz | 2443 |
-| 306 |  [ssl_exporter](https://github.com/ribbybibby/ssl_exporter) | Exports Prometheus metrics for TLS certificates | ribbybibby | 598 |
-| 307 |  [squash](https://github.com/solo-io/squash) | The debugger for microservices | solo-io | 1756 |
-| 308 |  [aws-sso-cli](https://github.com/synfinatic/aws-sso-cli) | A powerful tool for using AWS Identity Center for the CLI and web console. | synfinatic | 668 |
-| 309 |  [hydra](https://github.com/ory/hydra) | Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that integrates with your user management through headless APIs. Solve OIDC/OAuth2 user cases over night. Consume as a service on Ory Network or self-host. Trusted by OpenAI and many others for scale and security. Written in Go. | ory | 17717 |
-| 310 |  [domain-watch](https://github.com/gabe565/domain-watch) | Get notified about domain changes as they happen. | gabe565 | 23 |
-| 311 |  [kube-image-keeper](https://github.com/enix/kube-image-keeper) | kuik is a container image routing, mirroring (caching) and replication system for Kubernetes | enix | 758 |
-| 312 |  [git-sizer](https://github.com/github/git-sizer) | Compute various size metrics for a Git repository, flagging those that might cause problems | github | 4117 |
-| 313 |  [gobackup](https://github.com/gobackup/gobackup) | 🗄 CLI tool for backup your databases, files to cloud storages in schedully. | gobackup | 3102 |
-| 314 |  [k8s-image-swapper](https://github.com/estahn/k8s-image-swapper) | Mirror images into your own registry and swap image references automatically. | estahn | 634 |
-| 315 |  [k8s-object-lock](https://github.com/petrkotas/k8s-object-lock) | The admission controller allowing to lock objects stored in Kubernetes. | petrkotas | 21 |
-| 316 |  [azure-metrics-exporter](https://github.com/webdevops/azure-metrics-exporter) | Azure Monitor metrics exporter for Prometheus with dimension support, template engine and ServiceDiscovery | webdevops | 163 |
-| 317 |  [gcp-exporter](https://github.com/DazWilkin/gcp-exporter) | A Prometheus Exporter for Google Cloud Platform resources | DazWilkin | 44 |
-| 318 |  [image-automation-controller](https://github.com/fluxcd/image-automation-controller) | GitOps Toolkit controller that patches container image tags in Git | fluxcd | 204 |
-| 319 |  [helm-mapkubeapis](https://github.com/helm/helm-mapkubeapis) | This is a Helm plugin which map deprecated or removed Kubernetes APIs in a release to supported APIs | helm | 1037 |
-| 320 |  [photoview](https://github.com/photoview/photoview) | Photo gallery for self-hosted personal servers | photoview | 6578 |
-| 321 |  [s3manager](https://github.com/cloudlena/s3manager) | A Web GUI for your S3 buckets | cloudlena | 1078 |
-| 322 |  [helm-controller](https://github.com/fluxcd/helm-controller) | The GitOps Toolkit Helm reconciler, for declarative Helming | fluxcd | 516 |
-| 323 |  [vouch-proxy](https://github.com/vouch/vouch-proxy) | an SSO and OAuth / OIDC login solution for Nginx using the auth_request module | vouch | 3298 |
-| 324 |  [spicedb](https://github.com/authzed/spicedb) | Open Source, Google Zanzibar-inspired database for scalably storing and querying fine-grained authorization data | authzed | 7272 |
-| 325 |  [talhelper](https://github.com/budimanjojo/talhelper) | A tool to help creating Talos kubernetes cluster | budimanjojo | 691 |
-| 326 |  [multus-cni](https://github.com/k8snetworkplumbingwg/multus-cni) | A CNI meta-plugin for multi-homed pods in Kubernetes | k8snetworkplumbingwg | 2982 |
-| 327 |  [snapscheduler](https://github.com/backube/snapscheduler) | Scheduled snapshots for Kubernetes persistent volumes | backube | 331 |
-| 328 |  [tofu-controller](https://github.com/flux-iac/tofu-controller) | A GitOps OpenTofu and Terraform controller for Flux | flux-iac | 1739 |
-| 329 |  [casdoor-operator](https://github.com/casdoor/casdoor-operator) | Kubernetes operator for Casdoor: run Casdoor instances and declare organizations and applications as custom resources | casdoor | 9 |
-| 330 |  [pgcacher](https://github.com/rfyiamcool/pgcacher) | 🔥 pgcacher is used to get page cache stats for files on Linux.  ( 分析 page cache 缓存了哪些文件，文件在 page cache 的缓存占比) | rfyiamcool | 176 |
-| 331 |  [archiver](https://github.com/mholt/archiver) | DEPRECATED. Please use mholt/archives instead. | mholt | 4380 |
-| 332 |  [gotop](https://github.com/xxxserxxx/gotop) | A terminal based graphical activity monitor inspired by gtop and vtop | xxxserxxx | 3102 |
-| 333 |  [godu](https://github.com/viktomas/godu) | Simple golang utility helping to discover large files/folders. | viktomas | 601 |
-| 334 |  [binenv](https://github.com/devops-works/binenv) | One binary to rule them all. Manage all those pesky binaries (kubectl, helm, terraform, ...) easily. | devops-works | 408 |
-| 335 |  [sidecar-injector](https://github.com/cyberark/sidecar-injector) | Sidecar Injector for the CyberArk Secrets Manager Kubernetes Authenticator and Secretles | cyberark | 32 |
-| 336 |  [kube-cleanup-operator](https://github.com/lwolf/kube-cleanup-operator) | Kubernetes Operator to automatically delete completed Jobs and their Pods | lwolf | 524 |
-| 337 |  [extendeddaemonset](https://github.com/DataDog/extendeddaemonset) | Kubernetes Extended Daemonset controller | DataDog | 110 |
-| 338 |  [whitebox-controller](https://github.com/summerwind/whitebox-controller) | Extensible generic controller for Kubernetes | summerwind | 38 |
-| 339 |  [capsule](https://github.com/projectcapsule/capsule) | Multi-tenancy and policy-based framework for Kubernetes. | projectcapsule | 2230 |
-| 340 |  [go-fastdfs](https://github.com/sjqzhang/go-fastdfs) | go-fastdfs 是一个简单的分布式文件系统(私有云存储)，具有无中心、高性能，高可靠，免维护等优点，支持断点续传，分块上传，小文件合并，自动同步，自动修复。Go-fastdfs is a simple distributed file system (private cloud storage), with no center, high performance, high reliability, maintenance free and other advantages, support breakpoint continuation, block upload, small file merge, automatic synchronization, automatic repair.(similar fastdfs). | sjqzhang | 4142 |
-| 341 |  [cubefs](https://github.com/cubefs/cubefs) | cloud-native distributed storage | cubefs | 5712 |
-| 342 |  [kubicorn](https://github.com/kubicorn/kubicorn) | Simple, cloud native infrastructure for Kubernetes. | kubicorn | 1679 |
-| 343 |  [paralus](https://github.com/paralus/paralus) | All-in-one Kubernetes access manager. User-level credentials, RBAC, SSO, audit logs. | paralus | 1213 |
-| 344 |  [starboard](https://github.com/aquasecurity/starboard) | Superseded by https://github.com/aquasecurity/trivy-operator | aquasecurity | 1377 |
-| 345 |  [spread](https://github.com/redspread/spread) | Docker to Kubernetes in one command | redspread | 1818 |
-| 346 |  [katafygio](https://github.com/bpineau/katafygio) | Dump, or continuously backup Kubernetes objets as yaml files in git | bpineau | 202 |
-| 347 |  [kpexec](https://github.com/ssup2/kpexec) | kpexec is a kubernetes cli that runs commands in a container with high privileges. | ssup2 | 269 |
-| 348 |  [kubectl-doctor](https://github.com/emirozer/kubectl-doctor) | kubectl cluster triage plugin for k8s - 🏥   (brew doctor equivalent) | emirozer | 364 |
-| 349 |  [otterize-cli](https://github.com/otterize/otterize-cli) | CLI utility to interact with the open source network mapper and Otterize Cloud. | otterize | 40 |
-| 350 |  [network-mapper](https://github.com/otterize/network-mapper) | Map Kubernetes traffic: in-cluster, to the Internet, and to AWS IAM and export as text, intents, or an image | otterize | 674 |
-| 351 |  [k8spacket](https://github.com/k8spacket/k8spacket) | k8spacket - collects TCP traffic and TLS connection metadata in the Kubernetes cluster using eBPF and visualizes in Grafana | k8spacket | 1096 |
-| 352 |  [kwatch](https://github.com/abahmed/kwatch) | kwatch runs inside your Kubernetes cluster, traces every failure to its root cause, and sends one message: what broke, why, who changed it and what to do next. | abahmed | 1027 |
-| 353 |  [stash](https://github.com/stashed/stash) | 🛅 Backup your Kubernetes Stateful Applications | stashed | 1422 |
-| 354 |  [fubectl](https://github.com/kubermatic/fubectl) | Reduces repetitive interactions with kubectl | kubermatic | 1011 |
-| 355 |  [ktunnel](https://github.com/omrikiei/ktunnel) | A cli that exposes your local resources to kubernetes | omrikiei | 1053 |
-| 356 |  [gardener](https://github.com/gardener/gardener) | Homogeneous Kubernetes clusters at scale on any infrastructure using hosted control planes. | gardener | 3495 |
-| 357 |  [sonobuoy](https://github.com/vmware-tanzu/sonobuoy) | Sonobuoy is a diagnostic tool that makes it easier to understand the state of a Kubernetes cluster by running a set of Kubernetes conformance tests and other plugins in an accessible and non-destructive manner. | vmware-tanzu | 3052 |
-| 358 |  [docker-compose-mixin](https://github.com/getporter/docker-compose-mixin) | Porter mixin for the docker-compose CLI | getporter | 8 |
-| 359 |  [cassandra-gocql-driver](https://github.com/apache/cassandra-gocql-driver) | GoCQL Driver for Apache Cassandra® | apache | 2699 |
-| 360 |  [container-web-tty](https://github.com/wrfly/container-web-tty) | Connect your containers via a web-tty | wrfly | 258 |
-| 361 |  [dokku](https://github.com/dokku/dokku) | A docker-powered PaaS that helps you build and manage the lifecycle of applications | dokku | 32265 |
-| 362 |  [dozzle](https://github.com/amir20/dozzle) | Realtime log viewer for containers.  Supports Docker, Swarm and K8s. | amir20 | 15132 |
-| 363 |  [gatus](https://github.com/TwiN/gatus) | Automated developer-oriented status page with alerting and incident support | TwiN | 13108 |
-| 364 |  [reproxy](https://github.com/umputun/reproxy) | Simple edge server / reverse proxy | umputun | 1317 |
-| 365 |  [GrafanaCassandraDatasource](https://github.com/HadesArchitect/GrafanaCassandraDatasource) | Apache Cassandra Datasource for Grafana | HadesArchitect | 100 |
-| 366 |  [milvus](https://github.com/milvus-io/milvus) | Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search | milvus-io | 46851 |
-| 367 |  [chat-gpt-ppt](https://github.com/williamfzc/chat-gpt-ppt) | Use ChatGPT (or other backends) to generate PPT automatically, all in one single file. | williamfzc | 914 |
-| 368 |  [descheduler](https://github.com/kubernetes-sigs/descheduler) | Descheduler for Kubernetes | kubernetes-sigs | 5599 |
-| 369 |  [kubectl-ai](https://github.com/sozercan/kubectl-ai) | ✨ Kubectl plugin to create manifests with LLMs | sozercan | 1192 |
-| 370 |  [kube-fledged](https://github.com/senthilrch/kube-fledged) | A kubernetes operator for creating and managing a cache of container images directly on the cluster worker nodes, so application pods start almost instantly | senthilrch | 1385 |
-| 371 |  [examples](https://github.com/getporter/examples) | Example Porter bundles | getporter | 14 |
-| 372 |  [captain](https://github.com/jenssegers/captain) | ⚓️ Easily start and stop docker compose projects | jenssegers | 244 |
-| 373 |  [termui](https://github.com/gizak/termui) | Golang terminal dashboard | gizak | 13593 |
-| 374 |  [tcell](https://github.com/gdamore/tcell) | Tcell is an alternate terminal package, similar in some ways to termbox, but better in others. | gdamore | 5249 |
-| 375 |  [dry](https://github.com/moncho/dry) | dry - A Docker manager for the terminal @ | moncho | 3280 |
-| 376 |  [docker-selenium](https://github.com/SeleniumHQ/docker-selenium) | Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale | SeleniumHQ | 8664 |
-| 377 |  [virtlet](https://github.com/Mirantis/virtlet) | Kubernetes CRI implementation for running VM workloads | Mirantis | 763 |
-| 378 |  [sprig](https://github.com/Masterminds/sprig) | Useful template functions for Go templates. | Masterminds | 4757 |
-| 379 |  [mqtt-stresser](https://github.com/inovex/mqtt-stresser) | Load testing tool to stress MQTT message broker | inovex | 287 |
-| 380 |  [k8s-event-listener](https://github.com/Werkspot/k8s-event-listener) | Listen for k8s events and triggers a script | Werkspot | 17 |
-| 381 |  [csvtk](https://github.com/shenwei356/csvtk) | A cross-platform, efficient and practical CSV/TSV toolkit in Golang | shenwei356 | 1175 |
-| 382 |  [authboss](https://github.com/aarondl/authboss) | The boss of http auth. | aarondl | 4203 |
-| 383 |  [etcd-adapter](https://github.com/api7/etcd-adapter) | Embed ETCD into your program in a lightweight manner | api7 | 91 |
-| 384 |  [kubernetes-cronhpa-controller](https://github.com/AliyunContainerService/kubernetes-cronhpa-controller) | ⏰kubernetes-cronhpa-controller is a HPA controller that allows to scale your workload based on time schedule. | AliyunContainerService | 473 |
-| 385 |  [terraform-provider-flux](https://github.com/fluxcd/terraform-provider-flux) | Terraform and OpenTofu provider for bootstrapping Flux | fluxcd | 448 |
-| 386 |  [cloud-provider](https://github.com/kubernetes/cloud-provider) | cloud-provider defines the shared interfaces which Kubernetes cloud providers implement. These interfaces allow various controllers to integrate with any cloud provider in a pluggable fashion. Please file any issues against the main Kubernetes repo. | kubernetes | 284 |
-| 387 |  [podinfo](https://github.com/stefanprodan/podinfo) | Go microservice template for Kubernetes | stefanprodan | 6057 |
-| 388 |  [kraan](https://github.com/fidelity/kraan) | Kraan is a Kubernetes Controller that manages the deployment of HelmReleases to a cluster. | fidelity | 133 |
-| 389 |  [pulumi-proxmoxve](https://github.com/muhlba91/pulumi-proxmoxve) | Pulumi provider for creating and managing Proxmox VE resources | muhlba91 | 230 |
-| 390 |  [updatecli](https://github.com/updatecli/updatecli) | A Declarative Update Policy Engine | updatecli | 1031 |
-| 391 |  [gonja](https://github.com/noirbizarre/gonja) | Jinja-like syntax template-engine for Go | noirbizarre | 153 |
-| 392 |  [dingtalk](https://github.com/CatchZeng/dingtalk) | DingTalk(dingding) 是钉钉机器人的 go 实现。支持 Docker、Jenkinsfile、命令行模式，module 模式，加签安全设置，支持链式语法创建消息，支持文本、链接、Markdown、ActionCard、FeedCard消息类型; DingTalk (dingding) is the go implementation of the DingTalk robot. Support Docker, Jenkinsfile, command line mode, module mode, signature security settings, chain syntax to create messages, support text, link, markdown,ActionCard,FeedCard message types. | CatchZeng | 223 |
-| 393 |  [pipecd](https://github.com/pipe-cd/pipecd) | The One CD for All {applications, platforms, operations} | pipe-cd | 1381 |
-| 394 |  [kube-events](https://github.com/kubesphere/kube-events) | K8s Event Exporting, Filtering and Alerting in Multi-Tenant Environment | kubesphere | 217 |
-| 395 |  [aoi](https://github.com/shellfly/aoi) | Ghost in the Shell powered by OpenAI (Terminal version of ChatGPT) | shellfly | 108 |
-| 396 |  [draft](https://github.com/Azure/draft) | A day 0 tool for getting your app on k8s fast | Azure | 648 |
-| 397 |  [captain](https://github.com/alauda/captain) | A Helm 3 Controller | alauda | 190 |
-| 398 |  [yq](https://github.com/mikefarah/yq) | yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL  and properties processor | mikefarah | 16510 |
-| 399 |  [go-containerregistry](https://github.com/google/go-containerregistry) | Go library and CLIs for working with container registries | google | 4171 |
-| 400 |  [sockfwd](https://github.com/robberphex/sockfwd) | Forward between sockets | robberphex | 8 |
-| 401 |  [ceph-csi](https://github.com/ceph/ceph-csi) | CSI driver for Ceph | ceph | 1589 |
-| 402 |  [ofelia](https://github.com/mcuadros/ofelia) | A docker job scheduler (aka. crontab for docker) | mcuadros | 4041 |
-| 403 |  [dregsy](https://github.com/xelalexv/dregsy) | Keep container registries in sync | xelalexv | 288 |
-| 404 |  [hashi-up](https://github.com/jsiebens/hashi-up) | bootstrap HashiCorp Consul, Nomad, or Vault over SSH &amp;lt; 1 minute | jsiebens | 695 |
-| 405 |  [knest](https://github.com/smartxworks/knest) | Kubernetes-in-Kubernetes Made Simple | smartxworks | 87 |
-| 406 |  [virtink](https://github.com/smartxworks/virtink) | Lightweight Virtualization Add-on for Kubernetes | smartxworks | 613 |
-| 407 |  [helm-inject](https://github.com/maorfr/helm-inject) | Inject additional configurations during Helm upgrade | maorfr | 19 |
-| 408 |  [kubectl-print-env](https://github.com/pedrobarco/kubectl-print-env) | Build config files from k8s environments | pedrobarco | 22 |
-| 409 |  [kubectl-images](https://github.com/chenjiandongx/kubectl-images) | 🕸  Show container images used in the cluster. | chenjiandongx | 278 |
-| 410 |  [kubectl-ice](https://github.com/NimbleArchitect/kubectl-ice) | Kubectl-ice is an open-source tool for Kubernetes users to monitor and optimize container resource usage. Features include usage breakdowns for pods and containers, making scaling and optimization easier. The tool is compatible with major cloud providers and is actively developed by a community of contributors | NimbleArchitect | 252 |
-| 411 |  [kubectl-detector-for-docker-socket](https://github.com/aws-containers/kubectl-detector-for-docker-socket) | A Kubectl plugin that can detect if any of your workloads or manifest files are mounting the docker.sock volume | aws-containers | 178 |
-| 412 |  [vals](https://github.com/helmfile/vals) | Helm-like configuration values loader with support for various sources | helmfile | 803 |
-| 413 |  [webproc](https://github.com/jpillora/webproc) | Wrap any program in a simple web-based user-interface | jpillora | 783 |
-| 414 |  [pasta](https://github.com/starius/pasta) | Pastebin-like service in Lapis | starius | 25 |
-| 415 |  [terraform-provisioner-ansible](https://github.com/radekg/terraform-provisioner-ansible) | Ansible with Terraform 0.14.x | radekg | 564 |
-| 416 |  [kube-eventer](https://github.com/AliyunContainerService/kube-eventer) | kube-eventer emit kubernetes events to sinks | AliyunContainerService | 1090 |
-| 417 |  [ABRoot](https://github.com/Vanilla-OS/ABRoot) | ABRoot is a utility that provides full immutability and atomicity to a Linux system, by transacting between two root filesystems. Updates are performed using OCI images, to ensure that the system is always in a consistent state. | Vanilla-OS | 400 |
-| 418 |  [tfk8s](https://github.com/jrhouston/tfk8s) | A tool for converting Kubernetes YAML manifests to Terraform HCL | jrhouston | 1058 |
-| 419 |  [smee](https://github.com/tinkerbell/smee) | DHCP and iPXE Server | tinkerbell | 343 |
-| 420 |  [pbnj](https://github.com/tinkerbell/pbnj) | Service for interacting with BMCs | tinkerbell | 110 |
-| 421 |  [trufflehog](https://github.com/trufflesecurity/trufflehog) | Find, verify, and analyze leaked credentials | trufflesecurity | 30014 |
-| 422 |  [gitleaks](https://github.com/gitleaks/gitleaks) | Find secrets with Gitleaks 🔑 | gitleaks | 31734 |
-| 423 |  [dapr](https://github.com/dapr/dapr) | Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration. | dapr | 26244 |
-| 424 |  [goph](https://github.com/melbahja/goph) | 🤘 The native golang ssh client to execute your commands over ssh connection. 🚀🚀 | melbahja | 2042 |
-| 425 |  [terraform-switcher](https://github.com/warrensbox/terraform-switcher) | A command line tool to switch between different versions of terraform  (install with homebrew and more) | warrensbox | 1486 |
-| 426 |  [bafi](https://github.com/mmalcek/bafi) | Universal JSON, BSON, YAML, CSV, XML, mt940 converter with templates | mmalcek | 117 |
-| 427 |  [clipsync](https://github.com/marcopaganini/clipsync) | Share your clipboard across multiple machines. | marcopaganini | 25 |
-| 428 |  [terraform-plugin-docs](https://github.com/hashicorp/terraform-plugin-docs) | Generate and validate Terraform plugin/provider documentation. | hashicorp | 265 |
-| 429 |  [tflint](https://github.com/terraform-linters/tflint) | A Pluggable Terraform Linter | terraform-linters | 5871 |
-| 430 |  [perf-tests](https://github.com/kubernetes/perf-tests) | Performance tests and benchmarks | kubernetes | 994 |
-| 431 |  [kubediscovery](https://github.com/cloud-ark/kubediscovery) | Discover run time relationships between Kubernetes resources | cloud-ark | 21 |
-| 432 |  [kubeplus](https://github.com/cloud-ark/kubeplus) | Kubernetes Operator for delivering SaaS-style, namespace-isolated multi-tenant application instances on Kubernetes | cloud-ark | 754 |
-| 433 |  [mqtt-benchmark](https://github.com/YiuTerran/mqtt-benchmark) | MQTT broker benchmarking tool | YiuTerran | 1 |
-| 434 |  [ghrel](https://github.com/jreisinger/ghrel) | Download and verify GitHub release | jreisinger | 29 |
-| 435 |  [gofish](https://github.com/fishworks/gofish) | Keep your fish fresh! :tropical_fish: | fishworks | 804 |
-| 436 |  [buildah](https://github.com/podman-container-tools/buildah) | A tool that facilitates building OCI images. | podman-container-tools | 9219 |
-| 437 |  [slim](https://github.com/slimtoolkit/slim) | Slim(toolkit): Don&#39;t change anything in your container image and minify it by up to 30x (and for compiled languages even more) making it secure too! (free and open source) | slimtoolkit | 23553 |
-| 438 |  [conntrack-stats-exporter](https://github.com/jwkohnen/conntrack-stats-exporter) | Netfilter Conntrack Stats Exporter | jwkohnen | 66 |
-| 439 |  [mqtt-bench](https://github.com/takanorig/mqtt-bench) | Benchmark tool for MQTT Broker | takanorig | 147 |
-| 440 |  [hugo](https://github.com/gohugoio/hugo) | The world’s fastest framework for building websites. | gohugoio | 90692 |
-| 441 |  [envman](https://github.com/bitrise-io/envman) | Environment variable manager | bitrise-io | 284 |
-| 442 |  [kubeedge](https://github.com/kubeedge/kubeedge) | Kubernetes Native Edge Computing Framework (project under CNCF) | kubeedge | 7653 |
-| 443 |  [kubectl-dig](https://github.com/sysdiglabs/kubectl-dig) | Deep kubernetes visibility from the kubectl | sysdiglabs | 383 |
-| 444 |  [huaweicloud-prometheus-discovery](https://github.com/huaweicloud/huaweicloud-prometheus-discovery) |  | huaweicloud | 5 |
-| 445 |  [cloudeye-exporter](https://github.com/huaweicloud/cloudeye-exporter) |  | huaweicloud | 108 |
-| 446 |  [openstack-exporter](https://github.com/openstack-exporter/openstack-exporter) | OpenStack Exporter for Prometheus | openstack-exporter | 265 |
-| 447 |  [gonedrive](https://github.com/langered/gonedrive) | OneDrive CLI written in Go | langered | 9 |
-| 448 |  [deepflow](https://github.com/deepflowio/deepflow) | eBPF Observability - Distributed Tracing and Profiling | deepflowio | 4338 |
-| 449 |  [kthxbye](https://github.com/prymitive/kthxbye) | Prometheus Alertmanager alert acknowledgement management daemon | prymitive | 213 |
-| 450 |  [kubemod](https://github.com/kubemod/kubemod) | Universal Kubernetes mutating operator | kubemod | 285 |
-| 451 |  [silence-operator](https://github.com/giantswarm/silence-operator) | silence-operator manages Alertmanager silences via custom resources | giantswarm | 102 |
-| 452 |  [dex-k8s-authenticator](https://github.com/mintel/dex-k8s-authenticator) | A Kubernetes Dex Client Authenticator | mintel | 392 |
-| 453 |  [tailscale](https://github.com/tailscale/tailscale) | The easiest, most secure way to use WireGuard and 2FA. | tailscale | 40701 |
-| 454 |  [mindav](https://github.com/totoval/mindav) | A self-hosted file backup server which bridges WebDAV protocol with @Minio written in @Totoval. Webdav ❤️ Minio | totoval | 108 |
-| 455 |  [server](https://github.com/pushbits/server) | A simple server for push notifications via Matrix (and a minimalistic alternative to Pushover and Gotify) 🚀📯 | pushbits | 371 |
-| 456 |  [opentelemetry-collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) | Contrib repository for the OpenTelemetry Collector | open-telemetry | 5091 |
-| 457 |  [kubeval](https://github.com/instrumenta/kubeval) | Validate your Kubernetes configuration files, supports multiple Kubernetes versions | instrumenta | 3231 |
-| 458 |  [duf](https://github.com/muesli/duf) | Disk Usage/Free Utility - a better &#39;df&#39; alternative | muesli | 15419 |
-| 459 |  [linux-bench](https://github.com/aquasecurity/linux-bench) | Checks whether a Linux server according to security best practices as defined in the CIS Distribution-Independent Linux Benchmark | aquasecurity | 189 |
-| 460 |  [vale](https://github.com/vale-cli/vale) | :pencil: A markup-aware linter for prose built with speed and extensibility in mind. | vale-cli | 6510 |
-| 461 |  [pluto](https://github.com/FairwindsOps/pluto) | A cli tool to help discover deprecated apiVersions in Kubernetes | FairwindsOps | 2616 |
-| 462 |  [amazon-s3-resumable-upload](https://github.com/aws-samples/amazon-s3-resumable-upload) | S3 Resumable Migration Version 2 ( S3 断点续传迁移 Version 2) | aws-samples | 180 |
-| 463 |  [bin](https://github.com/marcosnils/bin) | Effortless binary manager | marcosnils | 1336 |
-| 464 |  [vegeta](https://github.com/tsenart/vegeta) | HTTP load testing tool and library. It&#39;s over 9000! | tsenart | 25265 |
-| 465 |  [prometheus-operator](https://github.com/prometheus-operator/prometheus-operator) | Prometheus Operator creates/configures/manages Prometheus clusters atop Kubernetes | prometheus-operator | 10004 |
-| 466 |  [ingress2gateway](https://github.com/kubernetes-sigs/ingress2gateway) | Convert Ingress resources to Gateway API resources | kubernetes-sigs | 1071 |
-| 467 |  [gatling-operator](https://github.com/st-tech/gatling-operator) | Automating distributed Gatling load testing using Kubernetes operator | st-tech | 86 |
-| 468 |  [aptly](https://github.com/aptly-dev/aptly) | aptly - Debian repository management tool | aptly-dev | 2894 |
-| 469 |  [kube-av](https://github.com/mittwald/kube-av) | AntiVirus automation on Kubernetes | mittwald | 26 |
-| 470 |  [packer](https://github.com/hashicorp/packer) | Packer is a tool for creating identical machine images for multiple platforms from a single source configuration. | hashicorp | 15849 |
-| 471 |  [diun](https://github.com/crazy-max/diun) | Receive notifications when an image is updated on a Docker registry | crazy-max | 5167 |
-| 472 |  [nfstop](https://github.com/kofemann/nfstop) | top like utility for NFS traffic | kofemann | 17 |
-| 473 |  [octopus](https://github.com/cnrancher/octopus) | Lightweight device management system for Kubernetes/k3s | cnrancher | 153 |
-| 474 |  [drago](https://github.com/seashell/drago) | ☁️ Securely connect anything with WireGuard® and manage all your networks from a single place. | seashell | 1120 |
-| 475 |  [autowire](https://github.com/elghazal-a/autowire) | Automatically configure Wireguard interfaces in distributed system. It supports Consul as backend. | elghazal-a | 217 |
-| 476 |  [external-dns](https://github.com/kubernetes-sigs/external-dns) | Configure external DNS servers dynamically from Kubernetes resources | kubernetes-sigs | 9184 |
-| 477 |  [envconsul](https://github.com/hashicorp/envconsul) | Launch a subprocess with environment variables using data from @HashiCorp Consul and Vault. | hashicorp | 2074 |
-| 478 |  [tanka](https://github.com/grafana/tanka) | Flexible, reusable and concise configuration for Kubernetes | grafana | 2692 |
-| 479 |  [f-license](https://github.com/furkansenharputlu/f-license) | Open Source License Key Generation and Verification Tool written in Go | furkansenharputlu | 824 |
-| 480 |  [moby](https://github.com/moby/moby) | The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems | moby | 72384 |
-| 481 |  [terraform-provider-restapi](https://github.com/fmontezuma/terraform-provider-restapi) | A terraform provider to manage objects in a RESTful API | fmontezuma | 15 |
-| 482 |  [terraform-provider-external](https://github.com/hashicorp/terraform-provider-external) | Utility provider that exists to provide an interface between Terraform and external programs. Useful for integrating Terraform with a system for which a first-class provider does not exist. | hashicorp | 221 |
-| 483 |  [matchbox](https://github.com/poseidon/matchbox) | Network boot and provision Fedora CoreOS and Flatcar Linux clusters | poseidon | 1432 |
-| 484 |  [terraform-provider-matchbox](https://github.com/poseidon/terraform-provider-matchbox) | Terraform provider for Matchbox on-premise / bare-metal provisioning | poseidon | 135 |
-| 485 |  [jid](https://github.com/simeji/jid) | json incremental digger | simeji | 7211 |
-| 486 |  [statping-ng](https://github.com/statping-ng/statping-ng) | An updated drop-in for statping. A Status Page for monitoring your websites and applications with beautiful graphs, analytics, and plugins. Run on any type of environment. | statping-ng | 1995 |
-| 487 |  [promql-cli](https://github.com/nalbury/promql-cli) | Prometheus Query CLI | nalbury | 332 |
-| 488 |  [kubesphere](https://github.com/kubesphere/kubesphere) | The container platform tailored for Kubernetes multi-cloud, datacenter, and edge management ⎈ 🖥 ☁️ | kubesphere | 17097 |
-| 489 |  [goofys](https://github.com/kahing/goofys) | a high-performance, POSIX-ish Amazon S3 file system written in Go | kahing | 5570 |
-| 490 |  [superedge](https://github.com/superedge/superedge) | An edge-native container management system for edge computing | superedge | 1069 |
-| 491 |  [terraform-provider-local](https://github.com/hashicorp/terraform-provider-local) | Utility provider used to manage local resources, such as creating files. | hashicorp | 248 |
-| 492 |  [gaia](https://github.com/gaia-pipeline/gaia) | Build powerful pipelines in any programming language. | gaia-pipeline | 5210 |
-| 493 |  [terraform-provider-dns](https://github.com/hashicorp/terraform-provider-dns) | Utility provider that supports DNS updates (RFC 2136) and can optionally be configured with secret key based transaction authentication (RFC 2845). | hashicorp | 151 |
-| 494 |  [terraform-provider-ansible](https://github.com/nbering/terraform-provider-ansible) | &#34;Logical&#34; provider for integrating with an Ansible Dynamic Inventory script. | nbering | 332 |
-| 495 |  [terraform-provider-sops](https://github.com/carlpett/terraform-provider-sops) | A Terraform provider for reading Mozilla sops files | carlpett | 614 |
-| 496 |  [terraform-provider-restapi](https://github.com/Mastercard/terraform-provider-restapi) | A terraform provider to manage objects in a RESTful API | Mastercard | 931 |
-| 497 |  [terraform-provider-apisix](https://github.com/webbankir/terraform-provider-apisix) | Terraform provider for Apisix | webbankir | 6 |
-| 498 |  [clair](https://github.com/quay/clair) | Vulnerability Static Analysis for Containers | quay | 11110 |
-| 499 |  [elemental-toolkit](https://github.com/rancher/elemental-toolkit) | :snowflake: The toolkit to build, ship and maintain cloud-init driven Linux derivatives based on container images | rancher | 351 |
-| 500 |  [s5cmd](https://github.com/peak/s5cmd) | Parallel S3 and local filesystem execution tool. | peak | 4254 |
-| 501 |  [charts](https://github.com/phntom/charts) | Curated applications for Kubernetes | phntom | 7 |
-| 502 |  [configmap-reload](https://github.com/jimmidyson/configmap-reload) | Simple binary to trigger a reload when a Kubernetes ConfigMap is updated | jimmidyson | 1087 |
-| 503 |  [zdir](https://github.com/helloxz/zdir) | A multifunctional private storage program that integrates file indexing, online preview, and sharing, supporting both WebDAV and cloud download. | helloxz | 1536 |
-| 504 |  [csi-rclone](https://github.com/wunderio/csi-rclone) | CSI driver for rclone | wunderio | 268 |
-| 505 |  [k8s-image-availability-exporter](https://github.com/deckhouse/k8s-image-availability-exporter) | Alert if an image used in Kubernetes cannot be pulled from container registry | deckhouse | 259 |
-| 506 |  [deckhouse](https://github.com/deckhouse/deckhouse) | Kubernetes platform from Flant | deckhouse | 1336 |
-| 507 |  [sidero](https://github.com/siderolabs/sidero) | Sidero Metal is a bare metal provisioning system with support for Kubernetes Cluster API. | siderolabs | 481 |
-| 508 |  [talos](https://github.com/siderolabs/talos) | Talos Linux is a modern Linux distribution built for Kubernetes. | siderolabs | 11677 |
-| 509 |  [discovery-service](https://github.com/siderolabs/discovery-service) | Discovery Service provides cluster membership and KubeSpan peer information for Talos Linux clusters. | siderolabs | 103 |
-| 510 |  [kspan](https://github.com/weaveworks-experiments/kspan) | Turning Kubernetes Events into spans | weaveworks-experiments | 805 |
-| 511 |  [kubernetes-deployment-orchestrator](https://github.com/SAP-archive/kubernetes-deployment-orchestrator) | kubernetes deployment orchestrator | SAP-archive | 11 |
-| 512 |  [kube-linter](https://github.com/stackrox/kube-linter) | KubeLinter is a static analysis tool that checks Kubernetes YAML files and Helm charts to ensure the applications represented in them adhere to best practices. | stackrox | 3530 |
-| 513 |  [helmwave](https://github.com/helmwave/helmwave) | New 🌊 wave for @helm | helmwave | 901 |
-| 514 |  [helm-generate](https://github.com/topfreegames/helm-generate) | Helm-generate is a generator command to be used with FluxCD. It recursively generates several Helm charts by rendering the Charts to STDOUT. | topfreegames | 8 |
-| 515 |  [dive](https://github.com/wagoodman/dive) | A tool for exploring each layer in a docker image | wagoodman | 54808 |
-| 516 |  [blackbox_exporter](https://github.com/prometheus/blackbox_exporter) | Blackbox prober exporter | prometheus | 5994 |
-| 517 |  [inframap](https://github.com/cycloidio/inframap) | Read your tfstate or HCL to generate a graph specific for each provider, showing only the resources that are most important/relevant. | cycloidio | 2089 |
-| 518 |  [kubernetes-images-exporter](https://github.com/shikloshi/kubernetes-images-exporter) | Prometheus exporter to list container images on your k8s cluster | shikloshi | 4 |
-| 519 |  [grizzly](https://github.com/grafana-cold-storage/grizzly) | A utility for managing Jsonnet dashboards against the Grafana API | grafana-cold-storage | 706 |
-| 520 |  [mqtt-benchmark](https://github.com/krylovsk/mqtt-benchmark) | MQTT broker benchmarking tool | krylovsk | 319 |
-| 521 |  [pipeline](https://github.com/banzaicloud/pipeline) | Banzai Cloud Pipeline is a solution-oriented application platform which allows enterprises to develop, deploy and securely scale container-based applications in multi- and hybrid-cloud environments. | banzaicloud | 1498 |
-| 522 |  [source-to-image](https://github.com/openshift/source-to-image) | A tool for building artifacts from source and injecting into container images | openshift | 2541 |
-| 523 |  [lastbackend](https://github.com/lastbackend/lastbackend) | System for containerized apps management. From build to scaling. | lastbackend | 1655 |
-| 524 |  [kubegres](https://github.com/reactive-tech/kubegres) | Kubegres is a Kubernetes operator allowing to deploy one or many clusters of PostgreSql instances and manage databases replication, failover and backup. | reactive-tech | 1348 |
-| 525 |  [kudo](https://github.com/kudobuilder/kudo) | Kubernetes Universal Declarative Operator (KUDO) | kudobuilder | 1215 |
-| 526 |  [hiboot](https://github.com/hidevopsio/hiboot) | hiboot is a high performance web and cli application framework with dependency injection support | hidevopsio | 179 |
-| 527 |  [jx](https://github.com/jenkins-x/jx) | Jenkins X provides automated CI+CD for Kubernetes with Preview Environments on Pull Requests using Cloud Native pipelines from Tekton | jenkins-x | 4693 |
-| 528 |  [kd](https://github.com/UKHomeOffice/kd) | Minimalistic kubernetes resources deployment tool with templating | UKHomeOffice | 92 |
-| 529 |  [event_exporter](https://github.com/caicloud/event_exporter) | Exporter for kubernetes events | caicloud | 326 |
-| 530 |  [node_exporter](https://github.com/prometheus/node_exporter) | Exporter for machine metrics | prometheus | 14032 |
-| 531 |  [argo-kube-notifier](https://github.com/argoproj-labs/argo-kube-notifier) | Argo Kube Notifier controller monitors Kubernetes resources | argoproj-labs | 92 |
-| 532 |  [openyurt](https://github.com/openyurtio/openyurt) | OpenYurt - Extending your native Kubernetes to edge(project under CNCF) | openyurtio | 2011 |
-| 533 |  [dark](https://github.com/K-Phoen/dark) | (grafana) Dashboards As Resources in Kubernetes | K-Phoen | 429 |
-| 534 |  [mqttcli](https://github.com/shirou/mqttcli) | MQTT client | shirou | 123 |
-| 535 |  [cri-tools](https://github.com/kubernetes-sigs/cri-tools) | CLI and validation tools for Kubelet Container Runtime Interface (CRI) . | kubernetes-sigs | 2040 |
-| 536 |  [runc](https://github.com/opencontainers/runc) | CLI tool for spawning and running containers according to the OCI specification | opencontainers | 13618 |
-| 537 |  [containerd](https://github.com/containerd/containerd) | An open and reliable container runtime | containerd | 21584 |
-| 538 |  [pouch](https://github.com/AliyunContainerService/pouch) | An Efficient Enterprise-class Container Engine | AliyunContainerService | 4635 |
-| 539 |  [agebox](https://github.com/slok/agebox) | Age based repository file encryption gitops tool | slok | 370 |
-| 540 |  [okteto](https://github.com/okteto/okteto) | Develop your applications directly in your Kubernetes Cluster | okteto | 3557 |
-| 541 |  [faas-netes](https://github.com/openfaas/faas-netes) | Serverless Functions For Kubernetes | openfaas | 2172 |
-| 542 |  [kubescape](https://github.com/kubescape/kubescape) | Kubescape is an open-source Kubernetes security platform for your IDE, CI/CD pipelines, and clusters. It includes risk analysis, security, compliance, and misconfiguration scanning, saving Kubernetes users and administrators precious time, effort, and resources. | kubescape | 12048 |
-| 543 |  [rbac-manager](https://github.com/FairwindsOps/rbac-manager) | A Kubernetes operator that simplifies the management of Role Bindings and Service Accounts. | FairwindsOps | 1678 |
-| 544 |  [req](https://github.com/imroc/req) | Simple Go HTTP client with Black Magic | imroc | 4883 |
-| 545 |  [resty](https://github.com/go-resty/resty) | Simple HTTP, REST, and SSE client library for Go | go-resty | 11833 |
-| 546 |  [krew](https://github.com/kubernetes-sigs/krew) | 📦 Find and install kubectl plugins | kubernetes-sigs | 7056 |
-| 547 |  [cobra-cli](https://github.com/spf13/cobra-cli) | Cobra CLI tool to generate applications and commands | spf13 | 940 |
-| 548 |  [k8ssandra-operator](https://github.com/k8ssandra/k8ssandra-operator) | The Kubernetes operator for K8ssandra | k8ssandra | 246 |
-| 549 |  [reg](https://github.com/genuinetools/reg) | Docker registry v2 command line client and repo listing generator with security checks. | genuinetools | 1709 |
-| 550 |  [argocd-image-updater](https://github.com/argoproj-labs/argocd-image-updater) | Automatic container image update for Argo CD | argoproj-labs | 1739 |
-| 551 |  [postgres_exporter](https://github.com/prometheus-community/postgres_exporter) | A PostgreSQL metric exporter for Prometheus | prometheus-community | 3659 |
-| 552 |  [pipeline](https://github.com/tektoncd/pipeline) | A cloud-native Pipeline resource. | tektoncd | 9129 |
-| 553 |  [go-elasticsearch](https://github.com/elastic/go-elasticsearch) | The official Go client for Elasticsearch | elastic | 6067 |
-| 554 |  [terraform-controller](https://github.com/kubevela/terraform-controller) | A Kubernetes Terraform Controller, managing Cloud resources through Kubernetes | kubevela | 164 |
-| 555 |  [wgctrl-go](https://github.com/WireGuard/wgctrl-go) | Package wgctrl enables control of WireGuard interfaces on multiple platforms. | WireGuard | 933 |
-| 556 |  [wg-access-server](https://github.com/freifunkMUC/wg-access-server) | An all-in-one WireGuard VPN solution featuring a user-friendly web interface for easy device management and connectivity. | freifunkMUC | 697 |
-| 557 |  [weron](https://github.com/pojntfx/weron) | Overlay networks based on WebRTC. | pojntfx | 2118 |
-| 558 |  [velad](https://github.com/kubevela/velad) | Lightweight KubeVela that runs as Daemon in single node with high availability. | kubevela | 74 |
-| 559 |  [liqo](https://github.com/liqotech/liqo) | Enable dynamic and seamless Kubernetes multi-cluster topologies | liqotech | 1505 |
-| 560 |  [hub-tool](https://github.com/docker/hub-tool) | 🧪 Docker Hub experimental CLI tool | docker | 375 |
-| 561 |  [mars](https://github.com/duc-cnzj/mars) | You write the code, we ship it live. Production in 30 seconds. 你负责代码，上线交给我。30 秒，生产环境见。 | duc-cnzj | 19 |
-| 562 |  [prometheus-adapter](https://github.com/kubernetes-sigs/prometheus-adapter) | An implementation of the custom.metrics.k8s.io API using Prometheus | kubernetes-sigs | 2097 |
-| 563 |  [discovery-syncer](https://github.com/anjia0532/discovery-syncer) | Auto sync instances from register center(e.g. Nacos, Eureka) to gateway(e.g. Kong,Apisix) | anjia0532 | 28 |
-| 564 |  [boundary](https://github.com/hashicorp/boundary) | Boundary enables identity-based access management for dynamic infrastructure. | hashicorp | 4058 |
-| 565 |  [certificates](https://github.com/smallstep/certificates) | 🛡️ A private certificate authority (X.509 &amp; SSH) &amp; ACME server for secure automated certificate management, so you can use TLS everywhere &amp; SSO for SSH. | smallstep | 9147 |
-| 566 |  [butler](https://github.com/mlabouardy/butler) | Export/Import Jenkins jobs &amp; plugins 📤 | mlabouardy | 125 |
-| 567 |  [go-qrcode](https://github.com/skip2/go-qrcode) | :sparkles: QR Code encoder (Go) | skip2 | 3019 |
-| 568 |  [jqp](https://github.com/noahgorstein/jqp) | A TUI playground to experiment with jq | noahgorstein | 2849 |
-| 569 |  [pomerium](https://github.com/pomerium/pomerium) | Pomerium is an identity and context-aware access proxy. | pomerium | 5140 |
-| 570 |  [audit2rbac](https://github.com/liggitt/audit2rbac) | Autogenerate RBAC policies based on Kubernetes audit logs | liggitt | 1112 |
-| 571 |  [helm-x](https://github.com/mumoshu/helm-x) | Treat any Kustomization or K8s manifests directory as a Helm chart | mumoshu | 176 |
-| 572 |  [gomplate](https://github.com/hairyhenderson/gomplate) | A flexible commandline tool for template rendering. Supports lots of local and remote datasources. | hairyhenderson | 3222 |
-| 573 |  [buildx](https://github.com/docker/buildx) | Docker CLI plugin for extended build capabilities with BuildKit | docker | 4558 |
-| 574 |  [plugins](https://github.com/containernetworking/plugins) | Some reference and example networking plugins, maintained by the CNI team. | containernetworking | 2600 |
-| 575 |  [kustomize-sops](https://github.com/viaduct-ai/kustomize-sops) | KSOPS - A Flexible Kustomize Plugin for SOPS Encrypted Resources | viaduct-ai | 856 |
-| 576 |  [config-syncer](https://github.com/config-syncer/config-syncer) | 🛡️ Kubernetes Config Syncer (previously kubed) | config-syncer | 1015 |
-| 577 |  [trivy](https://github.com/aquasecurity/trivy) | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more | aquasecurity | 40161 |
-| 578 |  [falcosidekick](https://github.com/falcosecurity/falcosidekick) | Connect Falco to your ecosystem | falcosecurity | 709 |
-| 579 |  [k8e](https://github.com/xiaods/k8e) | k8e.sh - OpenSource Agentic AI Sandbox Matrix | xiaods | 520 |
-| 580 |  [kubernetes-replicator](https://github.com/mittwald/kubernetes-replicator) | Kubernetes controller for synchronizing secrets &amp; config maps across namespaces | mittwald | 1124 |
-| 581 |  [postgres-operator](https://github.com/zalando/postgres-operator) | Postgres operator creates and manages PostgreSQL clusters running in Kubernetes | zalando | 5276 |
-| 582 |  [kubefirst](https://github.com/konstructio/kubefirst) | The Kubefirst Open Source Platform | konstructio | 2060 |
-| 583 |  [kubewatch](https://github.com/devtron-labs/kubewatch) |  | devtron-labs | 7 |
-| 584 |  [kubewatch](https://github.com/robusta-dev/kubewatch) | Watch k8s events and trigger Handlers | robusta-dev | 801 |
-| 585 |  [etcdtool](https://github.com/ake-persson/etcdtool) | Export/Import/Edit etcd directory as JSON/YAML/TOML and validate directory using JSON schema | ake-persson | 172 |
-| 586 |  [etcd-manage-server](https://github.com/etcd-manage/etcd-manage-server) | etcd-manage 服务端 | etcd-manage | 76 |
-| 587 |  [skywalking-cli](https://github.com/apache/skywalking-cli) | Apache SkyWalking CLI | apache | 98 |
-| 588 |  [generic-sidecar-injector](https://github.com/salesforce/generic-sidecar-injector) | A generic framework for injecting sidecars and related configuration in Kubernetes using Mutating Webhook Admission Controllers | salesforce | 200 |
-| 589 |  [k8s-sidecar-injector](https://github.com/tumblr/k8s-sidecar-injector) | Kubernetes sidecar injection service | tumblr | 351 |
-| 590 |  [actions-runner-controller](https://github.com/actions/actions-runner-controller) | Kubernetes controller for GitHub Actions self-hosted runners | actions | 6713 |
-| 591 |  [terraform-provider-helmfile](https://github.com/mumoshu/terraform-provider-helmfile) | Deploy Helmfile releases from Terraform | mumoshu | 135 |
-| 592 |  [lego](https://github.com/go-acme/lego) | Let&#39;s Encrypt/ACME client and library written in Go | go-acme | 10087 |
-| 593 |  [skydns](https://github.com/skynetservices/skydns) | DNS service discovery for etcd | skynetservices | 2194 |
-| 594 |  [vulcand](https://github.com/vulcand/vulcand) | Programmatic load balancer backed by Etcd | vulcand | 3088 |
-| 595 |  [cloud-provider-baiducloud](https://github.com/kubernetes-retired/cloud-provider-baiducloud) | ⎈ Kubernetes cloud-controller-manager for Baidu Cloud. | kubernetes-retired | 38 |
-| 596 |  [helm-convert](https://github.com/ContainerSolutions/helm-convert) | Convert Helm charts into Kustomize compatible package | ContainerSolutions | 219 |
-| 597 |  [kubecrt](https://github.com/blendle/kubecrt) | Convert Helm charts to Kubernetes resources. | blendle | 113 |
-| 598 |  [opni](https://github.com/rancher/opni) | Multi Cluster Observability with AIOps | rancher | 359 |
-| 599 |  [backup-restore-operator](https://github.com/rancher/backup-restore-operator) |  | rancher | 112 |
-| 600 |  [application](https://github.com/kubernetes-sigs/application) | Application metadata descriptor CRD | kubernetes-sigs | 519 |
-| 601 |  [cli](https://github.com/rancher/cli) | Rancher CLI | rancher | 393 |
-| 602 |  [sfs](https://github.com/schmich/sfs) | HTTP Static File Server and Proxy | schmich | 9 |
-| 603 |  [go-proxy](https://github.com/visola/go-proxy) | A proxy to help with local development in the microservices world | visola | 19 |
-| 604 |  [yj](https://github.com/sclevine/yj) | CLI - Convert between YAML, TOML, JSON, and HCL. Preserves map order. | sclevine | 1059 |
-| 605 |  [gdu](https://github.com/dundee/gdu) | Fast disk usage analyzer with console and web interface written in Go | dundee | 6271 |
-| 606 |  [afero](https://github.com/spf13/afero) | The Universal Filesystem Abstraction for Go | spf13 | 6732 |
-| 607 |  [aws-encryption-provider](https://github.com/kubernetes-sigs/aws-encryption-provider) | APIServer encryption provider, backed by AWS KMS | kubernetes-sigs | 231 |
-| 608 |  [nerdctl](https://github.com/containerd/nerdctl) | contaiNERD CTL - Docker-compatible CLI for containerd, with support for Compose, Rootless, eStargz, OCIcrypt, IPFS, ... | containerd | 10505 |
-| 609 |  [nezha](https://github.com/nezhahq/nezha) | :trollface: Self-hosted, lightweight server and website monitoring and O&amp;M tool | nezhahq | 10460 |
-| 610 |  [CasaOS](https://github.com/IceWhaleTech/CasaOS) | CasaOS - A simple, easy-to-use, elegant open-source Personal Cloud system. | IceWhaleTech | 37843 |
-| 611 |  [operator](https://github.com/minio/operator) | Simple Kubernetes Operator for MinIO clusters :computer: | minio | 1420 |
-| 612 |  [harbor-operator](https://github.com/goharbor/harbor-operator) | [DEPRECATED] Kubernetes operator for Harbor service components | goharbor | 374 |
-| 613 |  [container-security-operator](https://github.com/quay/container-security-operator) | Identify image vulnerabilities in Kubernetes pods | quay | 107 |
-| 614 |  [kubernetes-event-exporter](https://github.com/mustafaakin/kubernetes-event-exporter) | Export Kubernetes events to multiple destinations with routing and filtering | mustafaakin | 1040 |
-| 615 |  [k8s-dns-manager](https://github.com/linka-cloud/k8s-dns-manager) | Host DNS server and manage records inside Kubernetes Clusters | linka-cloud | 20 |
-| 616 |  [logging-operator](https://github.com/kube-logging/logging-operator) | Logging operator for Kubernetes | kube-logging | 1715 |
-| 617 |  [hub](https://github.com/mislav/hub) | A command-line tool that makes git easier to use with GitHub. | mislav | 22950 |
-| 618 |  [upterm](https://github.com/owenthereal/upterm) | Instant Terminal Sharing | owenthereal | 1366 |
-| 619 |  [Cloak](https://github.com/cbeuw/Cloak) | A censorship circumvention tool to evade detection by authoritarian state adversaries | cbeuw | 4120 |
-| 620 |  [khelm](https://github.com/mgoltzsche/khelm) | A Helm chart templating CLI, kustomize plugin and containerized kustomize/kpt KRM function | mgoltzsche | 134 |
-| 621 |  [docker-registry-manager](https://github.com/snagles/docker-registry-manager) | Web front end for managing multiple private docker registries | snagles | 360 |
-| 622 |  [kops](https://github.com/kubernetes/kops) | Kubernetes Operations (kOps) - Production Grade k8s Installation, Upgrades and Management | kubernetes | 16726 |
-| 623 |  [termshark](https://github.com/gcla/termshark) | A terminal UI for tshark, inspired by Wireshark | gcla | 10081 |
-| 624 |  [httpie-go](https://github.com/nojima/httpie-go) | httpie-like HTTP client written in Go | nojima | 329 |
-| 625 |  [httpx](https://github.com/projectdiscovery/httpx) | httpx is a fast and multi-purpose HTTP toolkit that allows running multiple probes using the retryablehttp library. | projectdiscovery | 10732 |
-| 626 |  [helm-exporter](https://github.com/sstarcher/helm-exporter) | Export helm stats into the Prometheus format | sstarcher | 307 |
-| 627 |  [kubedog](https://github.com/werf/kubedog) | Library to watch and follow kubernetes resources in CI/CD deploy pipelines | werf | 761 |
-| 628 |  [kenv](https://github.com/thisendout/kenv) | Environment file injector for Kubernetes resources | thisendout | 143 |
-| 629 |  [kconf](https://github.com/particledecay/kconf) | Manage multiple kubeconfigs easily | particledecay | 155 |
-| 630 |  [konfd](https://github.com/kelseyhightower/konfd) | Manage application configuration using Kubernetes secrets, configmaps, and Go templates. | kelseyhightower | 492 |
-| 631 |  [trickster](https://github.com/trickstercache/trickster) | Open Source HTTP Reverse Proxy Cache and TSDB Query Accelerator | trickstercache | 2096 |
-| 632 |  [webhookrelay-operator](https://github.com/webhookrelay/webhookrelay-operator) | 🛰  A lightweight tunneling operator to receive &amp; process webhooks/API requests without public IP or load balancers in your Kubernetes cluster | webhookrelay | 28 |
-| 633 |  [unfork](https://github.com/replicatedhq/unfork) | Kubectl plugin to find forked Helm Charts and other K8s resources and unfork them with Kustomize | replicatedhq | 148 |
-| 634 |  [kubectl-grep](https://github.com/guessi/kubectl-grep) | Filter Kubernetes resources by matching their names | guessi | 124 |
-| 635 |  [kubectl-warp](https://github.com/ernoaapa/kubectl-warp) | Kubernetes CLI plugin for syncing and executing local files in Pod on Kubernetes | ernoaapa | 313 |
-| 636 |  [outdated](https://github.com/replicatedhq/outdated) | Kubectl plugin to find and report outdated images running in a Kubernetes cluster | replicatedhq | 437 |
-| 637 |  [kubectl-dfi](https://github.com/makocchi-git/kubectl-dfi) | List and show disk resources of images on Kubernetes nodes. | makocchi-git | 14 |
-| 638 |  [vault-controller](https://github.com/kelseyhightower/vault-controller) | Automate the creation of unique Vault tokens for Kubernetes Pods using init containers. | kelseyhightower | 442 |
-| 639 |  [operator](https://github.com/tigera/operator) | Kubernetes operator for installing Calico and Calico Enterprise | tigera | 217 |
-| 640 |  [k8s-rds](https://github.com/sorenmat/k8s-rds) | Kubernetes RDS provisioner | sorenmat | 125 |
-| 641 |  [tidb-operator](https://github.com/pingcap/tidb-operator) | TiDB operator creates and manages TiDB clusters running in Kubernetes. | pingcap | 1339 |
-| 642 |  [shell-operator](https://github.com/flant/shell-operator) | Shell-operator is a tool for running event-driven scripts in a Kubernetes cluster | flant | 2618 |
-| 643 |  [kube-cert-manager](https://github.com/PalmStoneGames/kube-cert-manager) | Manage Lets Encrypt certificates for a Kubernetes cluster. | PalmStoneGames | 536 |
-| 644 |  [addon-operator](https://github.com/flant/addon-operator) | A system to manage additional components for Kubernetes cluster in a simple, consistent and automated way. | flant | 513 |
-| 645 |  [hostctl](https://github.com/guumaster/hostctl) | Your dev tool to manage /etc/hosts like a pro! | guumaster | 1246 |
-| 646 |  [orca](https://github.com/nuvo/orca) | Advanced CI\CD tool for Kubernetes and Helm, Environments as Code | nuvo | 173 |
-| 647 |  [kube-sidecar-injector](https://github.com/morvencao/kube-sidecar-injector) | A Kubernetes mutating webhook server that implements sidecar injection | morvencao | 633 |
-| 648 |  [k8s-env-injector](https://github.com/hmcts/k8s-env-injector) | Kubernetes MutatingAdmissionWebhook that injects environment variables into pod containers | hmcts | 31 |
-| 649 |  [k8s-webhook-example](https://github.com/slok/k8s-webhook-example) | Kubernetes production-ready admission webhook example | slok | 77 |
-| 650 |  [rsync](https://github.com/gokrazy/rsync) | rsync in Go! implements client and server, which can send or receive files (upload, download, all directions supported) | gokrazy | 884 |
-| 651 |  [rocker](https://github.com/grammarly/rocker) | Rocker breaks the limits of Dockerfile. | grammarly | 1330 |
-| 652 |  [cow](https://github.com/cyfdecyf/cow) | HTTP proxy written in Go. COW can automatically identify blocked sites and use parent proxies to access. | cyfdecyf | 8393 |
-| 653 |  [erda-operator](https://github.com/erda-project/erda-operator) | Erda operator creates and manages Erda platform running in Kubernetes. | erda-project | 7 |
-| 654 |  [kubeprober](https://github.com/erda-project/kubeprober) | Large-scale Kubernetes cluster diagnostic tool. | erda-project | 143 |
-| 655 |  [cert-manager](https://github.com/cert-manager/cert-manager) | Automatically provision and manage TLS certificates in Kubernetes | cert-manager | 14205 |
-| 656 |  [skywalking-swck](https://github.com/apache/skywalking-swck) | Apache SkyWalking Cloud on Kubernetes | apache | 144 |
-| 657 |  [cli-go](https://github.com/newreleasesio/cli-go) | NewReleases CLI | newreleasesio | 171 |
-| 658 |  [helm-adopt](https://github.com/HamzaZo/helm-adopt) | A helm v3 plugin to adopt existing k8s resources into a new generated helm chart | HamzaZo | 54 |
-| 659 |  [distribution](https://github.com/distribution/distribution) | The toolkit to pack, ship, store, and deliver container content | distribution | 10725 |
-| 660 |  [gohit](https://github.com/fabiofalci/gohit) | Run curl commands from yaml files | fabiofalci | 24 |
-| 661 |  [karmada](https://github.com/karmada-io/karmada) | Open, Multi-Cloud, Multi-Cluster Kubernetes Orchestration | karmada-io | 5790 |
-| 662 |  [kruise](https://github.com/openkruise/kruise) | Automated management of large-scale applications on Kubernetes (incubating project under CNCF) | openkruise | 5395 |
-| 663 |  [kstone-etcd-operator](https://github.com/kstone-io/kstone-etcd-operator) | kstone-etcd-operator is a subproject of etcd cluster management platform kstone. It&#39;s inspired by etcd-operator. And has more complete support for persistent storage and better disaster tolerance. | kstone-io | 20 |
-| 664 |  [stern](https://github.com/stern/stern) | ⎈ Multi pod and container log tailing for Kubernetes | stern | 4941 |
-| 665 |  [ytt](https://github.com/carvel-dev/ytt) | YAML templating tool that works on YAML structure instead of text | carvel-dev | 1890 |
-| 666 |  [ingress](https://github.com/wallarm/ingress) | Kubernetes Ingress controller with integrated Wallarm services | wallarm | 41 |
-| 667 |  [dns](https://github.com/kubernetes/dns) | Kubernetes DNS service | kubernetes | 1061 |
-| 668 |  [wireguard-go-docker](https://github.com/masipcat/wireguard-go-docker) | Wireguard docker image | masipcat | 209 |
-| 669 |  [baremetal-operator](https://github.com/metal3-io/baremetal-operator) | Bare metal host provisioning integration for Kubernetes | metal3-io | 766 |
-| 670 |  [nacosctl](https://github.com/li-xiao-shuang/nacosctl) | Nacos command-line tool | li-xiao-shuang | 12 |
-| 671 |  [sealer](https://github.com/sealerio/sealer) | Build, Share and Run Both Your Kubernetes Cluster and Distributed Applications  (Project under CNCF) | sealerio | 2083 |
-| 672 |  [nebula](https://github.com/slackhq/nebula) | A scalable overlay networking tool with a focus on performance, simplicity and security | slackhq | 18623 |
-| 673 |  [wgsd](https://github.com/jwhited/wgsd) | A CoreDNS plugin that provides WireGuard peer information via DNS-SD semantics | jwhited | 901 |
-| 674 |  [kaar](https://github.com/krisnova/kaar) | Kubernetes Application Archive | krisnova | 151 |
-| 675 |  [kadeessh](https://github.com/kadeessh/kadeessh) | Kadeessh (formerly Caddy-SSH) is a general-purpose, extensible, modular, memory-safe SSH server built in Go | kadeessh | 566 |
-| 676 |  [promscale](https://github.com/timescale/promscale) | [DEPRECATED] Promscale is a unified metric and trace observability backend for Prometheus, Jaeger and OpenTelemetry built on PostgreSQL and TimescaleDB. | timescale | 1309 |
-| 677 |  [tempo](https://github.com/grafana/tempo) | Grafana Tempo is a high volume, minimal dependency distributed tracing backend. | grafana | 5620 |
-| 678 |  [mimir](https://github.com/grafana/mimir) | Grafana Mimir provides horizontally scalable, highly available, multi-tenant, long-term storage for Prometheus. | grafana | 5308 |
-| 679 |  [kubernetes-image-puller](https://github.com/che-incubator/kubernetes-image-puller) | Kubernetes Image Puller is used for caching images on a cluster. It creates a DaemonSet downloading and running the relevant container images on each node. | che-incubator | 291 |
-| 680 |  [kubectl-graph](https://github.com/steveteuber/kubectl-graph) | A kubectl plugin to visualize Kubernetes resources and relationships. | steveteuber | 697 |
-| 681 |  [kontainer-engine-driver-huawei](https://github.com/rancher/kontainer-engine-driver-huawei) |  | rancher | 3 |
-| 682 |  [helm-controller](https://github.com/k3s-io/helm-controller) |  | k3s-io | 515 |
-| 683 |  [grok_exporter](https://github.com/fstab/grok_exporter) | Export Prometheus metrics from arbitrary unstructured log data. | fstab | 937 |
-| 684 |  [swcollector](https://github.com/gaochao1/swcollector) |  | gaochao1 | 198 |
-| 685 |  [bank-vaults](https://github.com/bank-vaults/bank-vaults) | A Vault swiss-army knife: A CLI tool to init, unseal and configure Vault (auth methods, secret engines). | bank-vaults | 2291 |
-| 686 |  [helm-charts](https://github.com/neo4j/helm-charts) |  | neo4j | 81 |
-| 687 |  [cue](https://github.com/cue-lang/cue) | The home of the CUE language! Validate and define text-based and dynamic configuration | cue-lang | 6371 |
-| 688 |  [higress](https://github.com/higress-group/higress) | 🤖 AI Gateway \| AI Native API Gateway | higress-group | 9948 |
-| 689 |  [cloudpods](https://github.com/yunionio/cloudpods) | An open-source cloud-native unified cloud 开源云原生融合云 | yunionio | 2978 |
-| 690 |  [antrea](https://github.com/antrea-io/antrea) | Kubernetes networking based on Open vSwitch | antrea-io | 1817 |
-| 691 |  [cortex](https://github.com/cortexproject/cortex) | A horizontally scalable, highly available, multi-tenant, long term Prometheus. | cortexproject | 5885 |
-| 692 |  [serf](https://github.com/hashicorp/serf) | Service orchestration and management tool. | hashicorp | 6091 |
-| 693 |  [hwameistor](https://github.com/hwameistor/hwameistor) | Hwameistor is an HA local storage system for cloud-native stateful workloads. | hwameistor | 659 |
-| 694 |  [kubefs](https://github.com/configurator/kubefs) | Mount kubernetes metadata storage as a filesystem | configurator | 94 |
-| 695 |  [cloudtty](https://github.com/cloudtty/cloudtty) | A Friendly Kubernetes CloudShell (Web Terminal) ! | cloudtty | 663 |
-| 696 |  [dotmesh](https://github.com/dotmesh-io/dotmesh) | dotmesh (dm) is like git for your data volumes (databases, files etc) in Docker and Kubernetes | dotmesh-io | 532 |
-| 697 |  [dragonfly-archived](https://github.com/dragonflyoss/dragonfly-archived) | This repository has be archived and moved to the new repository https://github.com/dragonflyoss/Dragonfly2. | dragonflyoss | 5918 |
-| 698 |  [erda](https://github.com/erda-project/erda) | An enterprise-grade Cloud-Native application platform for Kubernetes. | erda-project | 2752 |
-| 699 |  [fleet](https://github.com/rancher/fleet) | Deploy workloads from Git to large fleets of Kubernetes clusters | rancher | 1744 |
-| 700 |  [kip](https://github.com/elotl/kip) | Virtual-kubelet provider running pods in cloud instances | elotl | 232 |
-| 701 |  [kstone](https://github.com/kstone-io/kstone) | Kstone is an etcd management platform, providing cluster management, monitoring, backup, inspection, data migration, visual viewing of etcd data, and intelligent diagnosis. | kstone-io | 691 |
-| 702 |  [ksniff](https://github.com/eldadru/ksniff) | Kubectl plugin to ease sniffing on kubernetes pods using tcpdump and wireshark | eldadru | 3471 |
-| 703 |  [kubecfg](https://github.com/vmware-archive/kubecfg) | A tool for managing complex enterprise Kubernetes environments as code. | vmware-archive | 721 |
-| 704 |  [rback](https://github.com/team-soteria/rback) | RBAC in Kubernetes visualizer | team-soteria | 400 |
-| 705 |  [seaworthy](https://github.com/cakehappens/seaworthy) | A CLI to verify Kubernetes resource health | cakehappens | 40 |
-| 706 |  [statusbay](https://github.com/similarweb/statusbay) | Kubernetes deployment visibility like a pro | similarweb | 387 |
-| 707 |  [k8s-config-connector](https://github.com/GoogleCloudPlatform/k8s-config-connector) | GCP Config Connector, a Kubernetes add-on for managing GCP resources | GoogleCloudPlatform | 1098 |
-| 708 |  [rancher](https://github.com/rancher/rancher) | Complete container management platform | rancher | 26437 |
-| 709 |  [applicationset](https://github.com/argoproj/applicationset) | The ApplicationSet controller manages multiple Argo CD Applications as a single ApplicationSet unit, supporting deployments to large numbers of clusters, deployments of large monorepos, and enabling secure Application self-service. | argoproj | 582 |
-| 710 |  [image-transfer](https://github.com/tkestack/image-transfer) |  | tkestack | 82 |
-| 711 |  [fulcio](https://github.com/sigstore/fulcio) | Sigstore OIDC PKI | sigstore | 905 |
-| 712 |  [rekor](https://github.com/sigstore/rekor) | Software Supply Chain Transparency Log | sigstore | 1245 |
-| 713 |  [cosign](https://github.com/sigstore/cosign) | Code signing and transparency for containers and binaries | sigstore | 6522 |
-| 714 |  [skaffold](https://github.com/GoogleContainerTools/skaffold) | Easy and Repeatable Kubernetes Development | GoogleContainerTools | 15930 |
-| 715 |  [k8s-notify](https://github.com/redhat-cop/k8s-notify) | Turn kubernetes events into useful notifications &amp; alerts | redhat-cop | 57 |
-| 716 |  [notification-manager](https://github.com/kubesphere/notification-manager) | K8s native notification management with multi-tenancy support | kubesphere | 239 |
-| 717 |  [argocd-vault-plugin](https://github.com/argoproj-labs/argocd-vault-plugin) | An Argo CD plugin to retrieve secrets from Secret Management tools and inject them into Kubernetes secrets | argoproj-labs | 980 |
-| 718 |  [argocd-lovely-plugin](https://github.com/crumbhole/argocd-lovely-plugin) | A plugin to make Argo CD behave like we&#39;d like. | crumbhole | 493 |
-| 719 |  [heighliner](https://github.com/h8r-dev/heighliner) | An app development platform using cloud native stacks | h8r-dev | 131 |
-| 720 |  [external-secrets](https://github.com/external-secrets/external-secrets) | External Secrets Operator reads information from a third-party service like AWS Secrets Manager and automatically injects the values as Kubernetes Secrets. | external-secrets | 6997 |
-| 721 |  [argo-cd](https://github.com/argoproj/argo-cd) | Declarative Continuous Deployment for Kubernetes | argoproj | 24796 |
-| 722 |  [helm-mirror](https://github.com/openSUSE/helm-mirror) | Helm plugin used to mirror repositories | openSUSE | 31 |
-| 723 |  [ts-dns](https://github.com/wolf-joe/ts-dns) | Telescope DNS，灵活快速的DNS分组转发器 | wolf-joe | 306 |
-| 724 |  [kubetap](https://github.com/soluble-ai/kubetap) | Kubectl plugin to interactively proxy Kubernetes Services with ease | soluble-ai | 654 |
-| 725 |  [kured](https://github.com/kubereboot/kured) | Kubernetes Reboot Daemon | kubereboot | 2599 |
-| 726 |  [node-problem-detector](https://github.com/kubernetes/node-problem-detector) | This is a place for various problem detectors running on the Kubernetes nodes. | kubernetes | 3486 |
-| 727 |  [velero](https://github.com/velero-io/velero) | Backup and migrate Kubernetes applications and their persistent volumes | velero-io | 10409 |
-| 728 |  [kraken](https://github.com/uber/kraken) | P2P Docker registry capable of distributing TBs of data in seconds | uber | 6789 |
-| 729 |  [unik](https://github.com/solo-io/unik) | The Unikernel &amp; MicroVM Compilation and Deployment Platform | solo-io | 2826 |
-| 730 |  [kube-monkey](https://github.com/asobti/kube-monkey) | An implementation of Netflix&#39;s Chaos Monkey for Kubernetes clusters | asobti | 3082 |
-| 731 |  [fission](https://github.com/fission/fission) | Fast and Simple Serverless Functions for Kubernetes | fission | 8958 |
-| 732 |  [nuclio](https://github.com/nuclio/nuclio) | High-Performance Serverless event and data processing platform | nuclio | 5779 |
-| 733 |  [rainbond](https://github.com/goodrain/rainbond) | Rainbond is an open-source container platform that requires no Kubernetes expertise. Its core capabilities are 100% open source.  It abstracts away infrastructure complexity and provides a unified way to deploy and manage business applications, AI-generated projects, open-source AI software, and large language model services. AI helps teams deploy | goodrain | 6322 |
-| 734 |  [tilt](https://github.com/tilt-dev/tilt) | Define your dev environment as code. For microservice apps on Kubernetes. | tilt-dev | 10168 |
-| 735 |  [tproxy](https://github.com/kevwan/tproxy) | A cli tool to proxy and analyze TCP connections. | kevwan | 3712 |
-| 736 |  [mint](https://github.com/minio/mint) | Collection of tests to detect overall correctness of MinIO server. | minio | 102 |
-| 737 |  [kubeeye](https://github.com/kubesphere/kubeeye) | KubeEye aims to find various problems on Kubernetes, such as application misconfiguration, unhealthy cluster components and node problems. | kubesphere | 847 |
-| 738 |  [kubesec](https://github.com/shyiko/kubesec) | Secure Secret management for Kubernetes (with gpg, Google Cloud KMS and AWS KMS backends) | shyiko | 612 |
-| 739 |  [kubectl-kubesec](https://github.com/controlplaneio/kubectl-kubesec) | Security risk analysis for Kubernetes resources | controlplaneio | 517 |
-| 740 |  [richman](https://github.com/kronostechnologies/richman) | Helmsman repository management tool | kronostechnologies | 1 |
-| 741 |  [keptn](https://github.com/keptn/keptn) | Cloud-native application life-cycle orchestration. Keptn automates your SLO-driven multi-stage delivery and operations &amp; remediation of your applications. | keptn | 1767 |
-| 742 |  [orkestra](https://github.com/Azure/orkestra) | Orkestra is a cloud-native release orchestration and lifecycle management (LCM) platform for the fine-grained orchestration of inter-dependent helm charts and their dependencies | Azure | 112 |
-| 743 |  [nexus-cli](https://github.com/sonatype-nexus-community/nexus-cli) | A Go based CLI for the Nexus platform | sonatype-nexus-community | 27 |
-| 744 |  [nexus-cli](https://github.com/mlabouardy/nexus-cli) | Nexus CLI for Docker Registry v2 🐳 | mlabouardy | 295 |
-| 745 |  [fluxcloud](https://github.com/oliviabarrick/fluxcloud) | Slack notifications for Weave Flux without Weave Cloud | oliviabarrick | 179 |
-| 746 |  [charts](https://github.com/helm/charts) | ⚠️(OBSOLETE) Curated applications for Kubernetes | helm | 15391 |
-| 747 |  [consul-template](https://github.com/hashicorp/consul-template) | Template rendering, notifier, and supervisor for @HashiCorp Consul and Vault data. | hashicorp | 4818 |
-| 748 |  [porter](https://github.com/getporter/porter) | Porter enables you to package your application artifact, client tools, configuration and deployment logic together as an installer that you can distribute, and install with a single command. | getporter | 1438 |
-| 749 |  [netmaker](https://github.com/gravitl/netmaker) | Netmaker is a WireGuard-powered Zero Trust networking platform for building fast, secure, and scalable virtual networks across clouds, devices, and infrastructure. | gravitl | 11902 |
-| 750 |  [soup](https://github.com/caldito/soup) | GitOps continuous deployment and management tool for Kubernetes focused on simplicity. | caldito | 40 |
-| 751 |  [botkube](https://github.com/kubeshop/botkube) | An app that helps you monitor your Kubernetes cluster, debug critical deployments &amp; gives recommendations for standard practices | kubeshop | 2310 |
-| 752 |  [terraformer](https://github.com/gardener-attic/terraformer) | Executes Terraform configuration as job/pod inside a Kubernetes cluster. | gardener-attic | 144 |
-| 753 |  [werf](https://github.com/werf/werf) | A solution for implementing efficient and consistent software delivery to Kubernetes facilitating best practices. | werf | 4740 |
-| 754 |  [k8s-cluster-bundle](https://github.com/GoogleCloudPlatform/k8s-cluster-bundle) | The Cluster Bundle: Declarative Kubernetes Cluster Management | GoogleCloudPlatform | 124 |
-| 755 |  [redis-operator](https://github.com/spotahome/redis-operator) | Redis Operator creates/configures/manages high availability redis with sentinel automatic failover atop Kubernetes. | spotahome | 1662 |
-| 756 |  [presslabs-mysql-operator](https://github.com/kuberlogic/presslabs-mysql-operator) |  | kuberlogic | 6 |
-| 757 |  [argocd-operator](https://github.com/argoproj-labs/argocd-operator) | 💤 The project is effectively dormant 💤 | argoproj-labs | 893 |
-| 758 |  [helm-release](https://github.com/sstarcher/helm-release) | Helm Plugin for automatic versioning of helm charts | sstarcher | 69 |
-| 759 |  [consul-k8s](https://github.com/hashicorp/consul-k8s) | First-class support for Consul Service Mesh on Kubernetes | hashicorp | 708 |
-| 760 |  [kubegateway](https://github.com/kubewharf/kubegateway) | Specific Layer7 Gateway for kube-apiserver | kubewharf | 500 |
-| 761 |  [kubebrain](https://github.com/kubewharf/kubebrain) | A High Performance Metadata System for Kubernetes | kubewharf | 902 |
-| 762 |  [devtron](https://github.com/devtron-labs/devtron) | The only Kubernetes dashboard you need | devtron-labs | 5654 |
-| 763 |  [keepass-secret](https://github.com/rene6502/keepass-secret) | Command line tool to convert KeePass Secrets to Kubernetes Secrets | rene6502 | 35 |
-| 764 |  [oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy) | A reverse proxy that provides authentication with Google, Azure, OpenID Connect and many more identity providers. | oauth2-proxy | 15463 |
-| 765 |  [regclient](https://github.com/regclient/regclient) | Docker and OCI Registry Client in Go and tooling using those libraries. | regclient | 1993 |
-| 766 |  [sealed-secrets](https://github.com/bitnami/sealed-secrets) | A Kubernetes controller and tool for one-way encrypted Secrets | bitnami | 9378 |
-| 767 |  [infra](https://github.com/infrahq/infra) | Infra provides authentication and access management to servers and Kubernetes clusters. | infrahq | 1472 |
-| 768 |  [Reloader](https://github.com/stakater/Reloader) | A Kubernetes controller to watch changes in ConfigMap and Secrets and do rolling upgrades on Pods with their associated Deployment, StatefulSet, DaemonSet and DeploymentConfig – [✩Star] if you&#39;re using it! | stakater | 10628 |
-| 769 |  [kluctl](https://github.com/kluctl/kluctl) | The missing glue to put together large Kubernetes deployments, composed of multiple smaller parts (Helm/Kustomize/...)  in a manageable and unified way. | kluctl | 888 |
-| 770 |  [knative-inspect](https://github.com/nimakaviani/knative-inspect) | A light-weight debugging tool for Knative&#39;s system components | nimakaviani | 45 |
-| 771 |  [octant-helm](https://github.com/bloodorangeio/octant-helm) | Octant plugin for Helm | bloodorangeio | 70 |
-| 772 |  [k8up](https://github.com/k8up-io/k8up) | Kubernetes and OpenShift Backup Operator | k8up-io | 1043 |
-| 773 |  [move2kube](https://github.com/konveyor/move2kube) | Move2Kube is a command-line tool for automating creation of Infrastructure as code (IaC) artifacts. It has inbuilt support for creating IaC artifacts for replatforming to Kubernetes/Openshift. | konveyor | 412 |
-| 774 |  [crane](https://github.com/migtools/crane) | Tool for migrating Kubernetes workloads, and their data, between clusters. | migtools | 59 |
-| 775 |  [os](https://github.com/rancher/os) | Tiny Linux distro that runs the entire OS as Docker containers | rancher | 6443 |
-| 776 |  [crossplane](https://github.com/crossplane/crossplane) | The Cloud Native Control Plane | crossplane | 12313 |
-| 777 |  [rancherd](https://github.com/harvester/rancherd) | Bootstrap Rancher and k3s/rke2 | harvester | 49 |
-| 778 |  [kots](https://github.com/replicatedhq/kots) | KOTS provides the framework, tools and integrations that enable the delivery and management of 3rd-party Kubernetes applications, a.k.a. Kubernetes Off-The-Shelf (KOTS) Software. | replicatedhq | 950 |
-| 779 |  [ship](https://github.com/replicatedhq/ship) | A better way to deploy Kubernetes Helm charts | replicatedhq | 636 |
-| 780 |  [helm-teller](https://github.com/tellerops/helm-teller) | Allows you to manage configuration and secrets from multiple provider while masking the secrets at the deployment | tellerops | 68 |
-| 781 |  [chart-releaser](https://github.com/helm/chart-releaser) | Hosting Helm Charts via GitHub Pages and Releases | helm | 782 |
-| 782 |  [udppunch](https://github.com/yinheli/udppunch) | udppunch hole for wireguard | yinheli | 158 |
-| 783 |  [wg-portal](https://github.com/h44z/wg-portal) | WireGuard Configuration Portal with LDAP connection | h44z | 1889 |
-| 784 |  [wesher](https://github.com/costela/wesher) | wireguard overlay mesh network manager | costela | 991 |
-| 785 |  [netbird](https://github.com/netbirdio/netbird) | NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard® | netbirdio | 31715 |
-| 786 |  [headscale-operator](https://github.com/guilhem/headscale-operator) | A Kubernetes Operator to instanciate and control headscale instances | guilhem | 64 |
-| 787 |  [headscale](https://github.com/juanfont/headscale) | An open source, self-hosted implementation of the Tailscale control server | juanfont | 46801 |
-| 788 |  [osm](https://github.com/openservicemesh/osm) | Open Service Mesh (OSM) is a lightweight, extensible, cloud native service mesh that allows users to uniformly manage, secure, and get out-of-the-box observability features for highly dynamic microservice environments. | openservicemesh | 2549 |
-| 789 |  [cframe](https://github.com/ICKelin/cframe) | mesh vpn，支持IDC，VPC混合组网 | ICKelin | 93 |
-| 790 |  [shifu](https://github.com/Edgenesis/shifu) | Kubernetes-native IoT gateway | Edgenesis | 1436 |
-| 791 |  [flux2](https://github.com/fluxcd/flux2) | Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit. | fluxcd | 8791 |
-| 792 |  [flux](https://github.com/fluxcd/flux) | Successor: https://github.com/fluxcd/flux2 | fluxcd | 6859 |
-| 793 |  [gcr.io_mirror](https://github.com/anjia0532/gcr.io_mirror) | all of the gcr.io docker image mirror | anjia0532 | 1387 |
-| 794 |  [imagepullsecret-patcher](https://github.com/titansoft-pte-ltd/imagepullsecret-patcher) | A simple Kubernetes client-go application that creates and patches imagePullSecrets to service accounts in all Kubernetes namespaces to allow cluster-wide authenticated access to private container registry. | titansoft-pte-ltd | 262 |
-| 795 |  [helm-cabin](https://github.com/Nick-Triller/helm-cabin) | Web UI that visualizes Helm releases in a Kubernetes cluster | Nick-Triller | 43 |
-| 796 |  [klum](https://github.com/ibuildthecloud/klum) | Kubernetes Lazy User Manager | ibuildthecloud | 307 |
-| 797 |  [trivy-operator](https://github.com/aquasecurity/trivy-operator) | Kubernetes-native security toolkit | aquasecurity | 2037 |
-| 798 |  [kubeaudit](https://github.com/Shopify/kubeaudit) | kubeaudit helps you audit your Kubernetes clusters against common security controls | Shopify | 1933 |
-| 799 |  [submariner](https://github.com/submariner-io/submariner) | Networking component for interconnecting Pods and Services across Kubernetes clusters. | submariner-io | 2716 |
-| 800 |  [egress-operator](https://github.com/monzo/egress-operator) | A Kubernetes operator to produce egress gateway Envoy pods and control access to them with network policies | monzo | 261 |
-| 801 |  [kubefwd](https://github.com/txn2/kubefwd) | Bulk port forwarding Kubernetes services for local development. | txn2 | 4188 |
-| 802 |  [popeye](https://github.com/derailed/popeye) | 👀 A Kubernetes cluster resource sanitizer | derailed | 6477 |
-| 803 |  [kube-state-metrics](https://github.com/kubernetes/kube-state-metrics) | Add-on agent to generate and expose cluster-level metrics. | kubernetes | 6254 |
-| 804 |  [sloop](https://github.com/salesforce/sloop) | Kubernetes History Visualization | salesforce | 1586 |
-| 805 |  [seaweedfs-operator](https://github.com/seaweedfs/seaweedfs-operator) | seaweedfs kubernetes operator | seaweedfs | 353 |
-| 806 |  [vendir](https://github.com/carvel-dev/vendir) | Easy way to vendor portions of git repos, github releases, helm charts, docker image contents, etc. declaratively | carvel-dev | 417 |
-| 807 |  [searchlight](https://github.com/ops-center/searchlight) | 🔦 Alerts for Kubernetes | ops-center | 321 |
-| 808 |  [kubescout](https://github.com/ReallyLiri/kubescout) | Scout for alarming issues across your Kubernetes clusters | ReallyLiri | 125 |
-| 809 |  [kubeprompt](https://github.com/jlesquembre/kubeprompt) | Isolated kubectl shells and prompt info | jlesquembre | 82 |
-| 810 |  [kapp](https://github.com/carvel-dev/kapp) | kapp is a simple deployment tool focused on the concept of &#34;Kubernetes application&#34; — a set of resources with the same label | carvel-dev | 1102 |
-| 811 |  [dashboard](https://github.com/kubernetes-retired/dashboard) | General-purpose web UI for Kubernetes clusters | kubernetes-retired | 15402 |
-| 812 |  [lazydocker](https://github.com/jesseduffield/lazydocker) | The lazier way to manage everything docker | jesseduffield | 53628 |
-| 813 |  [ctop](https://github.com/bcicen/ctop) | Top-like interface for container metrics | bcicen | 17862 |
-| 814 |  [authelia](https://github.com/authelia/authelia) | The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptography Ready. | authelia | 29913 |
-| 815 |  [webmesh-vdi](https://github.com/webmeshproj/webmesh-vdi) | A Kubernetes-native Virtual Desktop Infrastructure | webmeshproj | 457 |
-| 816 |  [kuma](https://github.com/kumahq/kuma) | 🐻 The multi-zone service mesh for containers, Kubernetes and VMs. Built with Envoy. CNCF Sandbox Project. | kumahq | 4025 |
-| 817 |  [kube-ovn](https://github.com/kubeovn/kube-ovn) | A Bridge between SDN and Cloud Native (Project under CNCF) | kubeovn | 2428 |
-| 818 |  [virtual-kubelet](https://github.com/virtual-kubelet/virtual-kubelet) | Virtual Kubelet is an open source Kubernetes kubelet implementation. | virtual-kubelet | 4589 |
-| 819 |  [openelb](https://github.com/openelb/openelb) | Load Balancer Implementation for Kubernetes in Bare-Metal, Edge, and Virtualization | openelb | 1768 |
-| 820 |  [piraeus-operator](https://github.com/piraeusdatastore/piraeus-operator) | The Piraeus Operator manages LINSTOR clusters in Kubernetes. | piraeusdatastore | 574 |
-| 821 |  [kubekutr](https://github.com/mr-karan/kubekutr) | Cookie cutter templating tool for scaffolding K8s manifests | mr-karan | 160 |
-| 822 |  [kubespy](https://github.com/pulumi/kubespy) | Tools for observing Kubernetes resources in real time, powered by Pulumi. | pulumi | 3091 |
-| 823 |  [ksync](https://github.com/ksync/ksync) | Sync files between your local system and a kubernetes cluster. | ksync | 1535 |
-| 824 |  [kail](https://github.com/boz/kail) | kubernetes log viewer | boz | 2063 |
-| 825 |  [config-sync](https://github.com/GoogleContainerTools/config-sync) | Config Sync - used to sync Git, OCI and Helm charts to your clusters. | GoogleContainerTools | 281 |
-| 826 |  [kpt](https://github.com/kptdev/kpt) | Automate Kubernetes Configuration Editing | kptdev | 1915 |
-| 827 |  [kubegen](https://github.com/errordeveloper/kubegen) | kubegen – simple way to describe Kubernetes resources in a structured way, but without new syntax or magic | errordeveloper | 135 |
-| 828 |  [remote-tail](https://github.com/mylxsw/remote-tail) | RemoteTail用于同步监控多台服务器日志文件变更，一句话说就是多主机的远程tail。 | mylxsw | 196 |
-| 829 |  [polaris](https://github.com/FairwindsOps/polaris) | Validation of best practices in your Kubernetes clusters | FairwindsOps | 3408 |
-| 830 |  [pulumi-kubernetes](https://github.com/pulumi/pulumi-kubernetes) | A Pulumi resource provider for Kubernetes to manage API resources and workloads in running clusters | pulumi | 464 |
-| 831 |  [code-generator](https://github.com/kubernetes/code-generator) | Generators for kube-like API types | kubernetes | 1830 |
-| 832 |  [gitkube](https://github.com/hasura/gitkube) | Build and deploy docker images to Kubernetes using git push | hasura | 3842 |
-| 833 |  [infracost](https://github.com/infracost/infracost) | Cloud cost intelligence for engineers, AI coding agents, and CI/CD 💰📉 Shift FinOps Left! | infracost | 12646 |
-| 834 |  [helm-monitor](https://github.com/ContainerSolutions/helm-monitor) | Monitor K8S Helm release, rollback on metrics behavior (Prometheus, Elasticsearch, Sentry) | ContainerSolutions | 418 |
-| 835 |  [asdf](https://github.com/asdf-vm/asdf) | Extendable version manager with support for Ruby, Node.js, Elixir, Erlang &amp; more | asdf-vm | 25637 |
-| 836 |  [nacos-confd](https://github.com/nacos-group/nacos-confd) |  | nacos-group | 37 |
-| 837 |  [k8sniff](https://github.com/kubermatic/k8sniff) | k8sniff - tcp ingress controller with SNI support | kubermatic | 80 |
-| 838 |  [viper](https://github.com/spf13/viper) | Go configuration with fangs | spf13 | 30668 |
-| 839 |  [categraf](https://github.com/flashcatcloud/categraf) | one-stop telemetry collector for nightingale | flashcatcloud | 1364 |
-| 840 |  [cobra](https://github.com/spf13/cobra) | A Commander for modern Go CLI interactions | spf13 | 45020 |
-| 841 |  [stargazer](https://github.com/rverst/stargazer) | Stargazer creates a sorted list of your stared GitHub repositories - your personal awesome-list. | rverst | 71 |
-| 842 |  [karpenter-provider-aws](https://github.com/aws/karpenter-provider-aws) | Karpenter is a Kubernetes Node Autoscaler built for flexibility, performance, and simplicity. | aws | 7740 |
-| 843 |  [tmux-themepack](https://github.com/jimeh/tmux-themepack) | A pack of various Tmux themes. | jimeh | 1756 |
-| 844 |  [trzsz-go](https://github.com/trzsz/trzsz-go) | trzsz-go is the go version of trzsz, makes all terminals that support local shell to support trzsz ( trz / tsz ). | trzsz | 1070 |
-| 845 |  [etcdhelper](https://github.com/webner/etcdhelper) |  | webner | 3 |
-| 846 |  [glow](https://github.com/charmbracelet/glow) | Render markdown on the CLI, with pizzazz! 💅🏻 | charmbracelet | 28484 |
-| 847 |  [helm-push](https://github.com/chartmuseum/helm-push) | Helm plugin to push chart package to ChartMuseum | chartmuseum | 723 |
-| 848 |  [chartmuseum](https://github.com/helm/chartmuseum) | helm chart repository server | helm | 3852 |
-| 849 |  [powerline-go](https://github.com/justjanne/powerline-go) | A beautiful and useful low-latency prompt for your shell, written in go | justjanne | 2895 |
-| 850 |  [asset-relocation-tool-for-kubernetes](https://github.com/vmware-tanzu/asset-relocation-tool-for-kubernetes) | A tool for relocating Kubernetes Assets | vmware-tanzu | 43 |
-| 851 |  [charts-syncer](https://github.com/bitnami/charts-syncer) | Tool for synchronizing Helm Chart repositories. | bitnami | 240 |
-| 852 |  [kube-applier](https://github.com/box/kube-applier) | kube-applier enables automated deployment and declarative configuration for your Kubernetes cluster. | box | 640 |
-| 853 |  [helm-s3](https://github.com/hypnoglow/helm-s3) | ⎈ Helm plugin that adds support for AWS S3 as a chart repository. | hypnoglow | 614 |
-| 854 |  [helm-images](https://github.com/nikhilsbhat/helm-images) | Helm plugin to fetch all possible images from the chart before deployment or from a deployed release | nikhilsbhat | 113 |
-| 855 |  [log-pilot](https://github.com/AliyunContainerService/log-pilot) | Collect logs for docker containers | AliyunContainerService | 1426 |
-| 856 |  [p2cli](https://github.com/wrouesnel/p2cli) | pongo2 cli - like the j2cli package in python, but compiles to self-contained go executables | wrouesnel | 88 |
-| 857 |  [juicefs](https://github.com/juicedata/juicefs) | JuiceFS is a distributed POSIX file system built on top of Redis and S3. | juicedata | 14831 |
-| 858 |  [carina](https://github.com/carina-io/carina) | Carina: an high performance and ops-free local storage for kubernetes | carina-io | 729 |
-| 859 |  [topolvm](https://github.com/topolvm/topolvm) | Capacity-aware CSI plugin for Kubernetes | topolvm | 1206 |
-| 860 |  [kubezoo](https://github.com/kubewharf/kubezoo) | a lightweight kubernetes multi-tenancy gateway | kubewharf | 712 |
-| 861 |  [vcluster](https://github.com/loft-sh/vcluster) | vCluster creates tenant clusters: fully isolated environments delivered as managed Kubernetes, or as the foundation for Slurm, Ray, Run:ai and inference clusters. Each gets its own API server, CRDs and RBAC, and runs on an existing cluster or standalone on bare metal. CNCF Certified Kubernetes. | loft-sh | 11440 |
-| 862 |  [juicefs-csi-driver](https://github.com/juicedata/juicefs-csi-driver) | JuiceFS CSI Driver | juicedata | 311 |
-| 863 |  [charts](https://github.com/falcosecurity/charts) | Community managed Helm charts for running Falco with Kubernetes | falcosecurity | 299 |
-| 864 |  [etcdadm](https://github.com/kubernetes-retired/etcdadm) | [EOL] etcdadm is a command-line tool for operating an etcd cluster | kubernetes-retired | 741 |
-| 865 |  [e3ch](https://github.com/soyking/e3ch) | etcd v3 client with hierarchy | soyking | 27 |
-| 866 |  [sinker](https://github.com/plexsystems/sinker) | A tool to sync images from one container registry to another | plexsystems | 623 |
-| 867 |  [kubewebhook](https://github.com/slok/kubewebhook) | Go framework to create Kubernetes mutating and validating webhooks | slok | 633 |
-| 868 |  [Yearning](https://github.com/cookieY/Yearning) | 🤖 AI Agentic SQL Review &amp; Database Change Governance Platform for MySQL, PostgreSQL, TiDB, OceanBase &amp; PolarDB | cookieY | 8985 |
-| 869 |  [windows_exporter](https://github.com/prometheus-community/windows_exporter) | A Prometheus exporter that exposes Windows system and application metrics. | prometheus-community | 3674 |
-| 870 |  [metrics-server](https://github.com/kubernetes-sigs/metrics-server) | Scalable and efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines. | kubernetes-sigs | 6811 |
-| 871 |  [apisix-seed](https://github.com/api7/apisix-seed) | Do service discovery on the CP side | api7 | 30 |
-| 872 |  [external-snapshotter](https://github.com/kubernetes-csi/external-snapshotter) | Sidecar container that watches Kubernetes Snapshot CRD objects and triggers CreateSnapshot/DeleteSnapshot against a CSI endpoint. | kubernetes-csi | 647 |
-| 873 |  [volsync](https://github.com/backube/volsync) | Asynchronous data replication for Kubernetes volumes | backube | 1067 |
-| 874 |  [webkubectl](https://github.com/1Panel-dev/webkubectl) | Run kubectl command in Web Browser. | 1Panel-dev | 881 |
-| 875 |  [KubePi](https://github.com/1Panel-dev/KubePi) | 🚀 现代化、开源的 K8s 面板，1Panel 官方出品。 | 1Panel-dev | 3002 |
-| 876 |  [KubeOperator](https://github.com/KubeOperator/KubeOperator) | KubeOperator 是一个开源的轻量级 Kubernetes 发行版，专注于帮助企业规划、部署和运营生产级别的 K8s 集群。 | KubeOperator | 4963 |
-| 877 |  [traefik-migration-tool](https://github.com/traefik/traefik-migration-tool) | A migration tool from Traefik v1 to Traefik v2 | traefik | 148 |
-| 878 |  [kubitect](https://github.com/MusicDin/kubitect) | Kubitect provides a simple way to set up a highly available Kubernetes cluster across multiple hosts. | MusicDin | 170 |
-| 879 |  [terraform-provider-libvirt](https://github.com/dmacvicar/terraform-provider-libvirt) | Terraform provider to provision infrastructure with Linux&#39;s KVM using libvirt | dmacvicar | 1908 |
-| 880 |  [terraform-provider-redfish](https://github.com/dell/terraform-provider-redfish) | Terraform provider for Redfish REST APIs | dell | 126 |
-| 881 |  [helm-docs](https://github.com/norwoodj/helm-docs) | A tool for automatically generating markdown documentation for helm charts | norwoodj | 1780 |
-| 882 |  [kustomize](https://github.com/kubernetes-sigs/kustomize) | Customization of kubernetes YAML configurations | kubernetes-sigs | 12232 |
-| 883 |  [cilium](https://github.com/cilium/cilium) | eBPF-based Networking, Security, and Observability | cilium | 25992 |
-| 884 |  [kubeone](https://github.com/kubermatic/kubeone) | Kubermatic KubeOne automate cluster operations on all your cloud, on-prem, edge, and IoT environments. | kubermatic | 1530 |
-| 885 |  [kubermatic](https://github.com/kubermatic/kubermatic) | Kubermatic Kubernetes Platform - the Central Kubernetes Management Platform For Any Infrastructure | kubermatic | 1340 |
-| 886 |  [k8tz](https://github.com/k8tz/k8tz) | Kubernetes admission controller and a CLI tool to inject timezones into Pods and CronJobs | k8tz | 532 |
-| 887 |  [pgweb](https://github.com/sosedoff/pgweb) | Cross-platform client for PostgreSQL databases | sosedoff | 9574 |
-| 888 |  [apisix-ingress-controller](https://github.com/apache/apisix-ingress-controller) | APISIX Ingress Controller for Kubernetes | apache | 1151 |
-| 889 |  [kompose](https://github.com/kubernetes/kompose) | Convert Compose to Kubernetes | kubernetes | 10652 |
-| 890 |  [katenary](https://github.com/Katenary/katenary) | Convert docker and podamn compose to a configurable helm chart | Katenary | 216 |
-| 891 |  [cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) | Elastic Cloud on Kubernetes | elastic | 2855 |
-| 892 |  [kurun](https://github.com/banzaicloud/kurun) | Run main.go in Kubernetes with one command, also port-forward your app into Kubernetes | banzaicloud | 130 |
-| 893 |  [krelay](https://github.com/knight42/krelay) | A better alternative to `kubectl port-forward` that can forward TCP or UDP traffic to IP/Host which is accessible inside the cluster. | knight42 | 353 |
-| 894 |  [kube-router](https://github.com/cloudnativelabs/kube-router) | Kube-router, a turnkey solution for Kubernetes networking. | cloudnativelabs | 2518 |
-| 895 |  [frp-operator](https://github.com/zufardhiyaulhaq/frp-operator) | Expose your service in Kubernetes to the Internet with open source FRP! | zufardhiyaulhaq | 80 |
-| 896 |  [kubevela](https://github.com/kubevela/kubevela) | The Modern Application Platform. | kubevela | 7937 |
-| 897 |  [csi-driver-nfs](https://github.com/kubernetes-csi/csi-driver-nfs) | This driver allows Kubernetes to access NFS server on Linux node. | kubernetes-csi | 1351 |
-| 898 |  [toolbox](https://github.com/containers/toolbox) | Tool for interactive command line environments on Linux | containers | 3560 |
-| 899 |  [ktbx](https://github.com/k8s-school/ktbx) | The ultimate Kubernetes sysadmin toolbox. | k8s-school | 24 |
-| 900 |  [image-syncer](https://github.com/AliyunContainerService/image-syncer) | Docker image synchronization tool for Docker Registry V2 based services | AliyunContainerService | 1018 |
-| 901 |  [age](https://github.com/FiloSottile/age) | A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. | FiloSottile | 24930 |
-| 902 |  [sops](https://github.com/getsops/sops) | Simple and flexible tool for managing secrets | getsops | 24023 |
-| 903 |  [helm-diff](https://github.com/databus23/helm-diff) | A helm plugin that shows a diff explaining what a helm upgrade would change | databus23 | 3531 |
-| 904 |  [helmsman](https://github.com/mkubaczyk/helmsman) | Helm Charts as Code | mkubaczyk | 1494 |
-| 905 |  [k8s-csi-s3](https://github.com/yandex-cloud/k8s-csi-s3) | GeeseFS-based CSI for mounting S3 buckets as PersistentVolumes | yandex-cloud | 895 |
-| 906 |  [csi-lvm](https://github.com/metal-stack/csi-lvm) | kubernetes csi for bare metal deployments, uses local storage | metal-stack | 91 |
-| 907 |  [csi-s3](https://github.com/ctrox/csi-s3) | A Container Storage Interface for S3 | ctrox | 824 |
-| 908 |  [mysql-operator](https://github.com/bitpoke/mysql-operator) | Asynchronous MySQL Replication on Kubernetes using Percona Server and Openark&#39;s Orchestrator. | bitpoke | 1091 |
-| 909 |  [nacos-k8s](https://github.com/nacos-group/nacos-k8s) | This project contains a Nacos Docker image meant to facilitate the deployment of Nacos on Kubernetes using StatefulSets. | nacos-group | 690 |
-| 910 |  [telepresence](https://github.com/telepresenceio/telepresence) | Local development against a remote Kubernetes or OpenShift cluster | telepresenceio | 7340 |
-| 911 |  [k8gb](https://github.com/k8gb-io/k8gb) | A cloud native Kubernetes Global Balancer | k8gb-io | 1361 |
-| 912 |  [kube-vip](https://github.com/kube-vip/kube-vip) | Kubernetes Control Plane Virtual IP and Load-Balancer | kube-vip | 3020 |
-| 913 |  [seesaw](https://github.com/google/seesaw) | Seesaw v2 is a Linux Virtual Server (LVS) based load balancing platform. | google | 5680 |
-| 914 |  [fleet](https://github.com/fleetdm/fleet) | Open device management | fleetdm | 7347 |
-| 915 |  [k3sup](https://github.com/alexellis/k3sup) | bootstrap K3s over SSH in &amp;lt; 60s 🚀 | alexellis | 7464 |
-| 916 |  [nightingale](https://github.com/ccfos/nightingale) | Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server. | ccfos | 13573 |
-| 917 |  [harbor](https://github.com/goharbor/harbor) | Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing. | goharbor | 30160 |
-| 918 |  [k8sviz](https://github.com/mkimuram/k8sviz) | Generate Kubernetes architecture diagrams from the actual state in a namespace | mkimuram | 339 |
-| 919 |  [datree](https://github.com/datreeio/datree) | Prevent Kubernetes misconfigurations from reaching production (again 😤 )! From code to cloud, Datree provides an E2E policy enforcement solution to run automatic checks for rule violations. See our docs: https://hub.datree.io | datreeio | 6322 |
-| 920 |  [kgateway](https://github.com/kgateway-dev/kgateway) | The Cloud-Native API Gateway and AI Gateway | kgateway-dev | 5771 |
-| 921 |  [harvester](https://github.com/harvester/harvester) | Open source hyperconverged infrastructure (HCI) software | harvester | 5265 |
-| 922 |  [whoami](https://github.com/traefik/whoami) | Tiny Go server that prints os information and HTTP request to output | traefik | 1440 |
-| 923 |  [kubecolor](https://github.com/hidetatz/kubecolor) | colorizes kubectl output | hidetatz | 1436 |
-| 924 |  [vitess](https://github.com/vitessio/vitess) | Vitess is a database clustering system for horizontal scaling of MySQL. | vitessio | 21449 |
-| 925 |  [m3](https://github.com/m3db/m3) | M3 monorepo - Distributed TSDB, Aggregator and Query Engine, Prometheus Sidecar, Graphite Compatible, Metrics Platform | m3db | 4910 |
-| 926 |  [k3os](https://github.com/rancher/k3os) | Purpose-built OS for Kubernetes, fully managed by Kubernetes. | rancher | 3471 |
-| 927 |  [fzf](https://github.com/junegunn/fzf) | :cherry_blossom: A command-line fuzzy finder | junegunn | 84951 |
-| 928 |  [linuxkit](https://github.com/linuxkit/linuxkit) | A toolkit for building secure, portable and lean operating systems for containers | linuxkit | 8681 |
-| 929 |  [registrator](https://github.com/gliderlabs/registrator) | Service registry bridge for Docker with pluggable adapters | gliderlabs | 4675 |
-| 930 |  [kube-capacity](https://github.com/robscott/kube-capacity) | A simple CLI that provides an overview of the resource requests, limits, and utilization in a Kubernetes cluster | robscott | 2681 |
-| 931 |  [webtty](https://github.com/maxmcd/webtty) | Share a terminal session over WebRTC | maxmcd | 2813 |
-| 932 |  [kubectx](https://github.com/ahmetb/kubectx) | Faster way to switch between clusters and namespaces in kubectl | ahmetb | 20281 |
-| 933 |  [kube-prompt](https://github.com/c-bata/kube-prompt) | An interactive kubernetes client featuring auto-complete. | c-bata | 1813 |
-| 934 |  [gotty](https://github.com/yudai/gotty) | Share your terminal as a web application | yudai | 19554 |
-| 935 |  [gops](https://github.com/google/gops) | A tool to list and diagnose Go processes currently running on your system | google | 7027 |
-| 936 |  [minio-breakpoint-upload](https://github.com/yuyuanshifu/minio-breakpoint-upload) | 实现minio断点续传功能 | yuyuanshifu | 164 |
-| 937 |  [compose](https://github.com/docker/compose) | Define and run multi-container applications with Docker | docker | 39193 |
-| 938 |  [zincsearch](https://github.com/zincsearch/zincsearch) | ZincSearch . A lightweight alternative to elasticsearch that requires minimal resources, written in Go. | zincsearch | 17925 |
-| 939 |  [hub-mirror](https://github.com/togettoyou/hub-mirror) | 🚀 Docker 镜像代理，通过 GitHub Actions 将 docker.io、gcr.io、registry.k8s.io、k8s.gcr.io、quay.io、ghcr.io 等国外镜像转换为国内镜像加速下载 | togettoyou | 1175 |
-| 940 |  [buildkit](https://github.com/moby/buildkit) | concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit | moby | 10478 |
-| 941 |  [faas](https://github.com/openfaas/faas) | OpenFaaS - Serverless Functions Made Simple | openfaas | 26274 |
-| 942 |  [nfpm](https://github.com/goreleaser/nfpm) | nFPM is Not FPM - a simple deb, rpm, apk, ipk, and arch linux packager written in Go | goreleaser | 2707 |
-| 943 |  [usql](https://github.com/xo/usql) | Universal command-line interface for SQL databases | xo | 10201 |
-| 944 |  [skopeo](https://github.com/podman-container-tools/skopeo) | Work with remote images registries - retrieving information, images, signing content | podman-container-tools | 11472 |
-| 945 |  [qrterminal](https://github.com/mdp/qrterminal) | QR Codes in your terminal | mdp | 558 |
-| 946 |  [Open-Source-Security-Guide](https://github.com/mikeroyal/Open-Source-Security-Guide) | Open Source Security Guide. Learn all about Security Standards (FIPS, CIS, FedRAMP, FISMA, etc.), Frameworks, Threat Models, Encryption, and Benchmarks. | mikeroyal | 1123 |
-| 947 |  [vuls](https://github.com/future-architect/vuls) | Agent-less vulnerability scanner for Linux, FreeBSD, Container, WordPress, Programming language libraries, Network devices | future-architect | 12389 |
-| 948 |  [ghw](https://github.com/jaypipes/ghw) | Go HardWare discovery/inspection library | jaypipes | 1879 |
-| 949 |  [winfetch](https://github.com/M4cs/winfetch) | :computer: Neofetch/Screenfetch Alternative Written in Golang | M4cs | 150 |
-| 950 |  [keel](https://github.com/keel-hq/keel) | Kubernetes Operator to automate Helm, DaemonSet, StatefulSet &amp; Deployment updates | keel-hq | 2751 |
-| 951 |  [sftpgo](https://github.com/drakkan/sftpgo) | Full-featured and highly configurable SFTP, HTTP/S, FTP/S and WebDAV server - S3, Google Cloud Storage, Azure Blob | drakkan | 12932 |
-| 952 |  [seaweedfs](https://github.com/seaweedfs/seaweedfs) | SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling. | seaweedfs | 36528 |
-| 953 |  [rexray](https://github.com/rexray/rexray) | REX-Ray is a container storage orchestration engine enabling persistence for cloud native workloads | rexray | 2214 |
-| 954 |  [kyverno](https://github.com/kyverno/kyverno) | Unified Policy as Code | kyverno | 8439 |
-| 955 |  [aliyun-cli](https://github.com/aliyun/aliyun-cli) | Alibaba Cloud CLI | aliyun | 1158 |
-| 956 |  [nps](https://github.com/ehang-io/nps) | 一款轻量级、高性能、功能强大的内网穿透代理服务器。支持tcp、udp、socks5、http等几乎所有流量转发，可用来访问内网网站、本地支付接口调试、ssh访问、远程桌面，内网dns解析、内网socks5代理等等……，并带有功能强大的web管理端。a lightweight, high-performance, powerful intranet penetration proxy server, with a powerful web management terminal. | ehang-io | 34265 |
-| 957 |  [faasd](https://github.com/openfaas/faasd) | Lightweight and portable version of OpenFaaS | openfaas | 3283 |
-| 958 |  [faas-cli](https://github.com/openfaas/faas-cli) | Official CLI for OpenFaaS | openfaas | 814 |
-| 959 |  [local-path-provisioner](https://github.com/rancher/local-path-provisioner) | Dynamically provisioning persistent local storage with Kubernetes | rancher | 2972 |
-| 960 |  [pv-migrate](https://github.com/utkuozdemir/pv-migrate) | CLI tool to easily migrate or backup/restore Kubernetes persistent volumes | utkuozdemir | 2449 |
-| 961 |  [kubectl-df-pv](https://github.com/yashbhutwala/kubectl-df-pv) | kubectl plugin - giving admins df (disk free) like utility for persistent volumes | yashbhutwala | 508 |
-| 962 |  [btree](https://github.com/google/btree) | BTree provides a simple, ordered, in-memory data structure for Go programs. | google | 4159 |
-| 963 |  [restic](https://github.com/restic/restic) | Fast, secure, efficient backup program | restic | 37887 |
-| 964 |  [kubeapps](https://github.com/vmware-tanzu/kubeapps) | A web-based UI for deploying and managing applications in Kubernetes clusters | vmware-tanzu | 5089 |
-| 965 |  [kustomizer](https://github.com/stefanprodan/kustomizer) | An experimental package manager for distributing Kubernetes configuration as OCI artifacts. | stefanprodan | 305 |
-| 966 |  [url-shortener](https://github.com/pantrif/url-shortener) | A golang URL Shortener | pantrif | 52 |
-| 967 |  [placemat](https://github.com/cybozu-go/placemat) | Virtual data center construction tool | cybozu-go | 94 |
-| 968 |  [kubekey](https://github.com/kubesphere/kubekey) | Install Kubernetes, and related cloud-native add-ons, it supports all-in-one, multi-node, and HA 🔥 ⎈ 🐳 | kubesphere | 2877 |
-| 969 |  [k3d](https://github.com/k3d-io/k3d) | Little helper to run CNCF&#39;s k3s in Docker | k3d-io | 6640 |
-| 970 |  [kubecm](https://github.com/sunny0826/kubecm) | Manage your kubeconfig more easily. | sunny0826 | 1147 |
-| 971 |  [filebrowser](https://github.com/filebrowser/filebrowser) | File Browser provides a file managing interface within a specified directory and it can be used to upload, delete, preview and edit your files. | filebrowser | 35813 |
-| 972 |  [kubectl-tree](https://github.com/ahmetb/kubectl-tree) | kubectl plugin to browse Kubernetes object hierarchies as a tree 🎄 (star the repo if you are using) | ahmetb | 3452 |
-| 973 |  [rclone](https://github.com/rclone/rclone) | &#34;rsync for cloud storage&#34; - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files | rclone | 61714 |
-| 974 |  [smug](https://github.com/ivaaaan/smug) | Session manager and task runner for tmux. Start your development environment within one command. | ivaaaan | 911 |
-| 975 |  [isopod](https://github.com/cruise-automation/isopod) | An expressive DSL and framework for Kubernetes configuration without YAML | cruise-automation | 484 |
-| 976 |  [kilo](https://github.com/squat/kilo) | Kilo is a multi-cloud network overlay built on WireGuard and designed for Kubernetes (k8s + wg = kg) | squat | 2302 |
-| 977 |  [kube-explorer](https://github.com/cnrancher/kube-explorer) | A portable explorer for Kubernetes, without any dependency. | cnrancher | 276 |
-| 978 |  [autok3s](https://github.com/cnrancher/autok3s) | Run K3s Everywhere | cnrancher | 955 |
-| 979 |  [kaniko](https://github.com/GoogleContainerTools/kaniko) | Build Container Images In Kubernetes | GoogleContainerTools | 15741 |
-| 980 |  [flagger](https://github.com/fluxcd/flagger) | Progressive delivery Kubernetes operator (Canary, A/B Testing and Blue/Green deployments) | fluxcd | 5444 |
-| 981 |  [harness](https://github.com/harness/harness) | Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and Artifact Registries. | harness | 39078 |
-| 982 |  [arkade](https://github.com/alexellis/arkade) | Open Source Marketplace For Developer Tools | alexellis | 4631 |
-| 983 |  [kine](https://github.com/k3s-io/kine) | Run Kubernetes on MySQL, Postgres, sqlite, not etcd. | k3s-io | 2458 |
-| 984 |  [minio](https://github.com/minio/minio) | MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license. | minio | 61216 |
-| 985 |  [jenkins-cli](https://github.com/jenkins-zh/jenkins-cli) | Jenkins CLI allows you to manage your Jenkins in an easy way. Jenkins 命令行客户端 | jenkins-zh | 430 |
-| 986 |  [cli](https://github.com/cli/cli) | GitHub’s official command line tool | cli | 47583 |
-| 987 |  [frp](https://github.com/fatedier/frp) | A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. | fatedier | 111172 |
-| 988 |  [glab](https://github.com/profclems/glab) | The GitLab CLI tool. Archived: now officially adopted by GitLab as the official CLI tool and maintained at https://gitlab.com/gitlab-org/cli. See https://github.com/profclems/glab/issues/983 | profclems | 2071 |
-| 989 |  [graftcp](https://github.com/hmgle/graftcp) | A flexible tool for redirecting a program&#39;s TCP, UDP, and DNS traffic to SOCKS5 or HTTP proxies. | hmgle | 2640 |
-| 990 |  [gopass](https://github.com/gopasspw/gopass) | The slightly more awesome standard unix password manager for teams | gopasspw | 7372 |
-| 991 |  [goreman](https://github.com/mattn/goreman) | foreman clone written in go language | mattn | 2653 |
-| 992 |  [teleport](https://github.com/gravitational/teleport) | The easiest, and most secure way to access and protect all of your infrastructure. | gravitational | 21185 |
-| 993 |  [go-netbox](https://github.com/netbox-community/go-netbox) | The official Go API client for Netbox IPAM and DCIM service. | netbox-community | 227 |
-| 994 |  [mkcert](https://github.com/FiloSottile/mkcert) | A simple zero-config tool to make locally trusted development certificates with any names you&#39;d like. | FiloSottile | 60125 |
-| 995 |  [octant](https://github.com/vmware-archive/octant) | Highly extensible platform for developers to better understand the complexity of Kubernetes clusters. | vmware-archive | 6233 |
-| 996 |  [bark-server](https://github.com/Finb/bark-server) | Backend of Bark | Finb | 3750 |
-| 997 |  [boltbrowser](https://github.com/br0xen/boltbrowser) | A CLI Browser for BoltDB Files | br0xen | 731 |
-| 998 |  [crfs](https://github.com/google/crfs) | CRFS: Container Registry Filesystem | google | 1405 |
-| 999 |  [gogs](https://github.com/gogs/gogs) | The painless way to host your own Git service | gogs | 48040 |
-| 1000 |  [terraform-provider-huaweicloud](https://github.com/huaweicloud/terraform-provider-huaweicloud) | Terraform HuaweiCloud provider | huaweicloud | 274 |
-| 1001 |  [terraform-provider-windns](https://github.com/PortOfPortland/terraform-provider-windns) | A Terraform provider for Microsoft Windows DNS | PortOfPortland | 41 |
-| 1002 |  [terraform-provider-awx](https://github.com/mauromedda/terraform-provider-awx) | Terraform provider plugin for AWX/Tower - API v2 | mauromedda | 30 |
-| 1003 |  [packer-provider](https://github.com/alibaba/packer-provider) |  | alibaba | 95 |
-| 1004 |  [terraform](https://github.com/hashicorp/terraform) | Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned. | hashicorp | 50473 |
-| 1005 |  [burry.sh](https://github.com/mhausenblas/burry.sh) | Cloud Native Infrastructure BackUp &amp; RecoveRY | mhausenblas | 253 |
-| 1006 |  [mc](https://github.com/minio/mc) | Unix like utilities for object store | minio | 3500 |
-| 1007 |  [old-vm](https://github.com/rancher/old-vm) | (OBSOLETE) Package and Run Virtual Machines as Docker Containers | rancher | 641 |
-| 1008 |  [rhttpserve](https://github.com/brandur/rhttpserve) | A tiny HTTP server that can serve files out of any rclone remote. | brandur | 39 |
-| 1009 |  [caddy](https://github.com/caddyserver/caddy) | Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS | caddyserver | 80128 |
-| 1010 |  [vault](https://github.com/hashicorp/vault) | A tool for secrets management, encryption as a service, and privileged access management | hashicorp | 36630 |
-| 1011 |  [Wox](https://github.com/Wox-launcher/Wox) | A cross-platform launcher that simply works | Wox-launcher | 27787 |
-| 1012 |  [winrm-cli](https://github.com/masterzen/winrm-cli) | Command-line tool to remotely execute commands on Windows machines through WinRM | masterzen | 171 |
-| 1013 |  [awesome-go](https://github.com/avelino/awesome-go) | A curated list of awesome Go frameworks, libraries and software | avelino | 199048 |
-| 1014 |  [casbin](https://github.com/apache/casbin) | Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC. | apache | 20546 |
-| 1015 |  [traefik](https://github.com/traefik/traefik) | The Cloud Native Application Proxy | traefik | 66019 |
-| 1016 |  [configo](https://github.com/bsideup/configo) | 12factor apps configuration manager | bsideup | 167 |
-| 1017 |  [repoSpanner](https://github.com/repoSpanner/repoSpanner) | Distributed Git storage server | repoSpanner | 51 |
-| 1018 |  [pam-ussh](https://github.com/uber/pam-ussh) | uber&#39;s ssh certificate pam module | uber | 873 |
-| 1019 |  [docker.machine](https://github.com/docker-archive-public/docker.machine) | Machine management for a container-centric world | docker-archive-public | 6599 |
-| 1020 |  [minishift](https://github.com/minishift/minishift) | Run OpenShift 3.x locally \| This project does not see active developement and maintenance. | minishift | 2486 |
-| 1021 |  [brook](https://github.com/txthinking/brook) | A cross-platform programmable network tool | txthinking | 15213 |
-| 1022 |  [complete](https://github.com/posener/complete) | bash completion written in go + bash completion for go command | posener | 958 |
-| 1023 |  [docker-backup](https://github.com/discordianfish/docker-backup) | Tool for backing up docker volume / data containers | discordianfish | 349 |
-| 1024 |  [shell2http](https://github.com/msoap/shell2http) | Executing shell commands via HTTP server | msoap | 1519 |
-| 1025 |  [tunasync](https://github.com/tuna/tunasync) | Mirror job management tool. | tuna | 1874 |
-| 1026 |  [watchtower](https://github.com/containrrr/watchtower) | A process for automating Docker container base image updates. | containrrr | 24556 |
-| 1027 |  [semaphore](https://github.com/semaphoreui/semaphore) | Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools. | semaphoreui | 14544 |
-| 1028 |  [k3s](https://github.com/k3s-io/k3s) | Lightweight Kubernetes | k3s-io | 34752 |
-| 1029 |  [ssh-cert-authority](https://github.com/cloudtools/ssh-cert-authority) | An implementation of an SSH certificate authority. | cloudtools | 743 |
-| 1030 |  [loki](https://github.com/grafana/loki) | Like Prometheus, but for logs. | grafana | 29646 |
-| 1031 |  [hcache](https://github.com/silenceshell/hcache) | showing top X biggest cache files global | silenceshell | 661 |
-| 1032 |  [pcstat](https://github.com/tobert/pcstat) | Page Cache stat: get page cache stats for files on Linux | tobert | 1309 |
-| 1033 |  [influx-proxy](https://github.com/shell909090/influx-proxy) |  | shell909090 | 486 |
-| 1034 |  [bk-cmdb](https://github.com/TencentBlueKing/bk-cmdb) | 蓝鲸智云配置平台(BlueKing CMDB) | TencentBlueKing | 5772 |
-| 1035 |  [sourcegraph-public-snapshot](https://github.com/sourcegraph/sourcegraph-public-snapshot) | Code AI platform with Code Search &amp; Cody | sourcegraph | 10270 |
-| 1036 |  [reporter](https://github.com/IzakMarais/reporter) | Service that generates a PDF report from a Grafana dashboard | IzakMarais | 1021 |
-| 1037 |  [krs](https://github.com/mhausenblas/krs) | A command line tool for capturing and serializing Kubernetes resource statistics in OpenMetrics format | mhausenblas | 95 |
-| 1038 |  [ngrok](https://github.com/inconshreveable/ngrok) | Unified ingress for developers | inconshreveable | 24366 |
-| 1039 |  [consul-cli](https://github.com/mantl/consul-cli) | Command line interface to Consul HTTP API | mantl | 249 |
-| 1040 |  [confd](https://github.com/kelseyhightower/confd) | Manage local application configuration files using templates and data from etcd or consul | kelseyhightower | 8415 |
-| 1041 |  [mackerel-agent](https://github.com/mackerelio/mackerel-agent) | mackerel-agent is an agent program to post your hosts&#39; metrics to mackerel.io. | mackerelio | 431 |
-| 1042 |  [fail2rest](https://github.com/Sean-Der/fail2rest) | REST server for fail2ban | Sean-Der | 118 |
-| 1043 |  [sailfish](https://github.com/sailfishdell/sailfish) |  | sailfishdell | 17 |
-| 1044 |  [netdata-virt](https://github.com/ffromani/netdata-virt) | virt plugin for netdata to monitor libvirt-managed VMs | ffromani | 11 |
-| 1045 |  [influxdb-zabbix](https://github.com/zensqlmonitor/influxdb-zabbix) | Gather data from Zabbix back-end and load to InfluxDB in near real-time for enhanced performance and easier usage with Grafana. | zensqlmonitor | 71 |
-| 1046 |  [mailer](https://github.com/iambocai/mailer) | falcon-sender 发送邮件到smtp服务器的接口实现，当然你也可以把它当做一个简单的http mail接口使用也没问题:) | iambocai | 19 |
-| 1047 |  [jsontoxml-cli](https://github.com/chrismalek/jsontoxml-cli) | A command line tool to convert JSON to XML | chrismalek | 7 |
-| 1048 |  [alertmanager](https://github.com/prometheus/alertmanager) | Prometheus Alertmanager | prometheus | 8737 |
-| 1049 |  [nagflux](https://github.com/Griesbacher/nagflux) | A connector which copies performancedata from Nagios / Icinga(2) / Naemon to InfluxDB | Griesbacher | 71 |
-| 1050 |  [grafana-backup](https://github.com/grafana-tools/grafana-backup) | [ON HOLD] CLI tool for backup/restore Grafana dashboards and datasources. | grafana-tools | 28 |
-| 1051 |  [statsd_exporter](https://github.com/prometheus/statsd_exporter) | StatsD to Prometheus metrics exporter | prometheus | 989 |
-| 1052 |  [mtail](https://github.com/google/mtail) | extract internal monitoring data from application logs for collection in a timeseries database | google | 4032 |
-| 1053 |  [websocketd](https://github.com/joewalnes/websocketd) | Turn any program that uses STDIN/STDOUT into a WebSocket server. Like inetd, but for WebSockets. | joewalnes | 17463 |
-| 1054 |  [waitron](https://github.com/ns1/waitron) | Server installations made easy | ns1 | 123 |
-| 1055 |  [netboot](https://github.com/danderson/netboot) | Packages and utilities for network booting | danderson | 1613 |
-| 1056 |  [origin](https://github.com/openshift/origin) | Conformance test suite for OpenShift | openshift | 8694 |
-| 1057 |  [influxsnmp](https://github.com/paulstuart/influxsnmp) | Poll snmp devices and save data in InfluxDB | paulstuart | 150 |
-| 1058 |  [rtop](https://github.com/rapidloop/rtop) | rtop is an interactive, remote system monitoring tool based on SSH | rapidloop | 2187 |
-| 1059 |  [kubernetes](https://github.com/kubernetes/kubernetes) | Production-Grade Container Scheduling and Management | kubernetes | 128884 |
-| 1060 |  [fleet](https://github.com/coreos/fleet) | fleet ties together systemd and etcd into a distributed init system | coreos | 2410 |
-| 1061 |  [uchiwa](https://github.com/sensu/uchiwa) | Uchiwa is a simple yet effective open-source dashboard for the Sensu monitoring framework. | sensu | 902 |
-| 1062 |  [telegraf](https://github.com/influxdata/telegraf) | Agent for collecting, processing, aggregating, and writing metrics, logs, and other arbitrary data. | influxdata | 17952 |
-| 1063 |  [logkit](https://github.com/qiniu/logkit) | Very powerful server agent for collecting &amp; sending logs &amp; metrics with an easy-to-use web console. | qiniu | 1355 |
-| 1064 |  [iprange](https://github.com/firehol/iprange) | manage IP ranges | firehol | 245 |
-| 1065 |  [beats](https://github.com/elastic/beats) | :tropical_fish: Beats - Lightweight shippers for Elasticsearch &amp; Logstash | elastic | 12658 |
-| 1066 |  [prometheus](https://github.com/prometheus/prometheus) | The Prometheus monitoring system and time series database. | prometheus | 68444 |
-| 1067 |  [grafana](https://github.com/grafana/grafana) | The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. | grafana | 78530 |
-| 1068 |  [bosun](https://github.com/bosun-monitor/bosun) | Time Series Alerting Framework | bosun-monitor | 3378 |
-| 1069 |  [netdata](https://github.com/netdata/netdata) | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations | netdata | 81870 |
-| 1070 |  [kubo](https://github.com/ipfs/kubo) | IPFS implementation in Go: a daemon that stores and serves content-addressed data, with a CLI, HTTP Gateway, and RPC API | ipfs | 17203 |
-| 1071 |  [sweet](https://github.com/AppliedTrust/sweet) | Network device configuration backups and change alerts for the 21st century - inspired by RANCID! | AppliedTrust | 84 |
-| 1072 |  [nsq](https://github.com/nsqio/nsq) | A realtime distributed messaging platform | nsqio | 25778 |
-| 1073 |  [alpaca](https://github.com/pksunkara/alpaca) | Given a web API, Generate client libraries in node, php, python, ruby | pksunkara | 2448 |
-| 1074 |  [etcd](https://github.com/etcd-io/etcd) | Distributed reliable key-value store for the most critical data of a distributed system | etcd-io | 52709 |
+| 304 |  [caretta](https://github.com/groundcover-com/caretta) | Instant K8s service dependency map, right to your Grafana. | groundcover-com | 2077 |
+| 305 |  [ssl_exporter](https://github.com/ribbybibby/ssl_exporter) | Exports Prometheus metrics for TLS certificates | ribbybibby | 598 |
+| 306 |  [squash](https://github.com/solo-io/squash) | The debugger for microservices | solo-io | 1757 |
+| 307 |  [aws-sso-cli](https://github.com/synfinatic/aws-sso-cli) | A powerful tool for using AWS Identity Center for the CLI and web console. | synfinatic | 668 |
+| 308 |  [hydra](https://github.com/ory/hydra) | Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that integrates with your user management through headless APIs. Solve OIDC/OAuth2 user cases over night. Consume as a service on Ory Network or self-host. Trusted by OpenAI and many others for scale and security. Written in Go. | ory | 17720 |
+| 309 |  [domain-watch](https://github.com/gabe565/domain-watch) | Get notified about domain changes as they happen. | gabe565 | 23 |
+| 310 |  [kube-image-keeper](https://github.com/enix/kube-image-keeper) | kuik is a container image routing, mirroring (caching) and replication system for Kubernetes | enix | 758 |
+| 311 |  [git-sizer](https://github.com/github/git-sizer) | Compute various size metrics for a Git repository, flagging those that might cause problems | github | 4118 |
+| 312 |  [gobackup](https://github.com/gobackup/gobackup) | 🗄 CLI tool for backup your databases, files to cloud storages in schedully. | gobackup | 3102 |
+| 313 |  [k8s-image-swapper](https://github.com/estahn/k8s-image-swapper) | Mirror images into your own registry and swap image references automatically. | estahn | 634 |
+| 314 |  [k8s-object-lock](https://github.com/petrkotas/k8s-object-lock) | The admission controller allowing to lock objects stored in Kubernetes. | petrkotas | 21 |
+| 315 |  [azure-metrics-exporter](https://github.com/webdevops/azure-metrics-exporter) | Azure Monitor metrics exporter for Prometheus with dimension support, template engine and ServiceDiscovery | webdevops | 163 |
+| 316 |  [gcp-exporter](https://github.com/DazWilkin/gcp-exporter) | A Prometheus Exporter for Google Cloud Platform resources | DazWilkin | 44 |
+| 317 |  [image-automation-controller](https://github.com/fluxcd/image-automation-controller) | GitOps Toolkit controller that patches container image tags in Git | fluxcd | 204 |
+| 318 |  [helm-mapkubeapis](https://github.com/helm/helm-mapkubeapis) | This is a Helm plugin which map deprecated or removed Kubernetes APIs in a release to supported APIs | helm | 1037 |
+| 319 |  [photoview](https://github.com/photoview/photoview) | Photo gallery for self-hosted personal servers | photoview | 6579 |
+| 320 |  [s3manager](https://github.com/cloudlena/s3manager) | A Web GUI for your S3 buckets | cloudlena | 1078 |
+| 321 |  [helm-controller](https://github.com/fluxcd/helm-controller) | The GitOps Toolkit Helm reconciler, for declarative Helming | fluxcd | 516 |
+| 322 |  [vouch-proxy](https://github.com/vouch/vouch-proxy) | an SSO and OAuth / OIDC login solution for Nginx using the auth_request module | vouch | 3298 |
+| 323 |  [spicedb](https://github.com/authzed/spicedb) | Open Source, Google Zanzibar-inspired database for scalably storing and querying fine-grained authorization data | authzed | 7274 |
+| 324 |  [talhelper](https://github.com/budimanjojo/talhelper) | A tool to help creating Talos kubernetes cluster | budimanjojo | 691 |
+| 325 |  [multus-cni](https://github.com/k8snetworkplumbingwg/multus-cni) | A CNI meta-plugin for multi-homed pods in Kubernetes | k8snetworkplumbingwg | 2982 |
+| 326 |  [snapscheduler](https://github.com/backube/snapscheduler) | Scheduled snapshots for Kubernetes persistent volumes | backube | 331 |
+| 327 |  [tofu-controller](https://github.com/flux-iac/tofu-controller) | A GitOps OpenTofu and Terraform controller for Flux | flux-iac | 1739 |
+| 328 |  [casdoor-operator](https://github.com/casdoor/casdoor-operator) | Kubernetes operator for Casdoor: run Casdoor instances and declare organizations and applications as custom resources | casdoor | 9 |
+| 329 |  [pgcacher](https://github.com/rfyiamcool/pgcacher) | 🔥 pgcacher is used to get page cache stats for files on Linux.  ( 分析 page cache 缓存了哪些文件，文件在 page cache 的缓存占比) | rfyiamcool | 176 |
+| 330 |  [archiver](https://github.com/mholt/archiver) | DEPRECATED. Please use mholt/archives instead. | mholt | 4380 |
+| 331 |  [gotop](https://github.com/xxxserxxx/gotop) | A terminal based graphical activity monitor inspired by gtop and vtop | xxxserxxx | 3102 |
+| 332 |  [godu](https://github.com/viktomas/godu) | Simple golang utility helping to discover large files/folders. | viktomas | 601 |
+| 333 |  [binenv](https://github.com/devops-works/binenv) | One binary to rule them all. Manage all those pesky binaries (kubectl, helm, terraform, ...) easily. | devops-works | 408 |
+| 334 |  [sidecar-injector](https://github.com/cyberark/sidecar-injector) | Sidecar Injector for the CyberArk Secrets Manager Kubernetes Authenticator and Secretles | cyberark | 32 |
+| 335 |  [kube-cleanup-operator](https://github.com/lwolf/kube-cleanup-operator) | Kubernetes Operator to automatically delete completed Jobs and their Pods | lwolf | 524 |
+| 336 |  [extendeddaemonset](https://github.com/DataDog/extendeddaemonset) | Kubernetes Extended Daemonset controller | DataDog | 110 |
+| 337 |  [whitebox-controller](https://github.com/summerwind/whitebox-controller) | Extensible generic controller for Kubernetes | summerwind | 38 |
+| 338 |  [capsule](https://github.com/projectcapsule/capsule) | Multi-tenancy and policy-based framework for Kubernetes. | projectcapsule | 2231 |
+| 339 |  [go-fastdfs](https://github.com/sjqzhang/go-fastdfs) | go-fastdfs 是一个简单的分布式文件系统(私有云存储)，具有无中心、高性能，高可靠，免维护等优点，支持断点续传，分块上传，小文件合并，自动同步，自动修复。Go-fastdfs is a simple distributed file system (private cloud storage), with no center, high performance, high reliability, maintenance free and other advantages, support breakpoint continuation, block upload, small file merge, automatic synchronization, automatic repair.(similar fastdfs). | sjqzhang | 4142 |
+| 340 |  [cubefs](https://github.com/cubefs/cubefs) | cloud-native distributed storage | cubefs | 5712 |
+| 341 |  [kubicorn](https://github.com/kubicorn/kubicorn) | Simple, cloud native infrastructure for Kubernetes. | kubicorn | 1679 |
+| 342 |  [paralus](https://github.com/paralus/paralus) | All-in-one Kubernetes access manager. User-level credentials, RBAC, SSO, audit logs. | paralus | 1213 |
+| 343 |  [starboard](https://github.com/aquasecurity/starboard) | Superseded by https://github.com/aquasecurity/trivy-operator | aquasecurity | 1377 |
+| 344 |  [spread](https://github.com/redspread/spread) | Docker to Kubernetes in one command | redspread | 1818 |
+| 345 |  [katafygio](https://github.com/bpineau/katafygio) | Dump, or continuously backup Kubernetes objets as yaml files in git | bpineau | 202 |
+| 346 |  [kpexec](https://github.com/ssup2/kpexec) | kpexec is a kubernetes cli that runs commands in a container with high privileges. | ssup2 | 269 |
+| 347 |  [kubectl-doctor](https://github.com/emirozer/kubectl-doctor) | kubectl cluster triage plugin for k8s - 🏥   (brew doctor equivalent) | emirozer | 364 |
+| 348 |  [otterize-cli](https://github.com/otterize/otterize-cli) | CLI utility to interact with the open source network mapper and Otterize Cloud. | otterize | 40 |
+| 349 |  [network-mapper](https://github.com/otterize/network-mapper) | Map Kubernetes traffic: in-cluster, to the Internet, and to AWS IAM and export as text, intents, or an image | otterize | 674 |
+| 350 |  [k8spacket](https://github.com/k8spacket/k8spacket) | k8spacket - collects TCP traffic and TLS connection metadata in the Kubernetes cluster using eBPF and visualizes in Grafana | k8spacket | 1095 |
+| 351 |  [kwatch](https://github.com/abahmed/kwatch) | kwatch runs inside your Kubernetes cluster, traces every failure to its root cause, and sends one message: what broke, why, who changed it and what to do next. | abahmed | 1027 |
+| 352 |  [stash](https://github.com/stashed/stash) | 🛅 Backup your Kubernetes Stateful Applications | stashed | 1422 |
+| 353 |  [fubectl](https://github.com/kubermatic/fubectl) | Reduces repetitive interactions with kubectl | kubermatic | 1011 |
+| 354 |  [ktunnel](https://github.com/omrikiei/ktunnel) | A cli that exposes your local resources to kubernetes | omrikiei | 1053 |
+| 355 |  [gardener](https://github.com/gardener/gardener) | Homogeneous Kubernetes clusters at scale on any infrastructure using hosted control planes. | gardener | 3495 |
+| 356 |  [sonobuoy](https://github.com/vmware-tanzu/sonobuoy) | Sonobuoy is a diagnostic tool that makes it easier to understand the state of a Kubernetes cluster by running a set of Kubernetes conformance tests and other plugins in an accessible and non-destructive manner. | vmware-tanzu | 3052 |
+| 357 |  [docker-compose-mixin](https://github.com/getporter/docker-compose-mixin) | Porter mixin for the docker-compose CLI | getporter | 8 |
+| 358 |  [cassandra-gocql-driver](https://github.com/apache/cassandra-gocql-driver) | GoCQL Driver for Apache Cassandra® | apache | 2699 |
+| 359 |  [container-web-tty](https://github.com/wrfly/container-web-tty) | Connect your containers via a web-tty | wrfly | 258 |
+| 360 |  [dokku](https://github.com/dokku/dokku) | A docker-powered PaaS that helps you build and manage the lifecycle of applications | dokku | 32270 |
+| 361 |  [dozzle](https://github.com/amir20/dozzle) | Realtime log viewer for containers.  Supports Docker, Swarm and K8s. | amir20 | 15140 |
+| 362 |  [gatus](https://github.com/TwiN/gatus) | Automated developer-oriented status page with alerting and incident support | TwiN | 13116 |
+| 363 |  [reproxy](https://github.com/umputun/reproxy) | Simple edge server / reverse proxy | umputun | 1317 |
+| 364 |  [GrafanaCassandraDatasource](https://github.com/HadesArchitect/GrafanaCassandraDatasource) | Apache Cassandra Datasource for Grafana | HadesArchitect | 100 |
+| 365 |  [milvus](https://github.com/milvus-io/milvus) | Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search | milvus-io | 46856 |
+| 366 |  [chat-gpt-ppt](https://github.com/williamfzc/chat-gpt-ppt) | Use ChatGPT (or other backends) to generate PPT automatically, all in one single file. | williamfzc | 914 |
+| 367 |  [descheduler](https://github.com/kubernetes-sigs/descheduler) | Descheduler for Kubernetes | kubernetes-sigs | 5600 |
+| 368 |  [kubectl-ai](https://github.com/sozercan/kubectl-ai) | ✨ Kubectl plugin to create manifests with LLMs | sozercan | 1192 |
+| 369 |  [kube-fledged](https://github.com/senthilrch/kube-fledged) | A kubernetes operator for creating and managing a cache of container images directly on the cluster worker nodes, so application pods start almost instantly | senthilrch | 1385 |
+| 370 |  [examples](https://github.com/getporter/examples) | Example Porter bundles | getporter | 14 |
+| 371 |  [captain](https://github.com/jenssegers/captain) | ⚓️ Easily start and stop docker compose projects | jenssegers | 244 |
+| 372 |  [termui](https://github.com/gizak/termui) | Golang terminal dashboard | gizak | 13593 |
+| 373 |  [tcell](https://github.com/gdamore/tcell) | Tcell is an alternate terminal package, similar in some ways to termbox, but better in others. | gdamore | 5250 |
+| 374 |  [dry](https://github.com/moncho/dry) | dry - A Docker manager for the terminal @ | moncho | 3280 |
+| 375 |  [docker-selenium](https://github.com/SeleniumHQ/docker-selenium) | Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale | SeleniumHQ | 8664 |
+| 376 |  [virtlet](https://github.com/Mirantis/virtlet) | Kubernetes CRI implementation for running VM workloads | Mirantis | 763 |
+| 377 |  [sprig](https://github.com/Masterminds/sprig) | Useful template functions for Go templates. | Masterminds | 4757 |
+| 378 |  [mqtt-stresser](https://github.com/inovex/mqtt-stresser) | Load testing tool to stress MQTT message broker | inovex | 287 |
+| 379 |  [k8s-event-listener](https://github.com/Werkspot/k8s-event-listener) | Listen for k8s events and triggers a script | Werkspot | 17 |
+| 380 |  [csvtk](https://github.com/shenwei356/csvtk) | A cross-platform, efficient and practical CSV/TSV toolkit in Golang | shenwei356 | 1175 |
+| 381 |  [authboss](https://github.com/aarondl/authboss) | The boss of http auth. | aarondl | 4203 |
+| 382 |  [etcd-adapter](https://github.com/api7/etcd-adapter) | Embed ETCD into your program in a lightweight manner | api7 | 91 |
+| 383 |  [kubernetes-cronhpa-controller](https://github.com/AliyunContainerService/kubernetes-cronhpa-controller) | ⏰kubernetes-cronhpa-controller is a HPA controller that allows to scale your workload based on time schedule. | AliyunContainerService | 473 |
+| 384 |  [terraform-provider-flux](https://github.com/fluxcd/terraform-provider-flux) | Terraform and OpenTofu provider for bootstrapping Flux | fluxcd | 448 |
+| 385 |  [cloud-provider](https://github.com/kubernetes/cloud-provider) | cloud-provider defines the shared interfaces which Kubernetes cloud providers implement. These interfaces allow various controllers to integrate with any cloud provider in a pluggable fashion. Please file any issues against the main Kubernetes repo. | kubernetes | 284 |
+| 386 |  [podinfo](https://github.com/stefanprodan/podinfo) | Go microservice template for Kubernetes | stefanprodan | 6060 |
+| 387 |  [kraan](https://github.com/fidelity/kraan) | Kraan is a Kubernetes Controller that manages the deployment of HelmReleases to a cluster. | fidelity | 133 |
+| 388 |  [pulumi-proxmoxve](https://github.com/muhlba91/pulumi-proxmoxve) | Pulumi provider for creating and managing Proxmox VE resources | muhlba91 | 230 |
+| 389 |  [updatecli](https://github.com/updatecli/updatecli) | A Declarative Update Policy Engine | updatecli | 1032 |
+| 390 |  [gonja](https://github.com/noirbizarre/gonja) | Jinja-like syntax template-engine for Go | noirbizarre | 153 |
+| 391 |  [dingtalk](https://github.com/CatchZeng/dingtalk) | DingTalk(dingding) 是钉钉机器人的 go 实现。支持 Docker、Jenkinsfile、命令行模式，module 模式，加签安全设置，支持链式语法创建消息，支持文本、链接、Markdown、ActionCard、FeedCard消息类型; DingTalk (dingding) is the go implementation of the DingTalk robot. Support Docker, Jenkinsfile, command line mode, module mode, signature security settings, chain syntax to create messages, support text, link, markdown,ActionCard,FeedCard message types. | CatchZeng | 223 |
+| 392 |  [pipecd](https://github.com/pipe-cd/pipecd) | The One CD for All {applications, platforms, operations} | pipe-cd | 1382 |
+| 393 |  [kube-events](https://github.com/kubesphere/kube-events) | K8s Event Exporting, Filtering and Alerting in Multi-Tenant Environment | kubesphere | 217 |
+| 394 |  [aoi](https://github.com/shellfly/aoi) | Ghost in the Shell powered by OpenAI (Terminal version of ChatGPT) | shellfly | 108 |
+| 395 |  [draft](https://github.com/Azure/draft) | A day 0 tool for getting your app on k8s fast | Azure | 648 |
+| 396 |  [captain](https://github.com/alauda/captain) | A Helm 3 Controller | alauda | 190 |
+| 397 |  [yq](https://github.com/mikefarah/yq) | yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL  and properties processor | mikefarah | 16504 |
+| 398 |  [go-containerregistry](https://github.com/google/go-containerregistry) | Go library and CLIs for working with container registries | google | 4171 |
+| 399 |  [sockfwd](https://github.com/robberphex/sockfwd) | Forward between sockets | robberphex | 8 |
+| 400 |  [ceph-csi](https://github.com/ceph/ceph-csi) | CSI driver for Ceph | ceph | 1589 |
+| 401 |  [ofelia](https://github.com/mcuadros/ofelia) | A docker job scheduler (aka. crontab for docker) | mcuadros | 4042 |
+| 402 |  [dregsy](https://github.com/xelalexv/dregsy) | Keep container registries in sync | xelalexv | 288 |
+| 403 |  [hashi-up](https://github.com/jsiebens/hashi-up) | bootstrap HashiCorp Consul, Nomad, or Vault over SSH &amp;lt; 1 minute | jsiebens | 695 |
+| 404 |  [knest](https://github.com/smartxworks/knest) | Kubernetes-in-Kubernetes Made Simple | smartxworks | 87 |
+| 405 |  [virtink](https://github.com/smartxworks/virtink) | Lightweight Virtualization Add-on for Kubernetes | smartxworks | 613 |
+| 406 |  [helm-inject](https://github.com/maorfr/helm-inject) | Inject additional configurations during Helm upgrade | maorfr | 19 |
+| 407 |  [kubectl-print-env](https://github.com/pedrobarco/kubectl-print-env) | Build config files from k8s environments | pedrobarco | 22 |
+| 408 |  [kubectl-images](https://github.com/chenjiandongx/kubectl-images) | 🕸  Show container images used in the cluster. | chenjiandongx | 278 |
+| 409 |  [kubectl-ice](https://github.com/NimbleArchitect/kubectl-ice) | Kubectl-ice is an open-source tool for Kubernetes users to monitor and optimize container resource usage. Features include usage breakdowns for pods and containers, making scaling and optimization easier. The tool is compatible with major cloud providers and is actively developed by a community of contributors | NimbleArchitect | 252 |
+| 410 |  [kubectl-detector-for-docker-socket](https://github.com/aws-containers/kubectl-detector-for-docker-socket) | A Kubectl plugin that can detect if any of your workloads or manifest files are mounting the docker.sock volume | aws-containers | 178 |
+| 411 |  [vals](https://github.com/helmfile/vals) | Helm-like configuration values loader with support for various sources | helmfile | 803 |
+| 412 |  [webproc](https://github.com/jpillora/webproc) | Wrap any program in a simple web-based user-interface | jpillora | 783 |
+| 413 |  [pasta](https://github.com/starius/pasta) | Pastebin-like service in Lapis | starius | 25 |
+| 414 |  [terraform-provisioner-ansible](https://github.com/radekg/terraform-provisioner-ansible) | Ansible with Terraform 0.14.x | radekg | 564 |
+| 415 |  [kube-eventer](https://github.com/AliyunContainerService/kube-eventer) | kube-eventer emit kubernetes events to sinks | AliyunContainerService | 1090 |
+| 416 |  [ABRoot](https://github.com/Vanilla-OS/ABRoot) | ABRoot is a utility that provides full immutability and atomicity to a Linux system, by transacting between two root filesystems. Updates are performed using OCI images, to ensure that the system is always in a consistent state. | Vanilla-OS | 401 |
+| 417 |  [tfk8s](https://github.com/jrhouston/tfk8s) | A tool for converting Kubernetes YAML manifests to Terraform HCL | jrhouston | 1058 |
+| 418 |  [smee](https://github.com/tinkerbell/smee) | DHCP and iPXE Server | tinkerbell | 343 |
+| 419 |  [pbnj](https://github.com/tinkerbell/pbnj) | Service for interacting with BMCs | tinkerbell | 110 |
+| 420 |  [trufflehog](https://github.com/trufflesecurity/trufflehog) | Find, verify, and analyze leaked credentials | trufflesecurity | 30038 |
+| 421 |  [gitleaks](https://github.com/gitleaks/gitleaks) | Find secrets with Gitleaks 🔑 | gitleaks | 31755 |
+| 422 |  [dapr](https://github.com/dapr/dapr) | Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration. | dapr | 26246 |
+| 423 |  [goph](https://github.com/melbahja/goph) | 🤘 The native golang ssh client to execute your commands over ssh connection. 🚀🚀 | melbahja | 2042 |
+| 424 |  [terraform-switcher](https://github.com/warrensbox/terraform-switcher) | A command line tool to switch between different versions of terraform  (install with homebrew and more) | warrensbox | 1486 |
+| 425 |  [bafi](https://github.com/mmalcek/bafi) | Universal JSON, BSON, YAML, CSV, XML, mt940 converter with templates | mmalcek | 117 |
+| 426 |  [clipsync](https://github.com/marcopaganini/clipsync) | Share your clipboard across multiple machines. | marcopaganini | 25 |
+| 427 |  [terraform-plugin-docs](https://github.com/hashicorp/terraform-plugin-docs) | Generate and validate Terraform plugin/provider documentation. | hashicorp | 266 |
+| 428 |  [tflint](https://github.com/terraform-linters/tflint) | A Pluggable Terraform Linter | terraform-linters | 5871 |
+| 429 |  [perf-tests](https://github.com/kubernetes/perf-tests) | Performance tests and benchmarks | kubernetes | 994 |
+| 430 |  [kubediscovery](https://github.com/cloud-ark/kubediscovery) | Discover run time relationships between Kubernetes resources | cloud-ark | 21 |
+| 431 |  [kubeplus](https://github.com/cloud-ark/kubeplus) | Kubernetes Operator for delivering SaaS-style, namespace-isolated multi-tenant application instances on Kubernetes | cloud-ark | 754 |
+| 432 |  [mqtt-benchmark](https://github.com/YiuTerran/mqtt-benchmark) | MQTT broker benchmarking tool | YiuTerran | 1 |
+| 433 |  [ghrel](https://github.com/jreisinger/ghrel) | Download and verify GitHub release | jreisinger | 29 |
+| 434 |  [gofish](https://github.com/fishworks/gofish) | Keep your fish fresh! :tropical_fish: | fishworks | 804 |
+| 435 |  [buildah](https://github.com/podman-container-tools/buildah) | A tool that facilitates building OCI images. | podman-container-tools | 9220 |
+| 436 |  [slim](https://github.com/slimtoolkit/slim) | Slim(toolkit): Don&#39;t change anything in your container image and minify it by up to 30x (and for compiled languages even more) making it secure too! (free and open source) | slimtoolkit | 23555 |
+| 437 |  [conntrack-stats-exporter](https://github.com/jwkohnen/conntrack-stats-exporter) | Netfilter Conntrack Stats Exporter | jwkohnen | 66 |
+| 438 |  [mqtt-bench](https://github.com/takanorig/mqtt-bench) | Benchmark tool for MQTT Broker | takanorig | 147 |
+| 439 |  [hugo](https://github.com/gohugoio/hugo) | The world’s fastest framework for building websites. | gohugoio | 90705 |
+| 440 |  [envman](https://github.com/bitrise-io/envman) | Environment variable manager | bitrise-io | 284 |
+| 441 |  [kubeedge](https://github.com/kubeedge/kubeedge) | Kubernetes Native Edge Computing Framework (project under CNCF) | kubeedge | 7653 |
+| 442 |  [kubectl-dig](https://github.com/sysdiglabs/kubectl-dig) | Deep kubernetes visibility from the kubectl | sysdiglabs | 383 |
+| 443 |  [huaweicloud-prometheus-discovery](https://github.com/huaweicloud/huaweicloud-prometheus-discovery) |  | huaweicloud | 5 |
+| 444 |  [cloudeye-exporter](https://github.com/huaweicloud/cloudeye-exporter) |  | huaweicloud | 108 |
+| 445 |  [openstack-exporter](https://github.com/openstack-exporter/openstack-exporter) | OpenStack Exporter for Prometheus | openstack-exporter | 265 |
+| 446 |  [gonedrive](https://github.com/langered/gonedrive) | OneDrive CLI written in Go | langered | 9 |
+| 447 |  [deepflow](https://github.com/deepflowio/deepflow) | eBPF Observability - Distributed Tracing and Profiling | deepflowio | 4340 |
+| 448 |  [kthxbye](https://github.com/prymitive/kthxbye) | Prometheus Alertmanager alert acknowledgement management daemon | prymitive | 213 |
+| 449 |  [kubemod](https://github.com/kubemod/kubemod) | Universal Kubernetes mutating operator | kubemod | 285 |
+| 450 |  [silence-operator](https://github.com/giantswarm/silence-operator) | silence-operator manages Alertmanager silences via custom resources | giantswarm | 102 |
+| 451 |  [dex-k8s-authenticator](https://github.com/mintel/dex-k8s-authenticator) | A Kubernetes Dex Client Authenticator | mintel | 392 |
+| 452 |  [tailscale](https://github.com/tailscale/tailscale) | The easiest, most secure way to use WireGuard and 2FA. | tailscale | 40727 |
+| 453 |  [mindav](https://github.com/totoval/mindav) | A self-hosted file backup server which bridges WebDAV protocol with @Minio written in @Totoval. Webdav ❤️ Minio | totoval | 108 |
+| 454 |  [server](https://github.com/pushbits/server) | A simple server for push notifications via Matrix (and a minimalistic alternative to Pushover and Gotify) 🚀📯 | pushbits | 371 |
+| 455 |  [opentelemetry-collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) | Contrib repository for the OpenTelemetry Collector | open-telemetry | 5095 |
+| 456 |  [kubeval](https://github.com/instrumenta/kubeval) | Validate your Kubernetes configuration files, supports multiple Kubernetes versions | instrumenta | 3231 |
+| 457 |  [duf](https://github.com/muesli/duf) | Disk Usage/Free Utility - a better &#39;df&#39; alternative | muesli | 15420 |
+| 458 |  [linux-bench](https://github.com/aquasecurity/linux-bench) | Checks whether a Linux server according to security best practices as defined in the CIS Distribution-Independent Linux Benchmark | aquasecurity | 189 |
+| 459 |  [vale](https://github.com/vale-cli/vale) | :pencil: A markup-aware linter for prose built with speed and extensibility in mind. | vale-cli | 6513 |
+| 460 |  [pluto](https://github.com/FairwindsOps/pluto) | A cli tool to help discover deprecated apiVersions in Kubernetes | FairwindsOps | 2617 |
+| 461 |  [amazon-s3-resumable-upload](https://github.com/aws-samples/amazon-s3-resumable-upload) | S3 Resumable Migration Version 2 ( S3 断点续传迁移 Version 2) | aws-samples | 180 |
+| 462 |  [bin](https://github.com/marcosnils/bin) | Effortless binary manager | marcosnils | 1336 |
+| 463 |  [vegeta](https://github.com/tsenart/vegeta) | HTTP load testing tool and library. It&#39;s over 9000! | tsenart | 25264 |
+| 464 |  [prometheus-operator](https://github.com/prometheus-operator/prometheus-operator) | Prometheus Operator creates/configures/manages Prometheus clusters atop Kubernetes | prometheus-operator | 10004 |
+| 465 |  [ingress2gateway](https://github.com/kubernetes-sigs/ingress2gateway) | Convert Ingress resources to Gateway API resources | kubernetes-sigs | 1073 |
+| 466 |  [gatling-operator](https://github.com/st-tech/gatling-operator) | Automating distributed Gatling load testing using Kubernetes operator | st-tech | 86 |
+| 467 |  [aptly](https://github.com/aptly-dev/aptly) | aptly - Debian repository management tool | aptly-dev | 2894 |
+| 468 |  [kube-av](https://github.com/mittwald/kube-av) | AntiVirus automation on Kubernetes | mittwald | 26 |
+| 469 |  [packer](https://github.com/hashicorp/packer) | Packer is a tool for creating identical machine images for multiple platforms from a single source configuration. | hashicorp | 15849 |
+| 470 |  [diun](https://github.com/crazy-max/diun) | Receive notifications when an image is updated on a Docker registry | crazy-max | 5170 |
+| 471 |  [nfstop](https://github.com/kofemann/nfstop) | top like utility for NFS traffic | kofemann | 17 |
+| 472 |  [octopus](https://github.com/cnrancher/octopus) | Lightweight device management system for Kubernetes/k3s | cnrancher | 153 |
+| 473 |  [drago](https://github.com/seashell/drago) | ☁️ Securely connect anything with WireGuard® and manage all your networks from a single place. | seashell | 1120 |
+| 474 |  [autowire](https://github.com/elghazal-a/autowire) | Automatically configure Wireguard interfaces in distributed system. It supports Consul as backend. | elghazal-a | 217 |
+| 475 |  [external-dns](https://github.com/kubernetes-sigs/external-dns) | Configure external DNS servers dynamically from Kubernetes resources | kubernetes-sigs | 9185 |
+| 476 |  [envconsul](https://github.com/hashicorp/envconsul) | Launch a subprocess with environment variables using data from @HashiCorp Consul and Vault. | hashicorp | 2074 |
+| 477 |  [tanka](https://github.com/grafana/tanka) | Flexible, reusable and concise configuration for Kubernetes | grafana | 2692 |
+| 478 |  [f-license](https://github.com/furkansenharputlu/f-license) | Open Source License Key Generation and Verification Tool written in Go | furkansenharputlu | 824 |
+| 479 |  [moby](https://github.com/moby/moby) | The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems | moby | 72373 |
+| 480 |  [terraform-provider-restapi](https://github.com/fmontezuma/terraform-provider-restapi) | A terraform provider to manage objects in a RESTful API | fmontezuma | 15 |
+| 481 |  [terraform-provider-external](https://github.com/hashicorp/terraform-provider-external) | Utility provider that exists to provide an interface between Terraform and external programs. Useful for integrating Terraform with a system for which a first-class provider does not exist. | hashicorp | 221 |
+| 482 |  [matchbox](https://github.com/poseidon/matchbox) | Network boot and provision Fedora CoreOS and Flatcar Linux clusters | poseidon | 1432 |
+| 483 |  [terraform-provider-matchbox](https://github.com/poseidon/terraform-provider-matchbox) | Terraform provider for Matchbox on-premise / bare-metal provisioning | poseidon | 135 |
+| 484 |  [jid](https://github.com/simeji/jid) | json incremental digger | simeji | 7211 |
+| 485 |  [statping-ng](https://github.com/statping-ng/statping-ng) | An updated drop-in for statping. A Status Page for monitoring your websites and applications with beautiful graphs, analytics, and plugins. Run on any type of environment. | statping-ng | 1995 |
+| 486 |  [promql-cli](https://github.com/nalbury/promql-cli) | Prometheus Query CLI | nalbury | 332 |
+| 487 |  [kubesphere](https://github.com/kubesphere/kubesphere) | The container platform tailored for Kubernetes multi-cloud, datacenter, and edge management ⎈ 🖥 ☁️ | kubesphere | 17097 |
+| 488 |  [goofys](https://github.com/kahing/goofys) | a high-performance, POSIX-ish Amazon S3 file system written in Go | kahing | 5570 |
+| 489 |  [superedge](https://github.com/superedge/superedge) | An edge-native container management system for edge computing | superedge | 1069 |
+| 490 |  [terraform-provider-local](https://github.com/hashicorp/terraform-provider-local) | Utility provider used to manage local resources, such as creating files. | hashicorp | 249 |
+| 491 |  [gaia](https://github.com/gaia-pipeline/gaia) | Build powerful pipelines in any programming language. | gaia-pipeline | 5210 |
+| 492 |  [terraform-provider-dns](https://github.com/hashicorp/terraform-provider-dns) | Utility provider that supports DNS updates (RFC 2136) and can optionally be configured with secret key based transaction authentication (RFC 2845). | hashicorp | 151 |
+| 493 |  [terraform-provider-ansible](https://github.com/nbering/terraform-provider-ansible) | &#34;Logical&#34; provider for integrating with an Ansible Dynamic Inventory script. | nbering | 332 |
+| 494 |  [terraform-provider-sops](https://github.com/carlpett/terraform-provider-sops) | A Terraform provider for reading Mozilla sops files | carlpett | 615 |
+| 495 |  [terraform-provider-restapi](https://github.com/Mastercard/terraform-provider-restapi) | A terraform provider to manage objects in a RESTful API | Mastercard | 931 |
+| 496 |  [terraform-provider-apisix](https://github.com/webbankir/terraform-provider-apisix) | Terraform provider for Apisix | webbankir | 6 |
+| 497 |  [clair](https://github.com/quay/clair) | Vulnerability Static Analysis for Containers | quay | 11110 |
+| 498 |  [elemental-toolkit](https://github.com/rancher/elemental-toolkit) | :snowflake: The toolkit to build, ship and maintain cloud-init driven Linux derivatives based on container images | rancher | 351 |
+| 499 |  [s5cmd](https://github.com/peak/s5cmd) | Parallel S3 and local filesystem execution tool. | peak | 4254 |
+| 500 |  [charts](https://github.com/phntom/charts) | Curated applications for Kubernetes | phntom | 7 |
+| 501 |  [configmap-reload](https://github.com/jimmidyson/configmap-reload) | Simple binary to trigger a reload when a Kubernetes ConfigMap is updated | jimmidyson | 1087 |
+| 502 |  [zdir](https://github.com/helloxz/zdir) | A multifunctional private storage program that integrates file indexing, online preview, and sharing, supporting both WebDAV and cloud download. | helloxz | 1533 |
+| 503 |  [csi-rclone](https://github.com/wunderio/csi-rclone) | CSI driver for rclone | wunderio | 268 |
+| 504 |  [k8s-image-availability-exporter](https://github.com/deckhouse/k8s-image-availability-exporter) | Alert if an image used in Kubernetes cannot be pulled from container registry | deckhouse | 259 |
+| 505 |  [deckhouse](https://github.com/deckhouse/deckhouse) | Kubernetes platform from Flant | deckhouse | 1336 |
+| 506 |  [sidero](https://github.com/siderolabs/sidero) | Sidero Metal is a bare metal provisioning system with support for Kubernetes Cluster API. | siderolabs | 481 |
+| 507 |  [talos](https://github.com/siderolabs/talos) | Talos Linux is a modern Linux distribution built for Kubernetes. | siderolabs | 11681 |
+| 508 |  [discovery-service](https://github.com/siderolabs/discovery-service) | Discovery Service provides cluster membership and KubeSpan peer information for Talos Linux clusters. | siderolabs | 103 |
+| 509 |  [kspan](https://github.com/weaveworks-experiments/kspan) | Turning Kubernetes Events into spans | weaveworks-experiments | 805 |
+| 510 |  [kubernetes-deployment-orchestrator](https://github.com/SAP-archive/kubernetes-deployment-orchestrator) | kubernetes deployment orchestrator | SAP-archive | 11 |
+| 511 |  [kube-linter](https://github.com/stackrox/kube-linter) | KubeLinter is a static analysis tool that checks Kubernetes YAML files and Helm charts to ensure the applications represented in them adhere to best practices. | stackrox | 3530 |
+| 512 |  [helmwave](https://github.com/helmwave/helmwave) | New 🌊 wave for @helm | helmwave | 902 |
+| 513 |  [helm-generate](https://github.com/topfreegames/helm-generate) | Helm-generate is a generator command to be used with FluxCD. It recursively generates several Helm charts by rendering the Charts to STDOUT. | topfreegames | 8 |
+| 514 |  [dive](https://github.com/wagoodman/dive) | A tool for exploring each layer in a docker image | wagoodman | 54813 |
+| 515 |  [blackbox_exporter](https://github.com/prometheus/blackbox_exporter) | Blackbox prober exporter | prometheus | 5996 |
+| 516 |  [inframap](https://github.com/cycloidio/inframap) | Read your tfstate or HCL to generate a graph specific for each provider, showing only the resources that are most important/relevant. | cycloidio | 2089 |
+| 517 |  [kubernetes-images-exporter](https://github.com/shikloshi/kubernetes-images-exporter) | Prometheus exporter to list container images on your k8s cluster | shikloshi | 4 |
+| 518 |  [grizzly](https://github.com/grafana-cold-storage/grizzly) | A utility for managing Jsonnet dashboards against the Grafana API | grafana-cold-storage | 706 |
+| 519 |  [mqtt-benchmark](https://github.com/krylovsk/mqtt-benchmark) | MQTT broker benchmarking tool | krylovsk | 319 |
+| 520 |  [pipeline](https://github.com/banzaicloud/pipeline) | Banzai Cloud Pipeline is a solution-oriented application platform which allows enterprises to develop, deploy and securely scale container-based applications in multi- and hybrid-cloud environments. | banzaicloud | 1498 |
+| 521 |  [source-to-image](https://github.com/openshift/source-to-image) | A tool for building artifacts from source and injecting into container images | openshift | 2541 |
+| 522 |  [lastbackend](https://github.com/lastbackend/lastbackend) | System for containerized apps management. From build to scaling. | lastbackend | 1655 |
+| 523 |  [kubegres](https://github.com/reactive-tech/kubegres) | Kubegres is a Kubernetes operator allowing to deploy one or many clusters of PostgreSql instances and manage databases replication, failover and backup. | reactive-tech | 1348 |
+| 524 |  [kudo](https://github.com/kudobuilder/kudo) | Kubernetes Universal Declarative Operator (KUDO) | kudobuilder | 1215 |
+| 525 |  [hiboot](https://github.com/hidevopsio/hiboot) | hiboot is a high performance web and cli application framework with dependency injection support | hidevopsio | 179 |
+| 526 |  [jx](https://github.com/jenkins-x/jx) | Jenkins X provides automated CI+CD for Kubernetes with Preview Environments on Pull Requests using Cloud Native pipelines from Tekton | jenkins-x | 4693 |
+| 527 |  [kd](https://github.com/UKHomeOffice/kd) | Minimalistic kubernetes resources deployment tool with templating | UKHomeOffice | 91 |
+| 528 |  [event_exporter](https://github.com/caicloud/event_exporter) | Exporter for kubernetes events | caicloud | 326 |
+| 529 |  [node_exporter](https://github.com/prometheus/node_exporter) | Exporter for machine metrics | prometheus | 14038 |
+| 530 |  [argo-kube-notifier](https://github.com/argoproj-labs/argo-kube-notifier) | Argo Kube Notifier controller monitors Kubernetes resources | argoproj-labs | 92 |
+| 531 |  [openyurt](https://github.com/openyurtio/openyurt) | OpenYurt - Extending your native Kubernetes to edge(project under CNCF) | openyurtio | 2012 |
+| 532 |  [dark](https://github.com/K-Phoen/dark) | (grafana) Dashboards As Resources in Kubernetes | K-Phoen | 429 |
+| 533 |  [mqttcli](https://github.com/shirou/mqttcli) | MQTT client | shirou | 123 |
+| 534 |  [cri-tools](https://github.com/kubernetes-sigs/cri-tools) | CLI and validation tools for Kubelet Container Runtime Interface (CRI) . | kubernetes-sigs | 2039 |
+| 535 |  [runc](https://github.com/opencontainers/runc) | CLI tool for spawning and running containers according to the OCI specification | opencontainers | 13619 |
+| 536 |  [containerd](https://github.com/containerd/containerd) | An open and reliable container runtime | containerd | 21587 |
+| 537 |  [pouch](https://github.com/AliyunContainerService/pouch) | An Efficient Enterprise-class Container Engine | AliyunContainerService | 4635 |
+| 538 |  [agebox](https://github.com/slok/agebox) | Age based repository file encryption gitops tool | slok | 370 |
+| 539 |  [okteto](https://github.com/okteto/okteto) | Develop your applications directly in your Kubernetes Cluster | okteto | 3557 |
+| 540 |  [faas-netes](https://github.com/openfaas/faas-netes) | Serverless Functions For Kubernetes | openfaas | 2172 |
+| 541 |  [kubescape](https://github.com/kubescape/kubescape) | Kubescape is an open-source Kubernetes security platform for your IDE, CI/CD pipelines, and clusters. It includes risk analysis, security, compliance, and misconfiguration scanning, saving Kubernetes users and administrators precious time, effort, and resources. | kubescape | 12050 |
+| 542 |  [rbac-manager](https://github.com/FairwindsOps/rbac-manager) | A Kubernetes operator that simplifies the management of Role Bindings and Service Accounts. | FairwindsOps | 1678 |
+| 543 |  [req](https://github.com/imroc/req) | Simple Go HTTP client with Black Magic | imroc | 4883 |
+| 544 |  [resty](https://github.com/go-resty/resty) | Simple HTTP, REST, and SSE client library for Go | go-resty | 11834 |
+| 545 |  [krew](https://github.com/kubernetes-sigs/krew) | 📦 Find and install kubectl plugins | kubernetes-sigs | 7056 |
+| 546 |  [cobra-cli](https://github.com/spf13/cobra-cli) | Cobra CLI tool to generate applications and commands | spf13 | 940 |
+| 547 |  [k8ssandra-operator](https://github.com/k8ssandra/k8ssandra-operator) | The Kubernetes operator for K8ssandra | k8ssandra | 246 |
+| 548 |  [reg](https://github.com/genuinetools/reg) | Docker registry v2 command line client and repo listing generator with security checks. | genuinetools | 1709 |
+| 549 |  [argocd-image-updater](https://github.com/argoproj-labs/argocd-image-updater) | Automatic container image update for Argo CD | argoproj-labs | 1739 |
+| 550 |  [postgres_exporter](https://github.com/prometheus-community/postgres_exporter) | A PostgreSQL metric exporter for Prometheus | prometheus-community | 3659 |
+| 551 |  [pipeline](https://github.com/tektoncd/pipeline) | A cloud-native Pipeline resource. | tektoncd | 9129 |
+| 552 |  [go-elasticsearch](https://github.com/elastic/go-elasticsearch) | The official Go client for Elasticsearch | elastic | 6067 |
+| 553 |  [terraform-controller](https://github.com/kubevela/terraform-controller) | A Kubernetes Terraform Controller, managing Cloud resources through Kubernetes | kubevela | 164 |
+| 554 |  [wgctrl-go](https://github.com/WireGuard/wgctrl-go) | Package wgctrl enables control of WireGuard interfaces on multiple platforms. | WireGuard | 933 |
+| 555 |  [wg-access-server](https://github.com/freifunkMUC/wg-access-server) | An all-in-one WireGuard VPN solution featuring a user-friendly web interface for easy device management and connectivity. | freifunkMUC | 697 |
+| 556 |  [weron](https://github.com/pojntfx/weron) | Overlay networks based on WebRTC. | pojntfx | 2118 |
+| 557 |  [velad](https://github.com/kubevela/velad) | Lightweight KubeVela that runs as Daemon in single node with high availability. | kubevela | 74 |
+| 558 |  [liqo](https://github.com/liqotech/liqo) | Enable dynamic and seamless Kubernetes multi-cluster topologies | liqotech | 1505 |
+| 559 |  [hub-tool](https://github.com/docker/hub-tool) | 🧪 Docker Hub experimental CLI tool | docker | 375 |
+| 560 |  [mars](https://github.com/duc-cnzj/mars) | You write the code, we ship it live. Production in 30 seconds. 你负责代码，上线交给我。30 秒，生产环境见。 | duc-cnzj | 19 |
+| 561 |  [prometheus-adapter](https://github.com/kubernetes-sigs/prometheus-adapter) | An implementation of the custom.metrics.k8s.io API using Prometheus | kubernetes-sigs | 2097 |
+| 562 |  [discovery-syncer](https://github.com/anjia0532/discovery-syncer) | Auto sync instances from register center(e.g. Nacos, Eureka) to gateway(e.g. Kong,Apisix) | anjia0532 | 28 |
+| 563 |  [boundary](https://github.com/hashicorp/boundary) | Boundary enables identity-based access management for dynamic infrastructure. | hashicorp | 4058 |
+| 564 |  [certificates](https://github.com/smallstep/certificates) | 🛡️ A private certificate authority (X.509 &amp; SSH) &amp; ACME server for secure automated certificate management, so you can use TLS everywhere &amp; SSO for SSH. | smallstep | 9147 |
+| 565 |  [butler](https://github.com/mlabouardy/butler) | Export/Import Jenkins jobs &amp; plugins 📤 | mlabouardy | 125 |
+| 566 |  [go-qrcode](https://github.com/skip2/go-qrcode) | :sparkles: QR Code encoder (Go) | skip2 | 3019 |
+| 567 |  [jqp](https://github.com/noahgorstein/jqp) | A TUI playground to experiment with jq | noahgorstein | 2850 |
+| 568 |  [pomerium](https://github.com/pomerium/pomerium) | Pomerium is an identity and context-aware access proxy. | pomerium | 5140 |
+| 569 |  [audit2rbac](https://github.com/liggitt/audit2rbac) | Autogenerate RBAC policies based on Kubernetes audit logs | liggitt | 1112 |
+| 570 |  [helm-x](https://github.com/mumoshu/helm-x) | Treat any Kustomization or K8s manifests directory as a Helm chart | mumoshu | 176 |
+| 571 |  [gomplate](https://github.com/hairyhenderson/gomplate) | A flexible commandline tool for template rendering. Supports lots of local and remote datasources. | hairyhenderson | 3222 |
+| 572 |  [buildx](https://github.com/docker/buildx) | Docker CLI plugin for extended build capabilities with BuildKit | docker | 4558 |
+| 573 |  [plugins](https://github.com/containernetworking/plugins) | Some reference and example networking plugins, maintained by the CNI team. | containernetworking | 2600 |
+| 574 |  [kustomize-sops](https://github.com/viaduct-ai/kustomize-sops) | KSOPS - A Flexible Kustomize Plugin for SOPS Encrypted Resources | viaduct-ai | 856 |
+| 575 |  [config-syncer](https://github.com/config-syncer/config-syncer) | 🛡️ Kubernetes Config Syncer (previously kubed) | config-syncer | 1015 |
+| 576 |  [trivy](https://github.com/aquasecurity/trivy) | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more | aquasecurity | 40177 |
+| 577 |  [falcosidekick](https://github.com/falcosecurity/falcosidekick) | Connect Falco to your ecosystem | falcosecurity | 709 |
+| 578 |  [k8e](https://github.com/xiaods/k8e) | k8e.sh - OpenSource Agentic AI Sandbox Matrix | xiaods | 520 |
+| 579 |  [kubernetes-replicator](https://github.com/mittwald/kubernetes-replicator) | Kubernetes controller for synchronizing secrets &amp; config maps across namespaces | mittwald | 1124 |
+| 580 |  [postgres-operator](https://github.com/zalando/postgres-operator) | Postgres operator creates and manages PostgreSQL clusters running in Kubernetes | zalando | 5276 |
+| 581 |  [kubefirst](https://github.com/konstructio/kubefirst) | The Kubefirst Open Source Platform | konstructio | 2060 |
+| 582 |  [kubewatch](https://github.com/devtron-labs/kubewatch) |  | devtron-labs | 7 |
+| 583 |  [kubewatch](https://github.com/robusta-dev/kubewatch) | Watch k8s events and trigger Handlers | robusta-dev | 801 |
+| 584 |  [etcdtool](https://github.com/ake-persson/etcdtool) | Export/Import/Edit etcd directory as JSON/YAML/TOML and validate directory using JSON schema | ake-persson | 172 |
+| 585 |  [etcd-manage-server](https://github.com/etcd-manage/etcd-manage-server) | etcd-manage 服务端 | etcd-manage | 76 |
+| 586 |  [skywalking-cli](https://github.com/apache/skywalking-cli) | Apache SkyWalking CLI | apache | 98 |
+| 587 |  [generic-sidecar-injector](https://github.com/salesforce/generic-sidecar-injector) | A generic framework for injecting sidecars and related configuration in Kubernetes using Mutating Webhook Admission Controllers | salesforce | 200 |
+| 588 |  [k8s-sidecar-injector](https://github.com/tumblr/k8s-sidecar-injector) | Kubernetes sidecar injection service | tumblr | 351 |
+| 589 |  [actions-runner-controller](https://github.com/actions/actions-runner-controller) | Kubernetes controller for GitHub Actions self-hosted runners | actions | 6713 |
+| 590 |  [terraform-provider-helmfile](https://github.com/mumoshu/terraform-provider-helmfile) | Deploy Helmfile releases from Terraform | mumoshu | 135 |
+| 591 |  [lego](https://github.com/go-acme/lego) | Let&#39;s Encrypt/ACME client and library written in Go | go-acme | 10092 |
+| 592 |  [skydns](https://github.com/skynetservices/skydns) | DNS service discovery for etcd | skynetservices | 2194 |
+| 593 |  [vulcand](https://github.com/vulcand/vulcand) | Programmatic load balancer backed by Etcd | vulcand | 3088 |
+| 594 |  [cloud-provider-baiducloud](https://github.com/kubernetes-retired/cloud-provider-baiducloud) | ⎈ Kubernetes cloud-controller-manager for Baidu Cloud. | kubernetes-retired | 38 |
+| 595 |  [helm-convert](https://github.com/ContainerSolutions/helm-convert) | Convert Helm charts into Kustomize compatible package | ContainerSolutions | 219 |
+| 596 |  [kubecrt](https://github.com/blendle/kubecrt) | Convert Helm charts to Kubernetes resources. | blendle | 113 |
+| 597 |  [opni](https://github.com/rancher/opni) | Multi Cluster Observability with AIOps | rancher | 359 |
+| 598 |  [backup-restore-operator](https://github.com/rancher/backup-restore-operator) |  | rancher | 112 |
+| 599 |  [application](https://github.com/kubernetes-sigs/application) | Application metadata descriptor CRD | kubernetes-sigs | 519 |
+| 600 |  [cli](https://github.com/rancher/cli) | Rancher CLI | rancher | 393 |
+| 601 |  [sfs](https://github.com/schmich/sfs) | HTTP Static File Server and Proxy | schmich | 9 |
+| 602 |  [go-proxy](https://github.com/visola/go-proxy) | A proxy to help with local development in the microservices world | visola | 19 |
+| 603 |  [yj](https://github.com/sclevine/yj) | CLI - Convert between YAML, TOML, JSON, and HCL. Preserves map order. | sclevine | 1059 |
+| 604 |  [gdu](https://github.com/dundee/gdu) | Fast disk usage analyzer with console and web interface written in Go | dundee | 6274 |
+| 605 |  [afero](https://github.com/spf13/afero) | The Universal Filesystem Abstraction for Go | spf13 | 6732 |
+| 606 |  [aws-encryption-provider](https://github.com/kubernetes-sigs/aws-encryption-provider) | APIServer encryption provider, backed by AWS KMS | kubernetes-sigs | 231 |
+| 607 |  [nerdctl](https://github.com/containerd/nerdctl) | contaiNERD CTL - Docker-compatible CLI for containerd, with support for Compose, Rootless, eStargz, OCIcrypt, IPFS, ... | containerd | 10507 |
+| 608 |  [nezha](https://github.com/nezhahq/nezha) | :trollface: Self-hosted, lightweight server and website monitoring and O&amp;M tool | nezhahq | 10460 |
+| 609 |  [CasaOS](https://github.com/IceWhaleTech/CasaOS) | CasaOS - A simple, easy-to-use, elegant open-source Personal Cloud system. | IceWhaleTech | 37854 |
+| 610 |  [operator](https://github.com/minio/operator) | Simple Kubernetes Operator for MinIO clusters :computer: | minio | 1420 |
+| 611 |  [harbor-operator](https://github.com/goharbor/harbor-operator) | [DEPRECATED] Kubernetes operator for Harbor service components | goharbor | 374 |
+| 612 |  [container-security-operator](https://github.com/quay/container-security-operator) | Identify image vulnerabilities in Kubernetes pods | quay | 107 |
+| 613 |  [kubernetes-event-exporter](https://github.com/mustafaakin/kubernetes-event-exporter) | Export Kubernetes events to multiple destinations with routing and filtering | mustafaakin | 1040 |
+| 614 |  [k8s-dns-manager](https://github.com/linka-cloud/k8s-dns-manager) | Host DNS server and manage records inside Kubernetes Clusters | linka-cloud | 20 |
+| 615 |  [logging-operator](https://github.com/kube-logging/logging-operator) | Logging operator for Kubernetes | kube-logging | 1715 |
+| 616 |  [hub](https://github.com/mislav/hub) | A command-line tool that makes git easier to use with GitHub. | mislav | 22950 |
+| 617 |  [upterm](https://github.com/owenthereal/upterm) | Instant Terminal Sharing | owenthereal | 1367 |
+| 618 |  [Cloak](https://github.com/cbeuw/Cloak) | A censorship circumvention tool to evade detection by authoritarian state adversaries | cbeuw | 4119 |
+| 619 |  [khelm](https://github.com/mgoltzsche/khelm) | A Helm chart templating CLI, kustomize plugin and containerized kustomize/kpt KRM function | mgoltzsche | 134 |
+| 620 |  [docker-registry-manager](https://github.com/snagles/docker-registry-manager) | Web front end for managing multiple private docker registries | snagles | 360 |
+| 621 |  [kops](https://github.com/kubernetes/kops) | Kubernetes Operations (kOps) - Production Grade k8s Installation, Upgrades and Management | kubernetes | 16725 |
+| 622 |  [termshark](https://github.com/gcla/termshark) | A terminal UI for tshark, inspired by Wireshark | gcla | 10082 |
+| 623 |  [httpie-go](https://github.com/nojima/httpie-go) | httpie-like HTTP client written in Go | nojima | 329 |
+| 624 |  [httpx](https://github.com/projectdiscovery/httpx) | httpx is a fast and multi-purpose HTTP toolkit that allows running multiple probes using the retryablehttp library. | projectdiscovery | 10736 |
+| 625 |  [helm-exporter](https://github.com/sstarcher/helm-exporter) | Export helm stats into the Prometheus format | sstarcher | 307 |
+| 626 |  [kubedog](https://github.com/werf/kubedog) | Library to watch and follow kubernetes resources in CI/CD deploy pipelines | werf | 761 |
+| 627 |  [kenv](https://github.com/thisendout/kenv) | Environment file injector for Kubernetes resources | thisendout | 143 |
+| 628 |  [kconf](https://github.com/particledecay/kconf) | Manage multiple kubeconfigs easily | particledecay | 155 |
+| 629 |  [konfd](https://github.com/kelseyhightower/konfd) | Manage application configuration using Kubernetes secrets, configmaps, and Go templates. | kelseyhightower | 492 |
+| 630 |  [trickster](https://github.com/trickstercache/trickster) | Open Source HTTP Reverse Proxy Cache and TSDB Query Accelerator | trickstercache | 2096 |
+| 631 |  [webhookrelay-operator](https://github.com/webhookrelay/webhookrelay-operator) | 🛰  A lightweight tunneling operator to receive &amp; process webhooks/API requests without public IP or load balancers in your Kubernetes cluster | webhookrelay | 28 |
+| 632 |  [unfork](https://github.com/replicatedhq/unfork) | Kubectl plugin to find forked Helm Charts and other K8s resources and unfork them with Kustomize | replicatedhq | 148 |
+| 633 |  [kubectl-grep](https://github.com/guessi/kubectl-grep) | Filter Kubernetes resources by matching their names | guessi | 124 |
+| 634 |  [kubectl-warp](https://github.com/ernoaapa/kubectl-warp) | Kubernetes CLI plugin for syncing and executing local files in Pod on Kubernetes | ernoaapa | 313 |
+| 635 |  [outdated](https://github.com/replicatedhq/outdated) | Kubectl plugin to find and report outdated images running in a Kubernetes cluster | replicatedhq | 437 |
+| 636 |  [kubectl-dfi](https://github.com/makocchi-git/kubectl-dfi) | List and show disk resources of images on Kubernetes nodes. | makocchi-git | 14 |
+| 637 |  [vault-controller](https://github.com/kelseyhightower/vault-controller) | Automate the creation of unique Vault tokens for Kubernetes Pods using init containers. | kelseyhightower | 442 |
+| 638 |  [operator](https://github.com/tigera/operator) | Kubernetes operator for installing Calico and Calico Enterprise | tigera | 217 |
+| 639 |  [k8s-rds](https://github.com/sorenmat/k8s-rds) | Kubernetes RDS provisioner | sorenmat | 125 |
+| 640 |  [tidb-operator](https://github.com/pingcap/tidb-operator) | TiDB operator creates and manages TiDB clusters running in Kubernetes. | pingcap | 1339 |
+| 641 |  [shell-operator](https://github.com/flant/shell-operator) | Shell-operator is a tool for running event-driven scripts in a Kubernetes cluster | flant | 2618 |
+| 642 |  [kube-cert-manager](https://github.com/PalmStoneGames/kube-cert-manager) | Manage Lets Encrypt certificates for a Kubernetes cluster. | PalmStoneGames | 536 |
+| 643 |  [addon-operator](https://github.com/flant/addon-operator) | A system to manage additional components for Kubernetes cluster in a simple, consistent and automated way. | flant | 513 |
+| 644 |  [hostctl](https://github.com/guumaster/hostctl) | Your dev tool to manage /etc/hosts like a pro! | guumaster | 1246 |
+| 645 |  [orca](https://github.com/nuvo/orca) | Advanced CI\CD tool for Kubernetes and Helm, Environments as Code | nuvo | 173 |
+| 646 |  [kube-sidecar-injector](https://github.com/morvencao/kube-sidecar-injector) | A Kubernetes mutating webhook server that implements sidecar injection | morvencao | 633 |
+| 647 |  [k8s-env-injector](https://github.com/hmcts/k8s-env-injector) | Kubernetes MutatingAdmissionWebhook that injects environment variables into pod containers | hmcts | 31 |
+| 648 |  [k8s-webhook-example](https://github.com/slok/k8s-webhook-example) | Kubernetes production-ready admission webhook example | slok | 77 |
+| 649 |  [rsync](https://github.com/gokrazy/rsync) | rsync in Go! implements client and server, which can send or receive files (upload, download, all directions supported) | gokrazy | 884 |
+| 650 |  [rocker](https://github.com/grammarly/rocker) | Rocker breaks the limits of Dockerfile. | grammarly | 1330 |
+| 651 |  [cow](https://github.com/cyfdecyf/cow) | HTTP proxy written in Go. COW can automatically identify blocked sites and use parent proxies to access. | cyfdecyf | 8392 |
+| 652 |  [erda-operator](https://github.com/erda-project/erda-operator) | Erda operator creates and manages Erda platform running in Kubernetes. | erda-project | 7 |
+| 653 |  [kubeprober](https://github.com/erda-project/kubeprober) | Large-scale Kubernetes cluster diagnostic tool. | erda-project | 143 |
+| 654 |  [cert-manager](https://github.com/cert-manager/cert-manager) | Automatically provision and manage TLS certificates in Kubernetes | cert-manager | 14206 |
+| 655 |  [skywalking-swck](https://github.com/apache/skywalking-swck) | Apache SkyWalking Cloud on Kubernetes | apache | 144 |
+| 656 |  [cli-go](https://github.com/newreleasesio/cli-go) | NewReleases CLI | newreleasesio | 171 |
+| 657 |  [helm-adopt](https://github.com/HamzaZo/helm-adopt) | A helm v3 plugin to adopt existing k8s resources into a new generated helm chart | HamzaZo | 54 |
+| 658 |  [distribution](https://github.com/distribution/distribution) | The toolkit to pack, ship, store, and deliver container content | distribution | 10725 |
+| 659 |  [gohit](https://github.com/fabiofalci/gohit) | Run curl commands from yaml files | fabiofalci | 24 |
+| 660 |  [karmada](https://github.com/karmada-io/karmada) | Open, Multi-Cloud, Multi-Cluster Kubernetes Orchestration | karmada-io | 5790 |
+| 661 |  [kruise](https://github.com/openkruise/kruise) | Automated management of large-scale applications on Kubernetes (incubating project under CNCF) | openkruise | 5395 |
+| 662 |  [kstone-etcd-operator](https://github.com/kstone-io/kstone-etcd-operator) | kstone-etcd-operator is a subproject of etcd cluster management platform kstone. It&#39;s inspired by etcd-operator. And has more complete support for persistent storage and better disaster tolerance. | kstone-io | 20 |
+| 663 |  [stern](https://github.com/stern/stern) | ⎈ Multi pod and container log tailing for Kubernetes | stern | 4941 |
+| 664 |  [ytt](https://github.com/carvel-dev/ytt) | YAML templating tool that works on YAML structure instead of text | carvel-dev | 1890 |
+| 665 |  [ingress](https://github.com/wallarm/ingress) | Kubernetes Ingress controller with integrated Wallarm services | wallarm | 41 |
+| 666 |  [dns](https://github.com/kubernetes/dns) | Kubernetes DNS service | kubernetes | 1061 |
+| 667 |  [wireguard-go-docker](https://github.com/masipcat/wireguard-go-docker) | Wireguard docker image | masipcat | 209 |
+| 668 |  [baremetal-operator](https://github.com/metal3-io/baremetal-operator) | Bare metal host provisioning integration for Kubernetes | metal3-io | 766 |
+| 669 |  [nacosctl](https://github.com/li-xiao-shuang/nacosctl) | Nacos command-line tool | li-xiao-shuang | 12 |
+| 670 |  [sealer](https://github.com/sealerio/sealer) | Build, Share and Run Both Your Kubernetes Cluster and Distributed Applications  (Project under CNCF) | sealerio | 2082 |
+| 671 |  [nebula](https://github.com/slackhq/nebula) | A scalable overlay networking tool with a focus on performance, simplicity and security | slackhq | 18625 |
+| 672 |  [wgsd](https://github.com/jwhited/wgsd) | A CoreDNS plugin that provides WireGuard peer information via DNS-SD semantics | jwhited | 901 |
+| 673 |  [kaar](https://github.com/krisnova/kaar) | Kubernetes Application Archive | krisnova | 151 |
+| 674 |  [kadeessh](https://github.com/kadeessh/kadeessh) | Kadeessh (formerly Caddy-SSH) is a general-purpose, extensible, modular, memory-safe SSH server built in Go | kadeessh | 566 |
+| 675 |  [promscale](https://github.com/timescale/promscale) | [DEPRECATED] Promscale is a unified metric and trace observability backend for Prometheus, Jaeger and OpenTelemetry built on PostgreSQL and TimescaleDB. | timescale | 1309 |
+| 676 |  [tempo](https://github.com/grafana/tempo) | Grafana Tempo is a high volume, minimal dependency distributed tracing backend. | grafana | 5621 |
+| 677 |  [mimir](https://github.com/grafana/mimir) | Grafana Mimir provides horizontally scalable, highly available, multi-tenant, long-term storage for Prometheus. | grafana | 5308 |
+| 678 |  [kubernetes-image-puller](https://github.com/che-incubator/kubernetes-image-puller) | Kubernetes Image Puller is used for caching images on a cluster. It creates a DaemonSet downloading and running the relevant container images on each node. | che-incubator | 291 |
+| 679 |  [kubectl-graph](https://github.com/steveteuber/kubectl-graph) | A kubectl plugin to visualize Kubernetes resources and relationships. | steveteuber | 698 |
+| 680 |  [kontainer-engine-driver-huawei](https://github.com/rancher/kontainer-engine-driver-huawei) |  | rancher | 3 |
+| 681 |  [helm-controller](https://github.com/k3s-io/helm-controller) |  | k3s-io | 515 |
+| 682 |  [grok_exporter](https://github.com/fstab/grok_exporter) | Export Prometheus metrics from arbitrary unstructured log data. | fstab | 937 |
+| 683 |  [swcollector](https://github.com/gaochao1/swcollector) |  | gaochao1 | 198 |
+| 684 |  [bank-vaults](https://github.com/bank-vaults/bank-vaults) | A Vault swiss-army knife: A CLI tool to init, unseal and configure Vault (auth methods, secret engines). | bank-vaults | 2291 |
+| 685 |  [helm-charts](https://github.com/neo4j/helm-charts) |  | neo4j | 82 |
+| 686 |  [cue](https://github.com/cue-lang/cue) | The home of the CUE language! Validate and define text-based and dynamic configuration | cue-lang | 6372 |
+| 687 |  [higress](https://github.com/higress-group/higress) | 🤖 AI Gateway \| AI Native API Gateway | higress-group | 9953 |
+| 688 |  [cloudpods](https://github.com/yunionio/cloudpods) | An open-source cloud-native unified cloud 开源云原生融合云 | yunionio | 2977 |
+| 689 |  [antrea](https://github.com/antrea-io/antrea) | Kubernetes networking based on Open vSwitch | antrea-io | 1817 |
+| 690 |  [cortex](https://github.com/cortexproject/cortex) | A horizontally scalable, highly available, multi-tenant, long term Prometheus. | cortexproject | 5885 |
+| 691 |  [serf](https://github.com/hashicorp/serf) | Service orchestration and management tool. | hashicorp | 6091 |
+| 692 |  [hwameistor](https://github.com/hwameistor/hwameistor) | Hwameistor is an HA local storage system for cloud-native stateful workloads. | hwameistor | 659 |
+| 693 |  [kubefs](https://github.com/configurator/kubefs) | Mount kubernetes metadata storage as a filesystem | configurator | 94 |
+| 694 |  [cloudtty](https://github.com/cloudtty/cloudtty) | A Friendly Kubernetes CloudShell (Web Terminal) ! | cloudtty | 663 |
+| 695 |  [dotmesh](https://github.com/dotmesh-io/dotmesh) | dotmesh (dm) is like git for your data volumes (databases, files etc) in Docker and Kubernetes | dotmesh-io | 532 |
+| 696 |  [dragonfly-archived](https://github.com/dragonflyoss/dragonfly-archived) | This repository has be archived and moved to the new repository https://github.com/dragonflyoss/Dragonfly2. | dragonflyoss | 5918 |
+| 697 |  [erda](https://github.com/erda-project/erda) | An enterprise-grade Cloud-Native application platform for Kubernetes. | erda-project | 2752 |
+| 698 |  [fleet](https://github.com/rancher/fleet) | Deploy workloads from Git to large fleets of Kubernetes clusters | rancher | 1744 |
+| 699 |  [kip](https://github.com/elotl/kip) | Virtual-kubelet provider running pods in cloud instances | elotl | 232 |
+| 700 |  [kstone](https://github.com/kstone-io/kstone) | Kstone is an etcd management platform, providing cluster management, monitoring, backup, inspection, data migration, visual viewing of etcd data, and intelligent diagnosis. | kstone-io | 691 |
+| 701 |  [ksniff](https://github.com/eldadru/ksniff) | Kubectl plugin to ease sniffing on kubernetes pods using tcpdump and wireshark | eldadru | 3471 |
+| 702 |  [kubecfg](https://github.com/vmware-archive/kubecfg) | A tool for managing complex enterprise Kubernetes environments as code. | vmware-archive | 721 |
+| 703 |  [rback](https://github.com/team-soteria/rback) | RBAC in Kubernetes visualizer | team-soteria | 400 |
+| 704 |  [seaworthy](https://github.com/cakehappens/seaworthy) | A CLI to verify Kubernetes resource health | cakehappens | 40 |
+| 705 |  [statusbay](https://github.com/similarweb/statusbay) | Kubernetes deployment visibility like a pro | similarweb | 387 |
+| 706 |  [k8s-config-connector](https://github.com/GoogleCloudPlatform/k8s-config-connector) | GCP Config Connector, a Kubernetes add-on for managing GCP resources | GoogleCloudPlatform | 1098 |
+| 707 |  [rancher](https://github.com/rancher/rancher) | Complete container management platform | rancher | 26440 |
+| 708 |  [applicationset](https://github.com/argoproj/applicationset) | The ApplicationSet controller manages multiple Argo CD Applications as a single ApplicationSet unit, supporting deployments to large numbers of clusters, deployments of large monorepos, and enabling secure Application self-service. | argoproj | 582 |
+| 709 |  [image-transfer](https://github.com/tkestack/image-transfer) |  | tkestack | 82 |
+| 710 |  [fulcio](https://github.com/sigstore/fulcio) | Sigstore OIDC PKI | sigstore | 905 |
+| 711 |  [rekor](https://github.com/sigstore/rekor) | Software Supply Chain Transparency Log | sigstore | 1245 |
+| 712 |  [cosign](https://github.com/sigstore/cosign) | Code signing and transparency for containers and binaries | sigstore | 6525 |
+| 713 |  [skaffold](https://github.com/GoogleContainerTools/skaffold) | Easy and Repeatable Kubernetes Development | GoogleContainerTools | 15930 |
+| 714 |  [k8s-notify](https://github.com/redhat-cop/k8s-notify) | Turn kubernetes events into useful notifications &amp; alerts | redhat-cop | 57 |
+| 715 |  [notification-manager](https://github.com/kubesphere/notification-manager) | K8s native notification management with multi-tenancy support | kubesphere | 239 |
+| 716 |  [argocd-vault-plugin](https://github.com/argoproj-labs/argocd-vault-plugin) | An Argo CD plugin to retrieve secrets from Secret Management tools and inject them into Kubernetes secrets | argoproj-labs | 981 |
+| 717 |  [argocd-lovely-plugin](https://github.com/crumbhole/argocd-lovely-plugin) | A plugin to make Argo CD behave like we&#39;d like. | crumbhole | 493 |
+| 718 |  [heighliner](https://github.com/h8r-dev/heighliner) | An app development platform using cloud native stacks | h8r-dev | 131 |
+| 719 |  [external-secrets](https://github.com/external-secrets/external-secrets) | External Secrets Operator reads information from a third-party service like AWS Secrets Manager and automatically injects the values as Kubernetes Secrets. | external-secrets | 6998 |
+| 720 |  [argo-cd](https://github.com/argoproj/argo-cd) | Declarative Continuous Deployment for Kubernetes | argoproj | 24801 |
+| 721 |  [helm-mirror](https://github.com/openSUSE/helm-mirror) | Helm plugin used to mirror repositories | openSUSE | 31 |
+| 722 |  [ts-dns](https://github.com/wolf-joe/ts-dns) | Telescope DNS，灵活快速的DNS分组转发器 | wolf-joe | 306 |
+| 723 |  [kubetap](https://github.com/soluble-ai/kubetap) | Kubectl plugin to interactively proxy Kubernetes Services with ease | soluble-ai | 654 |
+| 724 |  [kured](https://github.com/kubereboot/kured) | Kubernetes Reboot Daemon | kubereboot | 2599 |
+| 725 |  [node-problem-detector](https://github.com/kubernetes/node-problem-detector) | This is a place for various problem detectors running on the Kubernetes nodes. | kubernetes | 3487 |
+| 726 |  [velero](https://github.com/velero-io/velero) | Backup and migrate Kubernetes applications and their persistent volumes | velero-io | 10410 |
+| 727 |  [kraken](https://github.com/uber/kraken) | P2P Docker registry capable of distributing TBs of data in seconds | uber | 6789 |
+| 728 |  [unik](https://github.com/solo-io/unik) | The Unikernel &amp; MicroVM Compilation and Deployment Platform | solo-io | 2826 |
+| 729 |  [kube-monkey](https://github.com/asobti/kube-monkey) | An implementation of Netflix&#39;s Chaos Monkey for Kubernetes clusters | asobti | 3082 |
+| 730 |  [fission](https://github.com/fission/fission) | Fast and Simple Serverless Functions for Kubernetes | fission | 8958 |
+| 731 |  [nuclio](https://github.com/nuclio/nuclio) | High-Performance Serverless event and data processing platform | nuclio | 5779 |
+| 732 |  [rainbond](https://github.com/goodrain/rainbond) | Rainbond is an open-source container platform that requires no Kubernetes expertise. Its core capabilities are 100% open source.  It abstracts away infrastructure complexity and provides a unified way to deploy and manage business applications, AI-generated projects, open-source AI software, and large language model services. AI helps teams deploy | goodrain | 6322 |
+| 733 |  [tilt](https://github.com/tilt-dev/tilt) | Define your dev environment as code. For microservice apps on Kubernetes. | tilt-dev | 10168 |
+| 734 |  [tproxy](https://github.com/kevwan/tproxy) | A cli tool to proxy and analyze TCP connections. | kevwan | 3712 |
+| 735 |  [mint](https://github.com/minio/mint) | Collection of tests to detect overall correctness of MinIO server. | minio | 102 |
+| 736 |  [kubeeye](https://github.com/kubesphere/kubeeye) | KubeEye aims to find various problems on Kubernetes, such as application misconfiguration, unhealthy cluster components and node problems. | kubesphere | 847 |
+| 737 |  [kubesec](https://github.com/shyiko/kubesec) | Secure Secret management for Kubernetes (with gpg, Google Cloud KMS and AWS KMS backends) | shyiko | 612 |
+| 738 |  [kubectl-kubesec](https://github.com/controlplaneio/kubectl-kubesec) | Security risk analysis for Kubernetes resources | controlplaneio | 517 |
+| 739 |  [richman](https://github.com/kronostechnologies/richman) | Helmsman repository management tool | kronostechnologies | 1 |
+| 740 |  [keptn](https://github.com/keptn/keptn) | Cloud-native application life-cycle orchestration. Keptn automates your SLO-driven multi-stage delivery and operations &amp; remediation of your applications. | keptn | 1767 |
+| 741 |  [orkestra](https://github.com/Azure/orkestra) | Orkestra is a cloud-native release orchestration and lifecycle management (LCM) platform for the fine-grained orchestration of inter-dependent helm charts and their dependencies | Azure | 112 |
+| 742 |  [nexus-cli](https://github.com/sonatype-nexus-community/nexus-cli) | A Go based CLI for the Nexus platform | sonatype-nexus-community | 27 |
+| 743 |  [nexus-cli](https://github.com/mlabouardy/nexus-cli) | Nexus CLI for Docker Registry v2 🐳 | mlabouardy | 295 |
+| 744 |  [fluxcloud](https://github.com/oliviabarrick/fluxcloud) | Slack notifications for Weave Flux without Weave Cloud | oliviabarrick | 179 |
+| 745 |  [charts](https://github.com/helm/charts) | ⚠️(OBSOLETE) Curated applications for Kubernetes | helm | 15391 |
+| 746 |  [consul-template](https://github.com/hashicorp/consul-template) | Template rendering, notifier, and supervisor for @HashiCorp Consul and Vault data. | hashicorp | 4818 |
+| 747 |  [porter](https://github.com/getporter/porter) | Porter enables you to package your application artifact, client tools, configuration and deployment logic together as an installer that you can distribute, and install with a single command. | getporter | 1438 |
+| 748 |  [netmaker](https://github.com/gravitl/netmaker) | Netmaker is a WireGuard-powered Zero Trust networking platform for building fast, secure, and scalable virtual networks across clouds, devices, and infrastructure. | gravitl | 11904 |
+| 749 |  [soup](https://github.com/caldito/soup) | GitOps continuous deployment and management tool for Kubernetes focused on simplicity. | caldito | 40 |
+| 750 |  [botkube](https://github.com/kubeshop/botkube) | An app that helps you monitor your Kubernetes cluster, debug critical deployments &amp; gives recommendations for standard practices | kubeshop | 2311 |
+| 751 |  [terraformer](https://github.com/gardener-attic/terraformer) | Executes Terraform configuration as job/pod inside a Kubernetes cluster. | gardener-attic | 144 |
+| 752 |  [werf](https://github.com/werf/werf) | A solution for implementing efficient and consistent software delivery to Kubernetes facilitating best practices. | werf | 4740 |
+| 753 |  [k8s-cluster-bundle](https://github.com/GoogleCloudPlatform/k8s-cluster-bundle) | The Cluster Bundle: Declarative Kubernetes Cluster Management | GoogleCloudPlatform | 124 |
+| 754 |  [redis-operator](https://github.com/spotahome/redis-operator) | Redis Operator creates/configures/manages high availability redis with sentinel automatic failover atop Kubernetes. | spotahome | 1662 |
+| 755 |  [presslabs-mysql-operator](https://github.com/kuberlogic/presslabs-mysql-operator) |  | kuberlogic | 6 |
+| 756 |  [argocd-operator](https://github.com/argoproj-labs/argocd-operator) | 💤 The project is effectively dormant 💤 | argoproj-labs | 894 |
+| 757 |  [helm-release](https://github.com/sstarcher/helm-release) | Helm Plugin for automatic versioning of helm charts | sstarcher | 69 |
+| 758 |  [consul-k8s](https://github.com/hashicorp/consul-k8s) | First-class support for Consul Service Mesh on Kubernetes | hashicorp | 708 |
+| 759 |  [kubegateway](https://github.com/kubewharf/kubegateway) | Specific Layer7 Gateway for kube-apiserver | kubewharf | 500 |
+| 760 |  [kubebrain](https://github.com/kubewharf/kubebrain) | A High Performance Metadata System for Kubernetes | kubewharf | 902 |
+| 761 |  [devtron](https://github.com/devtron-labs/devtron) | The only Kubernetes dashboard you need | devtron-labs | 5655 |
+| 762 |  [keepass-secret](https://github.com/rene6502/keepass-secret) | Command line tool to convert KeePass Secrets to Kubernetes Secrets | rene6502 | 35 |
+| 763 |  [oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy) | A reverse proxy that provides authentication with Google, Azure, OpenID Connect and many more identity providers. | oauth2-proxy | 15465 |
+| 764 |  [regclient](https://github.com/regclient/regclient) | Docker and OCI Registry Client in Go and tooling using those libraries. | regclient | 1994 |
+| 765 |  [sealed-secrets](https://github.com/bitnami/sealed-secrets) | A Kubernetes controller and tool for one-way encrypted Secrets | bitnami | 9378 |
+| 766 |  [infra](https://github.com/infrahq/infra) | Infra provides authentication and access management to servers and Kubernetes clusters. | infrahq | 1472 |
+| 767 |  [Reloader](https://github.com/stakater/Reloader) | A Kubernetes controller to watch changes in ConfigMap and Secrets and do rolling upgrades on Pods with their associated Deployment, StatefulSet, DaemonSet and DeploymentConfig – [✩Star] if you&#39;re using it! | stakater | 10628 |
+| 768 |  [kluctl](https://github.com/kluctl/kluctl) | The missing glue to put together large Kubernetes deployments, composed of multiple smaller parts (Helm/Kustomize/...)  in a manageable and unified way. | kluctl | 888 |
+| 769 |  [knative-inspect](https://github.com/nimakaviani/knative-inspect) | A light-weight debugging tool for Knative&#39;s system components | nimakaviani | 45 |
+| 770 |  [octant-helm](https://github.com/bloodorangeio/octant-helm) | Octant plugin for Helm | bloodorangeio | 70 |
+| 771 |  [k8up](https://github.com/k8up-io/k8up) | Kubernetes and OpenShift Backup Operator | k8up-io | 1046 |
+| 772 |  [move2kube](https://github.com/konveyor/move2kube) | Move2Kube is a command-line tool for automating creation of Infrastructure as code (IaC) artifacts. It has inbuilt support for creating IaC artifacts for replatforming to Kubernetes/Openshift. | konveyor | 412 |
+| 773 |  [crane](https://github.com/migtools/crane) | Tool for migrating Kubernetes workloads, and their data, between clusters. | migtools | 58 |
+| 774 |  [os](https://github.com/rancher/os) | Tiny Linux distro that runs the entire OS as Docker containers | rancher | 6442 |
+| 775 |  [crossplane](https://github.com/crossplane/crossplane) | The Cloud Native Control Plane | crossplane | 12318 |
+| 776 |  [rancherd](https://github.com/harvester/rancherd) | Bootstrap Rancher and k3s/rke2 | harvester | 49 |
+| 777 |  [kots](https://github.com/replicatedhq/kots) | KOTS provides the framework, tools and integrations that enable the delivery and management of 3rd-party Kubernetes applications, a.k.a. Kubernetes Off-The-Shelf (KOTS) Software. | replicatedhq | 950 |
+| 778 |  [ship](https://github.com/replicatedhq/ship) | A better way to deploy Kubernetes Helm charts | replicatedhq | 636 |
+| 779 |  [helm-teller](https://github.com/tellerops/helm-teller) | Allows you to manage configuration and secrets from multiple provider while masking the secrets at the deployment | tellerops | 68 |
+| 780 |  [chart-releaser](https://github.com/helm/chart-releaser) | Hosting Helm Charts via GitHub Pages and Releases | helm | 782 |
+| 781 |  [udppunch](https://github.com/yinheli/udppunch) | udppunch hole for wireguard | yinheli | 158 |
+| 782 |  [wg-portal](https://github.com/h44z/wg-portal) | WireGuard Configuration Portal with LDAP connection | h44z | 1890 |
+| 783 |  [wesher](https://github.com/costela/wesher) | wireguard overlay mesh network manager | costela | 991 |
+| 784 |  [netbird](https://github.com/netbirdio/netbird) | NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard® | netbirdio | 31735 |
+| 785 |  [headscale-operator](https://github.com/guilhem/headscale-operator) | A Kubernetes Operator to instanciate and control headscale instances | guilhem | 64 |
+| 786 |  [headscale](https://github.com/juanfont/headscale) | An open source, self-hosted implementation of the Tailscale control server | juanfont | 46807 |
+| 787 |  [osm](https://github.com/openservicemesh/osm) | Open Service Mesh (OSM) is a lightweight, extensible, cloud native service mesh that allows users to uniformly manage, secure, and get out-of-the-box observability features for highly dynamic microservice environments. | openservicemesh | 2549 |
+| 788 |  [cframe](https://github.com/ICKelin/cframe) | mesh vpn，支持IDC，VPC混合组网 | ICKelin | 93 |
+| 789 |  [shifu](https://github.com/Edgenesis/shifu) | Kubernetes-native IoT gateway | Edgenesis | 1436 |
+| 790 |  [flux2](https://github.com/fluxcd/flux2) | Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit. | fluxcd | 8793 |
+| 791 |  [flux](https://github.com/fluxcd/flux) | Successor: https://github.com/fluxcd/flux2 | fluxcd | 6859 |
+| 792 |  [gcr.io_mirror](https://github.com/anjia0532/gcr.io_mirror) | all of the gcr.io docker image mirror | anjia0532 | 1387 |
+| 793 |  [imagepullsecret-patcher](https://github.com/titansoft-pte-ltd/imagepullsecret-patcher) | A simple Kubernetes client-go application that creates and patches imagePullSecrets to service accounts in all Kubernetes namespaces to allow cluster-wide authenticated access to private container registry. | titansoft-pte-ltd | 262 |
+| 794 |  [helm-cabin](https://github.com/Nick-Triller/helm-cabin) | Web UI that visualizes Helm releases in a Kubernetes cluster | Nick-Triller | 43 |
+| 795 |  [klum](https://github.com/ibuildthecloud/klum) | Kubernetes Lazy User Manager | ibuildthecloud | 307 |
+| 796 |  [trivy-operator](https://github.com/aquasecurity/trivy-operator) | Kubernetes-native security toolkit | aquasecurity | 2037 |
+| 797 |  [kubeaudit](https://github.com/Shopify/kubeaudit) | kubeaudit helps you audit your Kubernetes clusters against common security controls | Shopify | 1933 |
+| 798 |  [submariner](https://github.com/submariner-io/submariner) | Networking component for interconnecting Pods and Services across Kubernetes clusters. | submariner-io | 2716 |
+| 799 |  [egress-operator](https://github.com/monzo/egress-operator) | A Kubernetes operator to produce egress gateway Envoy pods and control access to them with network policies | monzo | 261 |
+| 800 |  [kubefwd](https://github.com/txn2/kubefwd) | Bulk port forwarding Kubernetes services for local development. | txn2 | 4188 |
+| 801 |  [popeye](https://github.com/derailed/popeye) | 👀 A Kubernetes cluster resource sanitizer | derailed | 6478 |
+| 802 |  [kube-state-metrics](https://github.com/kubernetes/kube-state-metrics) | Add-on agent to generate and expose cluster-level metrics. | kubernetes | 6253 |
+| 803 |  [sloop](https://github.com/salesforce/sloop) | Kubernetes History Visualization | salesforce | 1586 |
+| 804 |  [seaweedfs-operator](https://github.com/seaweedfs/seaweedfs-operator) | seaweedfs kubernetes operator | seaweedfs | 353 |
+| 805 |  [vendir](https://github.com/carvel-dev/vendir) | Easy way to vendor portions of git repos, github releases, helm charts, docker image contents, etc. declaratively | carvel-dev | 417 |
+| 806 |  [searchlight](https://github.com/ops-center/searchlight) | 🔦 Alerts for Kubernetes | ops-center | 321 |
+| 807 |  [kubescout](https://github.com/ReallyLiri/kubescout) | Scout for alarming issues across your Kubernetes clusters | ReallyLiri | 125 |
+| 808 |  [kubeprompt](https://github.com/jlesquembre/kubeprompt) | Isolated kubectl shells and prompt info | jlesquembre | 82 |
+| 809 |  [kapp](https://github.com/carvel-dev/kapp) | kapp is a simple deployment tool focused on the concept of &#34;Kubernetes application&#34; — a set of resources with the same label | carvel-dev | 1102 |
+| 810 |  [dashboard](https://github.com/kubernetes-retired/dashboard) | General-purpose web UI for Kubernetes clusters | kubernetes-retired | 15402 |
+| 811 |  [lazydocker](https://github.com/jesseduffield/lazydocker) | The lazier way to manage everything docker | jesseduffield | 53628 |
+| 812 |  [ctop](https://github.com/bcicen/ctop) | Top-like interface for container metrics | bcicen | 17861 |
+| 813 |  [authelia](https://github.com/authelia/authelia) | The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptography Ready. | authelia | 29919 |
+| 814 |  [webmesh-vdi](https://github.com/webmeshproj/webmesh-vdi) | A Kubernetes-native Virtual Desktop Infrastructure | webmeshproj | 457 |
+| 815 |  [kuma](https://github.com/kumahq/kuma) | 🐻 The multi-zone service mesh for containers, Kubernetes and VMs. Built with Envoy. CNCF Sandbox Project. | kumahq | 4025 |
+| 816 |  [kube-ovn](https://github.com/kubeovn/kube-ovn) | A Bridge between SDN and Cloud Native (Project under CNCF) | kubeovn | 2428 |
+| 817 |  [virtual-kubelet](https://github.com/virtual-kubelet/virtual-kubelet) | Virtual Kubelet is an open source Kubernetes kubelet implementation. | virtual-kubelet | 4589 |
+| 818 |  [openelb](https://github.com/openelb/openelb) | Load Balancer Implementation for Kubernetes in Bare-Metal, Edge, and Virtualization | openelb | 1768 |
+| 819 |  [piraeus-operator](https://github.com/piraeusdatastore/piraeus-operator) | The Piraeus Operator manages LINSTOR clusters in Kubernetes. | piraeusdatastore | 574 |
+| 820 |  [kubekutr](https://github.com/mr-karan/kubekutr) | Cookie cutter templating tool for scaffolding K8s manifests | mr-karan | 160 |
+| 821 |  [kubespy](https://github.com/pulumi/kubespy) | Tools for observing Kubernetes resources in real time, powered by Pulumi. | pulumi | 3091 |
+| 822 |  [ksync](https://github.com/ksync/ksync) | Sync files between your local system and a kubernetes cluster. | ksync | 1535 |
+| 823 |  [kail](https://github.com/boz/kail) | kubernetes log viewer | boz | 2063 |
+| 824 |  [config-sync](https://github.com/GoogleContainerTools/config-sync) | Config Sync - used to sync Git, OCI and Helm charts to your clusters. | GoogleContainerTools | 281 |
+| 825 |  [kpt](https://github.com/kptdev/kpt) | Automate Kubernetes Configuration Editing | kptdev | 1915 |
+| 826 |  [kubegen](https://github.com/errordeveloper/kubegen) | kubegen – simple way to describe Kubernetes resources in a structured way, but without new syntax or magic | errordeveloper | 135 |
+| 827 |  [remote-tail](https://github.com/mylxsw/remote-tail) | RemoteTail用于同步监控多台服务器日志文件变更，一句话说就是多主机的远程tail。 | mylxsw | 196 |
+| 828 |  [polaris](https://github.com/FairwindsOps/polaris) | Validation of best practices in your Kubernetes clusters | FairwindsOps | 3408 |
+| 829 |  [pulumi-kubernetes](https://github.com/pulumi/pulumi-kubernetes) | A Pulumi resource provider for Kubernetes to manage API resources and workloads in running clusters | pulumi | 464 |
+| 830 |  [code-generator](https://github.com/kubernetes/code-generator) | Generators for kube-like API types | kubernetes | 1830 |
+| 831 |  [gitkube](https://github.com/hasura/gitkube) | Build and deploy docker images to Kubernetes using git push | hasura | 3842 |
+| 832 |  [infracost](https://github.com/infracost/infracost) | Cloud cost intelligence for engineers, AI coding agents, and CI/CD 💰📉 Shift FinOps Left! | infracost | 12648 |
+| 833 |  [helm-monitor](https://github.com/ContainerSolutions/helm-monitor) | Monitor K8S Helm release, rollback on metrics behavior (Prometheus, Elasticsearch, Sentry) | ContainerSolutions | 418 |
+| 834 |  [asdf](https://github.com/asdf-vm/asdf) | Extendable version manager with support for Ruby, Node.js, Elixir, Erlang &amp; more | asdf-vm | 25640 |
+| 835 |  [nacos-confd](https://github.com/nacos-group/nacos-confd) |  | nacos-group | 37 |
+| 836 |  [k8sniff](https://github.com/kubermatic/k8sniff) | k8sniff - tcp ingress controller with SNI support | kubermatic | 80 |
+| 837 |  [viper](https://github.com/spf13/viper) | Go configuration with fangs | spf13 | 30667 |
+| 838 |  [categraf](https://github.com/flashcatcloud/categraf) | one-stop telemetry collector for nightingale | flashcatcloud | 1365 |
+| 839 |  [cobra](https://github.com/spf13/cobra) | A Commander for modern Go CLI interactions | spf13 | 45018 |
+| 840 |  [stargazer](https://github.com/rverst/stargazer) | Stargazer creates a sorted list of your stared GitHub repositories - your personal awesome-list. | rverst | 71 |
+| 841 |  [karpenter-provider-aws](https://github.com/aws/karpenter-provider-aws) | Karpenter is a Kubernetes Node Autoscaler built for flexibility, performance, and simplicity. | aws | 7741 |
+| 842 |  [tmux-themepack](https://github.com/jimeh/tmux-themepack) | A pack of various Tmux themes. | jimeh | 1756 |
+| 843 |  [trzsz-go](https://github.com/trzsz/trzsz-go) | trzsz-go is the go version of trzsz, makes all terminals that support local shell to support trzsz ( trz / tsz ). | trzsz | 1070 |
+| 844 |  [etcdhelper](https://github.com/webner/etcdhelper) |  | webner | 3 |
+| 845 |  [glow](https://github.com/charmbracelet/glow) | Render markdown on the CLI, with pizzazz! 💅🏻 | charmbracelet | 28477 |
+| 846 |  [helm-push](https://github.com/chartmuseum/helm-push) | Helm plugin to push chart package to ChartMuseum | chartmuseum | 723 |
+| 847 |  [chartmuseum](https://github.com/helm/chartmuseum) | helm chart repository server | helm | 3852 |
+| 848 |  [powerline-go](https://github.com/justjanne/powerline-go) | A beautiful and useful low-latency prompt for your shell, written in go | justjanne | 2895 |
+| 849 |  [asset-relocation-tool-for-kubernetes](https://github.com/vmware-tanzu/asset-relocation-tool-for-kubernetes) | A tool for relocating Kubernetes Assets | vmware-tanzu | 43 |
+| 850 |  [charts-syncer](https://github.com/bitnami/charts-syncer) | Tool for synchronizing Helm Chart repositories. | bitnami | 240 |
+| 851 |  [kube-applier](https://github.com/box/kube-applier) | kube-applier enables automated deployment and declarative configuration for your Kubernetes cluster. | box | 640 |
+| 852 |  [helm-s3](https://github.com/hypnoglow/helm-s3) | ⎈ Helm plugin that adds support for AWS S3 as a chart repository. | hypnoglow | 614 |
+| 853 |  [helm-images](https://github.com/nikhilsbhat/helm-images) | Helm plugin to fetch all possible images from the chart before deployment or from a deployed release | nikhilsbhat | 113 |
+| 854 |  [log-pilot](https://github.com/AliyunContainerService/log-pilot) | Collect logs for docker containers | AliyunContainerService | 1426 |
+| 855 |  [p2cli](https://github.com/wrouesnel/p2cli) | pongo2 cli - like the j2cli package in python, but compiles to self-contained go executables | wrouesnel | 88 |
+| 856 |  [juicefs](https://github.com/juicedata/juicefs) | JuiceFS is a distributed POSIX file system built on top of Redis and S3. | juicedata | 14840 |
+| 857 |  [carina](https://github.com/carina-io/carina) | Carina: an high performance and ops-free local storage for kubernetes | carina-io | 729 |
+| 858 |  [topolvm](https://github.com/topolvm/topolvm) | Capacity-aware CSI plugin for Kubernetes | topolvm | 1207 |
+| 859 |  [kubezoo](https://github.com/kubewharf/kubezoo) | a lightweight kubernetes multi-tenancy gateway | kubewharf | 712 |
+| 860 |  [vcluster](https://github.com/loft-sh/vcluster) | vCluster creates tenant clusters: fully isolated environments delivered as managed Kubernetes, or as the foundation for Slurm, Ray, Run:ai and inference clusters. Each gets its own API server, CRDs and RBAC, and runs on an existing cluster or standalone on bare metal. CNCF Certified Kubernetes. | loft-sh | 11440 |
+| 861 |  [juicefs-csi-driver](https://github.com/juicedata/juicefs-csi-driver) | JuiceFS CSI Driver | juicedata | 311 |
+| 862 |  [charts](https://github.com/falcosecurity/charts) | Community managed Helm charts for running Falco with Kubernetes | falcosecurity | 299 |
+| 863 |  [etcdadm](https://github.com/kubernetes-retired/etcdadm) | [EOL] etcdadm is a command-line tool for operating an etcd cluster | kubernetes-retired | 741 |
+| 864 |  [e3ch](https://github.com/soyking/e3ch) | etcd v3 client with hierarchy | soyking | 27 |
+| 865 |  [sinker](https://github.com/plexsystems/sinker) | A tool to sync images from one container registry to another | plexsystems | 623 |
+| 866 |  [kubewebhook](https://github.com/slok/kubewebhook) | Go framework to create Kubernetes mutating and validating webhooks | slok | 632 |
+| 867 |  [Yearning](https://github.com/cookieY/Yearning) | 🤖 AI Agentic SQL Review &amp; Database Change Governance Platform for MySQL, PostgreSQL, TiDB, OceanBase &amp; PolarDB | cookieY | 8985 |
+| 868 |  [windows_exporter](https://github.com/prometheus-community/windows_exporter) | A Prometheus exporter that exposes Windows system and application metrics. | prometheus-community | 3674 |
+| 869 |  [metrics-server](https://github.com/kubernetes-sigs/metrics-server) | Scalable and efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines. | kubernetes-sigs | 6811 |
+| 870 |  [apisix-seed](https://github.com/api7/apisix-seed) | Do service discovery on the CP side | api7 | 30 |
+| 871 |  [external-snapshotter](https://github.com/kubernetes-csi/external-snapshotter) | Sidecar container that watches Kubernetes Snapshot CRD objects and triggers CreateSnapshot/DeleteSnapshot against a CSI endpoint. | kubernetes-csi | 647 |
+| 872 |  [volsync](https://github.com/backube/volsync) | Asynchronous data replication for Kubernetes volumes | backube | 1067 |
+| 873 |  [webkubectl](https://github.com/1Panel-dev/webkubectl) | Run kubectl command in Web Browser. | 1Panel-dev | 881 |
+| 874 |  [KubePi](https://github.com/1Panel-dev/KubePi) | 🚀 现代化、开源的 K8s 面板，1Panel 官方出品。 | 1Panel-dev | 3002 |
+| 875 |  [KubeOperator](https://github.com/KubeOperator/KubeOperator) | KubeOperator 是一个开源的轻量级 Kubernetes 发行版，专注于帮助企业规划、部署和运营生产级别的 K8s 集群。 | KubeOperator | 4961 |
+| 876 |  [traefik-migration-tool](https://github.com/traefik/traefik-migration-tool) | A migration tool from Traefik v1 to Traefik v2 | traefik | 148 |
+| 877 |  [kubitect](https://github.com/MusicDin/kubitect) | Kubitect provides a simple way to set up a highly available Kubernetes cluster across multiple hosts. | MusicDin | 170 |
+| 878 |  [terraform-provider-libvirt](https://github.com/dmacvicar/terraform-provider-libvirt) | Terraform provider to provision infrastructure with Linux&#39;s KVM using libvirt | dmacvicar | 1908 |
+| 879 |  [terraform-provider-redfish](https://github.com/dell/terraform-provider-redfish) | Terraform provider for Redfish REST APIs | dell | 126 |
+| 880 |  [helm-docs](https://github.com/norwoodj/helm-docs) | A tool for automatically generating markdown documentation for helm charts | norwoodj | 1780 |
+| 881 |  [kustomize](https://github.com/kubernetes-sigs/kustomize) | Customization of kubernetes YAML configurations | kubernetes-sigs | 12232 |
+| 882 |  [cilium](https://github.com/cilium/cilium) | eBPF-based Networking, Security, and Observability | cilium | 26000 |
+| 883 |  [kubeone](https://github.com/kubermatic/kubeone) | Kubermatic KubeOne automate cluster operations on all your cloud, on-prem, edge, and IoT environments. | kubermatic | 1530 |
+| 884 |  [kubermatic](https://github.com/kubermatic/kubermatic) | Kubermatic Kubernetes Platform - the Central Kubernetes Management Platform For Any Infrastructure | kubermatic | 1340 |
+| 885 |  [k8tz](https://github.com/k8tz/k8tz) | Kubernetes admission controller and a CLI tool to inject timezones into Pods and CronJobs | k8tz | 531 |
+| 886 |  [pgweb](https://github.com/sosedoff/pgweb) | Cross-platform client for PostgreSQL databases | sosedoff | 9574 |
+| 887 |  [apisix-ingress-controller](https://github.com/apache/apisix-ingress-controller) | APISIX Ingress Controller for Kubernetes | apache | 1151 |
+| 888 |  [kompose](https://github.com/kubernetes/kompose) | Convert Compose to Kubernetes | kubernetes | 10652 |
+| 889 |  [katenary](https://github.com/Katenary/katenary) | Convert docker and podamn compose to a configurable helm chart | Katenary | 216 |
+| 890 |  [cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) | Elastic Cloud on Kubernetes | elastic | 2855 |
+| 891 |  [kurun](https://github.com/banzaicloud/kurun) | Run main.go in Kubernetes with one command, also port-forward your app into Kubernetes | banzaicloud | 130 |
+| 892 |  [krelay](https://github.com/knight42/krelay) | A better alternative to `kubectl port-forward` that can forward TCP or UDP traffic to IP/Host which is accessible inside the cluster. | knight42 | 353 |
+| 893 |  [kube-router](https://github.com/cloudnativelabs/kube-router) | Kube-router, a turnkey solution for Kubernetes networking. | cloudnativelabs | 2518 |
+| 894 |  [frp-operator](https://github.com/zufardhiyaulhaq/frp-operator) | Expose your service in Kubernetes to the Internet with open source FRP! | zufardhiyaulhaq | 80 |
+| 895 |  [kubevela](https://github.com/kubevela/kubevela) | The Modern Application Platform. | kubevela | 7938 |
+| 896 |  [csi-driver-nfs](https://github.com/kubernetes-csi/csi-driver-nfs) | This driver allows Kubernetes to access NFS server on Linux node. | kubernetes-csi | 1351 |
+| 897 |  [toolbox](https://github.com/containers/toolbox) | Tool for interactive command line environments on Linux | containers | 3561 |
+| 898 |  [ktbx](https://github.com/k8s-school/ktbx) | The ultimate Kubernetes sysadmin toolbox. | k8s-school | 24 |
+| 899 |  [image-syncer](https://github.com/AliyunContainerService/image-syncer) | Docker image synchronization tool for Docker Registry V2 based services | AliyunContainerService | 1018 |
+| 900 |  [age](https://github.com/FiloSottile/age) | A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. | FiloSottile | 24932 |
+| 901 |  [sops](https://github.com/getsops/sops) | Simple and flexible tool for managing secrets | getsops | 24031 |
+| 902 |  [helm-diff](https://github.com/databus23/helm-diff) | A helm plugin that shows a diff explaining what a helm upgrade would change | databus23 | 3531 |
+| 903 |  [helmsman](https://github.com/mkubaczyk/helmsman) | Helm Charts as Code | mkubaczyk | 1494 |
+| 904 |  [k8s-csi-s3](https://github.com/yandex-cloud/k8s-csi-s3) | GeeseFS-based CSI for mounting S3 buckets as PersistentVolumes | yandex-cloud | 895 |
+| 905 |  [csi-lvm](https://github.com/metal-stack/csi-lvm) | kubernetes csi for bare metal deployments, uses local storage | metal-stack | 91 |
+| 906 |  [csi-s3](https://github.com/ctrox/csi-s3) | A Container Storage Interface for S3 | ctrox | 824 |
+| 907 |  [mysql-operator](https://github.com/bitpoke/mysql-operator) | Asynchronous MySQL Replication on Kubernetes using Percona Server and Openark&#39;s Orchestrator. | bitpoke | 1091 |
+| 908 |  [nacos-k8s](https://github.com/nacos-group/nacos-k8s) | This project contains a Nacos Docker image meant to facilitate the deployment of Nacos on Kubernetes using StatefulSets. | nacos-group | 690 |
+| 909 |  [telepresence](https://github.com/telepresenceio/telepresence) | Local development against a remote Kubernetes or OpenShift cluster | telepresenceio | 7340 |
+| 910 |  [k8gb](https://github.com/k8gb-io/k8gb) | A cloud native Kubernetes Global Balancer | k8gb-io | 1362 |
+| 911 |  [kube-vip](https://github.com/kube-vip/kube-vip) | Kubernetes Control Plane Virtual IP and Load-Balancer | kube-vip | 3020 |
+| 912 |  [seesaw](https://github.com/google/seesaw) | Seesaw v2 is a Linux Virtual Server (LVS) based load balancing platform. | google | 5680 |
+| 913 |  [fleet](https://github.com/fleetdm/fleet) | Open device management | fleetdm | 7355 |
+| 914 |  [k3sup](https://github.com/alexellis/k3sup) | bootstrap K3s over SSH in &amp;lt; 60s 🚀 | alexellis | 7464 |
+| 915 |  [nightingale](https://github.com/ccfos/nightingale) | Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server. | ccfos | 13574 |
+| 916 |  [harbor](https://github.com/goharbor/harbor) | Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing. | goharbor | 30168 |
+| 917 |  [k8sviz](https://github.com/mkimuram/k8sviz) | Generate Kubernetes architecture diagrams from the actual state in a namespace | mkimuram | 339 |
+| 918 |  [datree](https://github.com/datreeio/datree) | Prevent Kubernetes misconfigurations from reaching production (again 😤 )! From code to cloud, Datree provides an E2E policy enforcement solution to run automatic checks for rule violations. See our docs: https://hub.datree.io | datreeio | 6322 |
+| 919 |  [kgateway](https://github.com/kgateway-dev/kgateway) | The Cloud-Native API Gateway and AI Gateway | kgateway-dev | 5771 |
+| 920 |  [harvester](https://github.com/harvester/harvester) | Open source hyperconverged infrastructure (HCI) software | harvester | 5267 |
+| 921 |  [whoami](https://github.com/traefik/whoami) | Tiny Go server that prints os information and HTTP request to output | traefik | 1440 |
+| 922 |  [kubecolor](https://github.com/hidetatz/kubecolor) | colorizes kubectl output | hidetatz | 1436 |
+| 923 |  [vitess](https://github.com/vitessio/vitess) | Vitess is a database clustering system for horizontal scaling of MySQL. | vitessio | 21450 |
+| 924 |  [m3](https://github.com/m3db/m3) | M3 monorepo - Distributed TSDB, Aggregator and Query Engine, Prometheus Sidecar, Graphite Compatible, Metrics Platform | m3db | 4909 |
+| 925 |  [k3os](https://github.com/rancher/k3os) | Purpose-built OS for Kubernetes, fully managed by Kubernetes. | rancher | 3470 |
+| 926 |  [fzf](https://github.com/junegunn/fzf) | :cherry_blossom: A command-line fuzzy finder | junegunn | 84950 |
+| 927 |  [linuxkit](https://github.com/linuxkit/linuxkit) | A toolkit for building secure, portable and lean operating systems for containers | linuxkit | 8681 |
+| 928 |  [registrator](https://github.com/gliderlabs/registrator) | Service registry bridge for Docker with pluggable adapters | gliderlabs | 4675 |
+| 929 |  [kube-capacity](https://github.com/robscott/kube-capacity) | A simple CLI that provides an overview of the resource requests, limits, and utilization in a Kubernetes cluster | robscott | 2681 |
+| 930 |  [webtty](https://github.com/maxmcd/webtty) | Share a terminal session over WebRTC | maxmcd | 2813 |
+| 931 |  [kubectx](https://github.com/ahmetb/kubectx) | Faster way to switch between clusters and namespaces in kubectl | ahmetb | 20269 |
+| 932 |  [kube-prompt](https://github.com/c-bata/kube-prompt) | An interactive kubernetes client featuring auto-complete. | c-bata | 1813 |
+| 933 |  [gotty](https://github.com/yudai/gotty) | Share your terminal as a web application | yudai | 19554 |
+| 934 |  [gops](https://github.com/google/gops) | A tool to list and diagnose Go processes currently running on your system | google | 7027 |
+| 935 |  [minio-breakpoint-upload](https://github.com/yuyuanshifu/minio-breakpoint-upload) | 实现minio断点续传功能 | yuyuanshifu | 164 |
+| 936 |  [compose](https://github.com/docker/compose) | Define and run multi-container applications with Docker | docker | 39198 |
+| 937 |  [zincsearch](https://github.com/zincsearch/zincsearch) | ZincSearch . A lightweight alternative to elasticsearch that requires minimal resources, written in Go. | zincsearch | 17924 |
+| 938 |  [hub-mirror](https://github.com/togettoyou/hub-mirror) | 🚀 Docker 镜像代理，通过 GitHub Actions 将 docker.io、gcr.io、registry.k8s.io、k8s.gcr.io、quay.io、ghcr.io 等国外镜像转换为国内镜像加速下载 | togettoyou | 1175 |
+| 939 |  [buildkit](https://github.com/moby/buildkit) | concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit | moby | 10480 |
+| 940 |  [faas](https://github.com/openfaas/faas) | OpenFaaS - Serverless Functions Made Simple | openfaas | 26275 |
+| 941 |  [nfpm](https://github.com/goreleaser/nfpm) | nFPM is Not FPM - a simple deb, rpm, apk, ipk, and arch linux packager written in Go | goreleaser | 2707 |
+| 942 |  [usql](https://github.com/xo/usql) | Universal command-line interface for SQL databases | xo | 10202 |
+| 943 |  [skopeo](https://github.com/podman-container-tools/skopeo) | Work with remote images registries - retrieving information, images, signing content | podman-container-tools | 11475 |
+| 944 |  [qrterminal](https://github.com/mdp/qrterminal) | QR Codes in your terminal | mdp | 558 |
+| 945 |  [Open-Source-Security-Guide](https://github.com/mikeroyal/Open-Source-Security-Guide) | Open Source Security Guide. Learn all about Security Standards (FIPS, CIS, FedRAMP, FISMA, etc.), Frameworks, Threat Models, Encryption, and Benchmarks. | mikeroyal | 1123 |
+| 946 |  [vuls](https://github.com/future-architect/vuls) | Agent-less vulnerability scanner for Linux, FreeBSD, Container, WordPress, Programming language libraries, Network devices | future-architect | 12392 |
+| 947 |  [ghw](https://github.com/jaypipes/ghw) | Go HardWare discovery/inspection library | jaypipes | 1879 |
+| 948 |  [winfetch](https://github.com/M4cs/winfetch) | :computer: Neofetch/Screenfetch Alternative Written in Golang | M4cs | 150 |
+| 949 |  [keel](https://github.com/keel-hq/keel) | Kubernetes Operator to automate Helm, DaemonSet, StatefulSet &amp; Deployment updates | keel-hq | 2751 |
+| 950 |  [sftpgo](https://github.com/drakkan/sftpgo) | Full-featured and highly configurable SFTP, HTTP/S, FTP/S and WebDAV server - S3, Google Cloud Storage, Azure Blob | drakkan | 12938 |
+| 951 |  [seaweedfs](https://github.com/seaweedfs/seaweedfs) | SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling. | seaweedfs | 36552 |
+| 952 |  [rexray](https://github.com/rexray/rexray) | REX-Ray is a container storage orchestration engine enabling persistence for cloud native workloads | rexray | 2214 |
+| 953 |  [kyverno](https://github.com/kyverno/kyverno) | Unified Policy as Code | kyverno | 8441 |
+| 954 |  [aliyun-cli](https://github.com/aliyun/aliyun-cli) | Alibaba Cloud CLI | aliyun | 1161 |
+| 955 |  [nps](https://github.com/ehang-io/nps) | 一款轻量级、高性能、功能强大的内网穿透代理服务器。支持tcp、udp、socks5、http等几乎所有流量转发，可用来访问内网网站、本地支付接口调试、ssh访问、远程桌面，内网dns解析、内网socks5代理等等……，并带有功能强大的web管理端。a lightweight, high-performance, powerful intranet penetration proxy server, with a powerful web management terminal. | ehang-io | 34263 |
+| 956 |  [faasd](https://github.com/openfaas/faasd) | Lightweight and portable version of OpenFaaS | openfaas | 3283 |
+| 957 |  [faas-cli](https://github.com/openfaas/faas-cli) | Official CLI for OpenFaaS | openfaas | 814 |
+| 958 |  [local-path-provisioner](https://github.com/rancher/local-path-provisioner) | Dynamically provisioning persistent local storage with Kubernetes | rancher | 2972 |
+| 959 |  [pv-migrate](https://github.com/utkuozdemir/pv-migrate) | CLI tool to easily migrate or backup/restore Kubernetes persistent volumes | utkuozdemir | 2449 |
+| 960 |  [kubectl-df-pv](https://github.com/yashbhutwala/kubectl-df-pv) | kubectl plugin - giving admins df (disk free) like utility for persistent volumes | yashbhutwala | 508 |
+| 961 |  [btree](https://github.com/google/btree) | BTree provides a simple, ordered, in-memory data structure for Go programs. | google | 4160 |
+| 962 |  [restic](https://github.com/restic/restic) | Fast, secure, efficient backup program | restic | 37888 |
+| 963 |  [kubeapps](https://github.com/vmware-tanzu/kubeapps) | A web-based UI for deploying and managing applications in Kubernetes clusters | vmware-tanzu | 5088 |
+| 964 |  [kustomizer](https://github.com/stefanprodan/kustomizer) | An experimental package manager for distributing Kubernetes configuration as OCI artifacts. | stefanprodan | 305 |
+| 965 |  [url-shortener](https://github.com/pantrif/url-shortener) | A golang URL Shortener | pantrif | 52 |
+| 966 |  [placemat](https://github.com/cybozu-go/placemat) | Virtual data center construction tool | cybozu-go | 94 |
+| 967 |  [kubekey](https://github.com/kubesphere/kubekey) | Install Kubernetes, and related cloud-native add-ons, it supports all-in-one, multi-node, and HA 🔥 ⎈ 🐳 | kubesphere | 2877 |
+| 968 |  [k3d](https://github.com/k3d-io/k3d) | Little helper to run CNCF&#39;s k3s in Docker | k3d-io | 6641 |
+| 969 |  [kubecm](https://github.com/sunny0826/kubecm) | Manage your kubeconfig more easily. | sunny0826 | 1147 |
+| 970 |  [filebrowser](https://github.com/filebrowser/filebrowser) | File Browser provides a file managing interface within a specified directory and it can be used to upload, delete, preview and edit your files. | filebrowser | 35813 |
+| 971 |  [kubectl-tree](https://github.com/ahmetb/kubectl-tree) | kubectl plugin to browse Kubernetes object hierarchies as a tree 🎄 (star the repo if you are using) | ahmetb | 3452 |
+| 972 |  [rclone](https://github.com/rclone/rclone) | &#34;rsync for cloud storage&#34; - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files | rclone | 61724 |
+| 973 |  [smug](https://github.com/ivaaaan/smug) | Session manager and task runner for tmux. Start your development environment within one command. | ivaaaan | 911 |
+| 974 |  [isopod](https://github.com/cruise-automation/isopod) | An expressive DSL and framework for Kubernetes configuration without YAML | cruise-automation | 484 |
+| 975 |  [kilo](https://github.com/squat/kilo) | Kilo is a multi-cloud network overlay built on WireGuard and designed for Kubernetes (k8s + wg = kg) | squat | 2302 |
+| 976 |  [kube-explorer](https://github.com/cnrancher/kube-explorer) | A portable explorer for Kubernetes, without any dependency. | cnrancher | 276 |
+| 977 |  [autok3s](https://github.com/cnrancher/autok3s) | Run K3s Everywhere | cnrancher | 955 |
+| 978 |  [kaniko](https://github.com/GoogleContainerTools/kaniko) | Build Container Images In Kubernetes | GoogleContainerTools | 15742 |
+| 979 |  [flagger](https://github.com/fluxcd/flagger) | Progressive delivery Kubernetes operator (Canary, A/B Testing and Blue/Green deployments) | fluxcd | 5444 |
+| 980 |  [harness](https://github.com/harness/harness) | Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and Artifact Registries. | harness | 39084 |
+| 981 |  [arkade](https://github.com/alexellis/arkade) | Open Source Marketplace For Developer Tools | alexellis | 4631 |
+| 982 |  [kine](https://github.com/k3s-io/kine) | Run Kubernetes on MySQL, Postgres, sqlite, not etcd. | k3s-io | 2458 |
+| 983 |  [minio](https://github.com/minio/minio) | MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license. | minio | 61212 |
+| 984 |  [jenkins-cli](https://github.com/jenkins-zh/jenkins-cli) | Jenkins CLI allows you to manage your Jenkins in an easy way. Jenkins 命令行客户端 | jenkins-zh | 430 |
+| 985 |  [cli](https://github.com/cli/cli) | GitHub’s official command line tool | cli | 47593 |
+| 986 |  [frp](https://github.com/fatedier/frp) | A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. | fatedier | 111181 |
+| 987 |  [glab](https://github.com/profclems/glab) | The GitLab CLI tool. Archived: now officially adopted by GitLab as the official CLI tool and maintained at https://gitlab.com/gitlab-org/cli. See https://github.com/profclems/glab/issues/983 | profclems | 2071 |
+| 988 |  [graftcp](https://github.com/hmgle/graftcp) | A flexible tool for redirecting a program&#39;s TCP, UDP, and DNS traffic to SOCKS5 or HTTP proxies. | hmgle | 2640 |
+| 989 |  [gopass](https://github.com/gopasspw/gopass) | The slightly more awesome standard unix password manager for teams | gopasspw | 7375 |
+| 990 |  [goreman](https://github.com/mattn/goreman) | foreman clone written in go language | mattn | 2653 |
+| 991 |  [teleport](https://github.com/gravitational/teleport) | The easiest, and most secure way to access and protect all of your infrastructure. | gravitational | 21189 |
+| 992 |  [go-netbox](https://github.com/netbox-community/go-netbox) | The official Go API client for Netbox IPAM and DCIM service. | netbox-community | 227 |
+| 993 |  [mkcert](https://github.com/FiloSottile/mkcert) | A simple zero-config tool to make locally trusted development certificates with any names you&#39;d like. | FiloSottile | 60108 |
+| 994 |  [octant](https://github.com/vmware-archive/octant) | Highly extensible platform for developers to better understand the complexity of Kubernetes clusters. | vmware-archive | 6233 |
+| 995 |  [bark-server](https://github.com/Finb/bark-server) | Backend of Bark | Finb | 3752 |
+| 996 |  [boltbrowser](https://github.com/br0xen/boltbrowser) | A CLI Browser for BoltDB Files | br0xen | 731 |
+| 997 |  [crfs](https://github.com/google/crfs) | CRFS: Container Registry Filesystem | google | 1405 |
+| 998 |  [gogs](https://github.com/gogs/gogs) | The painless way to host your own Git service | gogs | 48046 |
+| 999 |  [terraform-provider-huaweicloud](https://github.com/huaweicloud/terraform-provider-huaweicloud) | Terraform HuaweiCloud provider | huaweicloud | 274 |
+| 1000 |  [terraform-provider-windns](https://github.com/PortOfPortland/terraform-provider-windns) | A Terraform provider for Microsoft Windows DNS | PortOfPortland | 41 |
+| 1001 |  [terraform-provider-awx](https://github.com/mauromedda/terraform-provider-awx) | Terraform provider plugin for AWX/Tower - API v2 | mauromedda | 30 |
+| 1002 |  [packer-provider](https://github.com/alibaba/packer-provider) |  | alibaba | 95 |
+| 1003 |  [terraform](https://github.com/hashicorp/terraform) | Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned. | hashicorp | 50482 |
+| 1004 |  [burry.sh](https://github.com/mhausenblas/burry.sh) | Cloud Native Infrastructure BackUp &amp; RecoveRY | mhausenblas | 253 |
+| 1005 |  [mc](https://github.com/minio/mc) | Unix like utilities for object store | minio | 3500 |
+| 1006 |  [old-vm](https://github.com/rancher/old-vm) | (OBSOLETE) Package and Run Virtual Machines as Docker Containers | rancher | 641 |
+| 1007 |  [rhttpserve](https://github.com/brandur/rhttpserve) | A tiny HTTP server that can serve files out of any rclone remote. | brandur | 39 |
+| 1008 |  [caddy](https://github.com/caddyserver/caddy) | Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS | caddyserver | 80139 |
+| 1009 |  [vault](https://github.com/hashicorp/vault) | A tool for secrets management, encryption as a service, and privileged access management | hashicorp | 36639 |
+| 1010 |  [Wox](https://github.com/Wox-launcher/Wox) | A cross-platform launcher that simply works | Wox-launcher | 27787 |
+| 1011 |  [winrm-cli](https://github.com/masterzen/winrm-cli) | Command-line tool to remotely execute commands on Windows machines through WinRM | masterzen | 171 |
+| 1012 |  [awesome-go](https://github.com/avelino/awesome-go) | A curated list of awesome Go frameworks, libraries and software | avelino | 199226 |
+| 1013 |  [casbin](https://github.com/apache/casbin) | Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC. | apache | 20546 |
+| 1014 |  [traefik](https://github.com/traefik/traefik) | The Cloud Native Application Proxy | traefik | 66028 |
+| 1015 |  [configo](https://github.com/bsideup/configo) | 12factor apps configuration manager | bsideup | 167 |
+| 1016 |  [repoSpanner](https://github.com/repoSpanner/repoSpanner) | Distributed Git storage server | repoSpanner | 51 |
+| 1017 |  [pam-ussh](https://github.com/uber/pam-ussh) | uber&#39;s ssh certificate pam module | uber | 873 |
+| 1018 |  [docker.machine](https://github.com/docker-archive-public/docker.machine) | Machine management for a container-centric world | docker-archive-public | 6599 |
+| 1019 |  [minishift](https://github.com/minishift/minishift) | Run OpenShift 3.x locally \| This project does not see active developement and maintenance. | minishift | 2486 |
+| 1020 |  [brook](https://github.com/txthinking/brook) | A cross-platform programmable network tool | txthinking | 15215 |
+| 1021 |  [complete](https://github.com/posener/complete) | bash completion written in go + bash completion for go command | posener | 958 |
+| 1022 |  [docker-backup](https://github.com/discordianfish/docker-backup) | Tool for backing up docker volume / data containers | discordianfish | 349 |
+| 1023 |  [shell2http](https://github.com/msoap/shell2http) | Executing shell commands via HTTP server | msoap | 1519 |
+| 1024 |  [tunasync](https://github.com/tuna/tunasync) | Mirror job management tool. | tuna | 1875 |
+| 1025 |  [watchtower](https://github.com/containrrr/watchtower) | A process for automating Docker container base image updates. | containrrr | 24555 |
+| 1026 |  [semaphore](https://github.com/semaphoreui/semaphore) | Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools. | semaphoreui | 14545 |
+| 1027 |  [k3s](https://github.com/k3s-io/k3s) | Lightweight Kubernetes | k3s-io | 34747 |
+| 1028 |  [ssh-cert-authority](https://github.com/cloudtools/ssh-cert-authority) | An implementation of an SSH certificate authority. | cloudtools | 743 |
+| 1029 |  [loki](https://github.com/grafana/loki) | Like Prometheus, but for logs. | grafana | 29641 |
+| 1030 |  [hcache](https://github.com/silenceshell/hcache) | showing top X biggest cache files global | silenceshell | 661 |
+| 1031 |  [pcstat](https://github.com/tobert/pcstat) | Page Cache stat: get page cache stats for files on Linux | tobert | 1309 |
+| 1032 |  [influx-proxy](https://github.com/shell909090/influx-proxy) |  | shell909090 | 486 |
+| 1033 |  [bk-cmdb](https://github.com/TencentBlueKing/bk-cmdb) | 蓝鲸智云配置平台(BlueKing CMDB) | TencentBlueKing | 5772 |
+| 1034 |  [sourcegraph-public-snapshot](https://github.com/sourcegraph/sourcegraph-public-snapshot) | Code AI platform with Code Search &amp; Cody | sourcegraph | 10269 |
+| 1035 |  [reporter](https://github.com/IzakMarais/reporter) | Service that generates a PDF report from a Grafana dashboard | IzakMarais | 1020 |
+| 1036 |  [krs](https://github.com/mhausenblas/krs) | A command line tool for capturing and serializing Kubernetes resource statistics in OpenMetrics format | mhausenblas | 95 |
+| 1037 |  [ngrok](https://github.com/inconshreveable/ngrok) | Unified ingress for developers | inconshreveable | 24365 |
+| 1038 |  [consul-cli](https://github.com/mantl/consul-cli) | Command line interface to Consul HTTP API | mantl | 249 |
+| 1039 |  [confd](https://github.com/kelseyhightower/confd) | Manage local application configuration files using templates and data from etcd or consul | kelseyhightower | 8415 |
+| 1040 |  [mackerel-agent](https://github.com/mackerelio/mackerel-agent) | mackerel-agent is an agent program to post your hosts&#39; metrics to mackerel.io. | mackerelio | 431 |
+| 1041 |  [fail2rest](https://github.com/Sean-Der/fail2rest) | REST server for fail2ban | Sean-Der | 118 |
+| 1042 |  [sailfish](https://github.com/sailfishdell/sailfish) |  | sailfishdell | 17 |
+| 1043 |  [netdata-virt](https://github.com/ffromani/netdata-virt) | virt plugin for netdata to monitor libvirt-managed VMs | ffromani | 11 |
+| 1044 |  [influxdb-zabbix](https://github.com/zensqlmonitor/influxdb-zabbix) | Gather data from Zabbix back-end and load to InfluxDB in near real-time for enhanced performance and easier usage with Grafana. | zensqlmonitor | 71 |
+| 1045 |  [mailer](https://github.com/iambocai/mailer) | falcon-sender 发送邮件到smtp服务器的接口实现，当然你也可以把它当做一个简单的http mail接口使用也没问题:) | iambocai | 19 |
+| 1046 |  [jsontoxml-cli](https://github.com/chrismalek/jsontoxml-cli) | A command line tool to convert JSON to XML | chrismalek | 7 |
+| 1047 |  [alertmanager](https://github.com/prometheus/alertmanager) | Prometheus Alertmanager | prometheus | 8739 |
+| 1048 |  [nagflux](https://github.com/Griesbacher/nagflux) | A connector which copies performancedata from Nagios / Icinga(2) / Naemon to InfluxDB | Griesbacher | 71 |
+| 1049 |  [grafana-backup](https://github.com/grafana-tools/grafana-backup) | [ON HOLD] CLI tool for backup/restore Grafana dashboards and datasources. | grafana-tools | 28 |
+| 1050 |  [statsd_exporter](https://github.com/prometheus/statsd_exporter) | StatsD to Prometheus metrics exporter | prometheus | 989 |
+| 1051 |  [mtail](https://github.com/google/mtail) | extract internal monitoring data from application logs for collection in a timeseries database | google | 4032 |
+| 1052 |  [websocketd](https://github.com/joewalnes/websocketd) | Turn any program that uses STDIN/STDOUT into a WebSocket server. Like inetd, but for WebSockets. | joewalnes | 17463 |
+| 1053 |  [waitron](https://github.com/ns1/waitron) | Server installations made easy | ns1 | 123 |
+| 1054 |  [netboot](https://github.com/danderson/netboot) | Packages and utilities for network booting | danderson | 1613 |
+| 1055 |  [origin](https://github.com/openshift/origin) | Conformance test suite for OpenShift | openshift | 8694 |
+| 1056 |  [influxsnmp](https://github.com/paulstuart/influxsnmp) | Poll snmp devices and save data in InfluxDB | paulstuart | 150 |
+| 1057 |  [rtop](https://github.com/rapidloop/rtop) | rtop is an interactive, remote system monitoring tool based on SSH | rapidloop | 2187 |
+| 1058 |  [kubernetes](https://github.com/kubernetes/kubernetes) | Production-Grade Container Scheduling and Management | kubernetes | 128882 |
+| 1059 |  [fleet](https://github.com/coreos/fleet) | fleet ties together systemd and etcd into a distributed init system | coreos | 2410 |
+| 1060 |  [uchiwa](https://github.com/sensu/uchiwa) | Uchiwa is a simple yet effective open-source dashboard for the Sensu monitoring framework. | sensu | 902 |
+| 1061 |  [telegraf](https://github.com/influxdata/telegraf) | Agent for collecting, processing, aggregating, and writing metrics, logs, and other arbitrary data. | influxdata | 17953 |
+| 1062 |  [logkit](https://github.com/qiniu/logkit) | Very powerful server agent for collecting &amp; sending logs &amp; metrics with an easy-to-use web console. | qiniu | 1355 |
+| 1063 |  [iprange](https://github.com/firehol/iprange) | manage IP ranges | firehol | 245 |
+| 1064 |  [beats](https://github.com/elastic/beats) | :tropical_fish: Beats - Lightweight shippers for Elasticsearch &amp; Logstash | elastic | 12658 |
+| 1065 |  [prometheus](https://github.com/prometheus/prometheus) | The Prometheus monitoring system and time series database. | prometheus | 68413 |
+| 1066 |  [grafana](https://github.com/grafana/grafana) | The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. | grafana | 78512 |
+| 1067 |  [bosun](https://github.com/bosun-monitor/bosun) | Time Series Alerting Framework | bosun-monitor | 3378 |
+| 1068 |  [netdata](https://github.com/netdata/netdata) | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations | netdata | 81883 |
+| 1069 |  [kubo](https://github.com/ipfs/kubo) | IPFS implementation in Go: a daemon that stores and serves content-addressed data, with a CLI, HTTP Gateway, and RPC API | ipfs | 17205 |
+| 1070 |  [sweet](https://github.com/AppliedTrust/sweet) | Network device configuration backups and change alerts for the 21st century - inspired by RANCID! | AppliedTrust | 84 |
+| 1071 |  [nsq](https://github.com/nsqio/nsq) | A realtime distributed messaging platform | nsqio | 25779 |
+| 1072 |  [alpaca](https://github.com/pksunkara/alpaca) | Given a web API, Generate client libraries in node, php, python, ruby | pksunkara | 2448 |
+| 1073 |  [etcd](https://github.com/etcd-io/etcd) | Distributed reliable key-value store for the most critical data of a distributed system | etcd-io | 52714 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -1603,7 +1602,7 @@
 | 3 |  [helm-charts](https://github.com/infinilabs/helm-charts) | ⎈ Helm charts for the products of INFINI Labs. | infinilabs | 3 |
 | 4 |  [helm-charts](https://github.com/VictoriaMetrics/helm-charts) | Helm charts for VictoriaMetrics, VictoriaLogs and ecosystem | VictoriaMetrics | 577 |
 | 5 |  [netmaker-helm](https://github.com/gravitl/netmaker-helm) |  | gravitl | 40 |
-| 6 |  [kubernetes-management](https://github.com/jenkins-infra/kubernetes-management) | Jenkins Infrastructure Kubernetes Management | jenkins-infra | 65 |
+| 6 |  [kubernetes-management](https://github.com/jenkins-infra/kubernetes-management) | Jenkins Infrastructure Kubernetes Management | jenkins-infra | 66 |
 | 7 |  [apl-core](https://github.com/linode/apl-core) | App Platform for Linode Kubernetes Engine | linode | 2253 |
 | 8 |  [helm-charts](https://github.com/bjw-s-labs/helm-charts) | A collection of Helm charts | bjw-s-labs | 1105 |
 | 9 |  [chartrepo](https://github.com/authelia/chartrepo) | Authelia Helm Charts | authelia | 109 |
@@ -1630,7 +1629,7 @@
 ## Groovy
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [rundeck](https://github.com/rundeck/rundeck) | Enable Self-Service Operations: Give specific users access to your existing tools, services, and scripts | rundeck | 6392 |
+| 1 |  [rundeck](https://github.com/rundeck/rundeck) | Enable Self-Service Operations: Give specific users access to your existing tools, services, and scripts | rundeck | 6394 |
 | 2 |  [jenkins](https://github.com/istresearch/jenkins) | jenkins-ist | istresearch | 19 |
 | 3 |  [kie-ci](https://github.com/kiegroup/kie-ci) | Various scripts for use with our Jenkins | kiegroup | 8 |
 
@@ -1681,18 +1680,18 @@
 | 3 |  [gitlab-ci-dashboard](https://github.com/ci-dashboard/gitlab-ci-dashboard) | 📊 Dashboard for monitoring GitLab CI builds and pipelines for TV | ci-dashboard | 117 |
 | 4 |  [PhoenixPE](https://github.com/PhoenixPE/PhoenixPE) | PhoenixPE allows you to create a customized Rescue/Recovery Environment based on Win10/Win11. | PhoenixPE | 673 |
 | 5 |  [cryptr](https://github.com/adobe/cryptr) | Cryptr: a GUI for Hashicorp&#39;s Vault | adobe | 506 |
-| 6 |  [awesome-compose](https://github.com/docker/awesome-compose) | Awesome Docker Compose samples | docker | 46833 |
+| 6 |  [awesome-compose](https://github.com/docker/awesome-compose) | Awesome Docker Compose samples | docker | 46838 |
 | 7 |  [LevelWordWithFreq](https://github.com/whatofit/LevelWordWithFreq) | Level Word With Freq | whatofit | 24 |
 | 8 |  [awesome-cassandra](https://github.com/Anant/awesome-cassandra) | A curated list of the best resources in the Cassandra community. | Anant | 319 |
 | 9 |  [node-red-dashboard](https://github.com/node-red/node-red-dashboard) | A dashboard UI for Node-RED | node-red | 1404 |
-| 10 |  [secret-magpie](https://github.com/punk-security/secret-magpie) | Secret Magpie - Secret Detection Tool | punk-security | 243 |
+| 10 |  [secret-magpie](https://github.com/punk-security/secret-magpie) | Secret Magpie - Secret Detection Tool | punk-security | 244 |
 | 11 |  [contour](https://github.com/projectcontour/contour) | Contour is a Kubernetes ingress controller using Envoy proxy. | projectcontour | 3976 |
 | 12 |  [ws-monitoring](https://github.com/elestio/ws-monitoring) | A simple &amp; lightweight realtime monitoring web UI + server in Node.js | elestio | 196 |
 | 13 |  [confluent-kafka-go](https://github.com/confluentinc/confluent-kafka-go) | Confluent&#39;s Apache Kafka Golang client | confluentinc | 5176 |
-| 14 |  [vcard-personal-portfolio](https://github.com/codewithsadee/vcard-personal-portfolio) | vCard is a fully responsive personal portfolio website, responsive for all devices. | codewithsadee | 8188 |
+| 14 |  [vcard-personal-portfolio](https://github.com/codewithsadee/vcard-personal-portfolio) | vCard is a fully responsive personal portfolio website, responsive for all devices. | codewithsadee | 8189 |
 | 15 |  [homelab](https://github.com/mr-karan/homelab) | Infra-as-code for my personal home server setup | mr-karan | 279 |
 | 16 |  [docsify-starter](https://github.com/servexyz/docsify-starter) | ⭐️ Docsify with docker-compose | servexyz | 2 |
-| 17 |  [doc.rustdesk.com](https://github.com/rustdesk/doc.rustdesk.com) | Document of RustDesk | rustdesk | 844 |
+| 17 |  [doc.rustdesk.com](https://github.com/rustdesk/doc.rustdesk.com) | Document of RustDesk | rustdesk | 845 |
 | 18 |  [flowcharting-repository](https://github.com/algenty/flowcharting-repository) | Manuals and repo for plugin flowcharting | algenty | 123 |
 | 19 |  [subspace](https://github.com/subspacecommunity/subspace) | A fork of the simple WireGuard VPN server GUI community maintained | subspacecommunity | 1802 |
 | 20 |  [kube2iam](https://github.com/jtblin/kube2iam) | kube2iam  provides different AWS IAM roles for pods running on Kubernetes | jtblin | 2039 |
@@ -1700,12 +1699,12 @@
 | 22 |  [kube-resource-report](https://github.com/hjacobs/kube-resource-report) | Report Kubernetes cluster and pod resource requests vs usage and generate static HTML | hjacobs | 712 |
 | 23 |  [nmonchart](https://github.com/aguther/nmonchart) |  | aguther | 32 |
 | 24 |  [ImportJSON](https://github.com/bradjasper/ImportJSON) | Import JSON into Google Sheets, this library adds various ImportJSON functions to your spreadsheet | bradjasper | 2123 |
-| 25 |  [Dism-Multi-language](https://github.com/Chuyu-Team/Dism-Multi-language) | Dism++ Multi-language Support &amp; BUG Report | Chuyu-Team | 20926 |
+| 25 |  [Dism-Multi-language](https://github.com/Chuyu-Team/Dism-Multi-language) | Dism++ Multi-language Support &amp; BUG Report | Chuyu-Team | 20931 |
 | 26 |  [YubiKey-Guide](https://github.com/drduh/YubiKey-Guide) | Community guide to using YubiKey for GnuPG and SSH - protect secrets with hardware crypto. | drduh | 13146 |
 | 27 |  [deskpro.github.io](https://github.com/deskpro/deskpro.github.io) | Legacy DPv5 release manifest | deskpro | 3 |
 | 28 |  [mirrors](https://github.com/weyo/mirrors) | A simple opensource mirror site based on tunasync. | weyo | 48 |
 | 29 |  [subspace](https://github.com/subspacecloud/subspace) | A simple WireGuard VPN server GUI | subspacecloud | 2587 |
-| 30 |  [keeweb](https://github.com/keeweb/keeweb) | Free cross-platform password manager compatible with KeePass | keeweb | 13050 |
+| 30 |  [keeweb](https://github.com/keeweb/keeweb) | Free cross-platform password manager compatible with KeePass | keeweb | 13051 |
 | 31 |  [horizon-theme](https://github.com/ChameleonCloud/horizon-theme) | Chameleon theme for OpenStack Horizon | ChameleonCloud | 5 |
 | 32 |  [zabbix-searcher](https://github.com/monitoringartist/zabbix-searcher) | Search in 850+ Zabbix projects: templates, integrations, scripts, APIs, modules, ... | monitoringartist | 71 |
 | 33 |  [fail2ban-dashboard](https://github.com/oussemos/fail2ban-dashboard) | Fail2ban web dashboard written with Flask framework. (not maintained) | oussemos | 124 |
@@ -1716,8 +1715,8 @@
 ## Haskell
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [shellcheck](https://github.com/koalaman/shellcheck) | ShellCheck, a static analysis tool for shell scripts | koalaman | 40456 |
-| 2 |  [hadolint](https://github.com/hadolint/hadolint) | Dockerfile linter, validate inline bash, written in Haskell | hadolint | 12575 |
+| 1 |  [shellcheck](https://github.com/koalaman/shellcheck) | ShellCheck, a static analysis tool for shell scripts | koalaman | 40454 |
+| 2 |  [hadolint](https://github.com/hadolint/hadolint) | Dockerfile linter, validate inline bash, written in Haskell | hadolint | 12577 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -1732,13 +1731,13 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [nacos-datasource-plugin-pg](https://github.com/pig-mesh/nacos-datasource-plugin-pg) | nacos postgresql 数据库插件 | pig-mesh | 44 |
-| 2 |  [arthas](https://github.com/alibaba/arthas) | Alibaba Java Diagnostic Tool Arthas/Alibaba Java诊断利器Arthas | alibaba | 37651 |
+| 2 |  [arthas](https://github.com/alibaba/arthas) | Alibaba Java Diagnostic Tool Arthas/Alibaba Java诊断利器Arthas | alibaba | 37650 |
 | 3 |  [wemirr-platform](https://github.com/battcn/wemirr-platform) | 一款纯为爱发电的开源多租户、SAAS、系统，SpringCloud2024、Mysql、Mybatis-Plus、Spring Cloud Alibaba2023 、有BUG第一时间修复 | battcn | 312 |
-| 4 |  [DataX](https://github.com/alibaba/DataX) | DataX是阿里云DataWorks数据集成的开源版本。 | alibaba | 17415 |
-| 5 |  [JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型 | jeecgboot | 48780 |
+| 4 |  [DataX](https://github.com/alibaba/DataX) | DataX是阿里云DataWorks数据集成的开源版本。 | alibaba | 17417 |
+| 5 |  [JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型 | jeecgboot | 48783 |
 | 6 |  [iot-benchmark](https://github.com/thulab/iot-benchmark) | IoT-benchmark is a tool for benchmarking TSDB in IoT scenario. | thulab | 210 |
 | 7 |  [generic-webhook-trigger-plugin](https://github.com/jenkinsci/generic-webhook-trigger-plugin) | Can receive any HTTP request, extract any values from JSON or XML and trigger a job with those values available as variables. Works with GitHub, GitLab, Bitbucket, Jira and many more. | jenkinsci | 427 |
-| 8 |  [SREWorks](https://github.com/alibaba/SREWorks) | Cloud Native DataOps &amp; AIOps Platform \| 云原生数智运维平台 | alibaba | 2011 |
+| 8 |  [SREWorks](https://github.com/alibaba/SREWorks) | Cloud Native DataOps &amp; AIOps Platform \| 云原生数智运维平台 | alibaba | 2012 |
 | 9 |  [iot-dc3](https://github.com/pnoker/iot-dc3) | IoT DC3 — Connect the Physical World to AI. An open-source Industrial IoT Runtime for Physical AI: 36 protocol drivers, edge-to-cloud data delivery, and an MCP tool gateway so AI agents act on devices in a safe, controllable, traceable loop. | pnoker | 1268 |
 | 10 |  [dingtalk-plugin](https://github.com/jenkinsci/dingtalk-plugin) | Dingtalk for jenkins | jenkinsci | 363 |
 | 11 |  [solon](https://github.com/opensolon/solon) | 🔥 Java enterprise application development framework for full scenario: Restrained, Efficient, Open, Ecologicalll!!! 700% higher concurrency 50% memory savings Startup is 10 times faster. Packing 90% smaller; Compatible with java8 ~ java26; Supports LTS. (Replaceable spring) | opensolon | 2810 |
@@ -1747,17 +1746,17 @@
 | 14 |  [zkui](https://github.com/DeemOpen/zkui) | A UI dashboard that allows CRUD operations on Zookeeper. | DeemOpen | 2366 |
 | 15 |  [qstudio](https://github.com/timestored/qstudio) | qStudio - Free SQL Analysis Tool | timestored | 1107 |
 | 16 |  [zeus-iot](https://github.com/zmops/zeus-iot) | Zeus IoT is the world&#39;s first open source Internet of Things distributed collection platform based on Zabbix, with the ability to collect, analyze, and store data from millions of IoT devices. | zmops | 728 |
-| 17 |  [dekorate](https://github.com/dekorateio/dekorate) | Tools for generating Kubernetes related manifests. | dekorateio | 491 |
-| 18 |  [dbeaver](https://github.com/dbeaver/dbeaver) | Free universal database tool and SQL client | dbeaver | 52672 |
-| 19 |  [wolvic](https://github.com/Igalia/wolvic) | A fast and secure browser for standalone virtual-reality and augmented-reality headsets. | Igalia | 984 |
+| 17 |  [dekorate](https://github.com/dekorateio/dekorate) | Tools for generating Kubernetes related manifests. | dekorateio | 492 |
+| 18 |  [dbeaver](https://github.com/dbeaver/dbeaver) | Free universal database tool and SQL client | dbeaver | 52685 |
+| 19 |  [wolvic](https://github.com/Igalia/wolvic) | A fast and secure browser for standalone virtual-reality and augmented-reality headsets. | Igalia | 986 |
 | 20 |  [EFAK](https://github.com/smartloli/EFAK) | A AI-Driven, Distributed and high-performance monitoring system, for comprehensive monitoring and management of kafka cluster. | smartloli | 3176 |
 | 21 |  [kafka-monitor](https://github.com/linkedin/kafka-monitor) | Xinfra Monitor monitors the availability of Kafka clusters by producing synthetic workloads using end-to-end pipelines to obtain derived vital statistics - E2E latency, service produce/consume availability, offsets commit availability &amp; latency, message loss rate and more. | linkedin | 2065 |
 | 22 |  [JarShrink](https://github.com/Deconimus/JarShrink) | Shrinks JARs by removing redundant class-files. | Deconimus | 75 |
 | 23 |  [jib](https://github.com/GoogleContainerTools/jib) | 🏗 Build container images for your Java applications. | GoogleContainerTools | 14464 |
 | 24 |  [ahoy](https://github.com/lsdopen/ahoy) | Ahoy, your Kubernetes release management tool | lsdopen | 77 |
-| 25 |  [weathervane](https://github.com/vmware/weathervane) | Virtual-Infrastructure and Cloud Performance Benchmark | vmware | 157 |
-| 26 |  [YCSB](https://github.com/brianfrankcooper/YCSB) | Yahoo! Cloud Serving Benchmark | brianfrankcooper | 5243 |
-| 27 |  [akhq](https://github.com/tchiotludo/akhq) | Kafka GUI for Apache Kafka to manage topics, topics data, consumers group, schema registry, connect and more... | tchiotludo | 3884 |
+| 25 |  [weathervane](https://github.com/vmware/weathervane) | Virtual-Infrastructure and Cloud Performance Benchmark | vmware | 158 |
+| 26 |  [YCSB](https://github.com/brianfrankcooper/YCSB) | Yahoo! Cloud Serving Benchmark | brianfrankcooper | 5242 |
+| 27 |  [akhq](https://github.com/tchiotludo/akhq) | Kafka GUI for Apache Kafka to manage topics, topics data, consumers group, schema registry, connect and more... | tchiotludo | 3883 |
 | 28 |  [KnowStreaming](https://github.com/didi/KnowStreaming) | 一站式云原生实时流数据平台，通过0侵入、插件化构建企业级Kafka服务，极大降低操作、存储和管理实时流数据门槛 | didi | 7170 |
 | 29 |  [cassandra-reaper](https://github.com/thelastpickle/cassandra-reaper) | Automated Repair Awesomeness for Apache Cassandra | thelastpickle | 526 |
 | 30 |  [s3proxy](https://github.com/gaul/s3proxy) | Access other storage backends via the S3 API | gaul | 2428 |
@@ -1767,12 +1766,12 @@
 | 34 |  [cassandra-exporter](https://github.com/instaclustr/cassandra-exporter) | Java agent for exporting Cassandra metrics to Prometheus | instaclustr | 79 |
 | 35 |  [nosqlbench](https://github.com/nosqlbench/nosqlbench) | The open source, pluggable, nosql benchmarking suite. | nosqlbench | 190 |
 | 36 |  [cassandra-data-migrator](https://github.com/datastax/cassandra-data-migrator) | Cassandra Data Migrator - Migrate &amp; Validate data between origin and target Apache Cassandra®-compatible clusters. | datastax | 40 |
-| 37 |  [xxl-job](https://github.com/xuxueli/xxl-job) | A distributed task scheduling framework.（分布式任务调度平台XXL-JOB） | xuxueli | 30711 |
-| 38 |  [dataease](https://github.com/dataease/dataease) | 🔥 人人可用的开源 BI 工具，数据可视化神器。An open-source BI tool alternative to Tableau. | dataease | 24781 |
+| 37 |  [xxl-job](https://github.com/xuxueli/xxl-job) | A distributed task scheduling framework.（分布式任务调度平台XXL-JOB） | xuxueli | 30710 |
+| 38 |  [dataease](https://github.com/dataease/dataease) | 🔥 人人可用的开源 BI 工具，数据可视化神器。An open-source BI tool alternative to Tableau. | dataease | 24782 |
 | 39 |  [aws-doc-sdk-examples](https://github.com/awsdocs/aws-doc-sdk-examples) | Welcome to the AWS Code Examples Repository.  This repo contains code examples used in the AWS documentation, AWS SDK Developer Guides, and more. For more information, see the Readme.md file below. | awsdocs | 10473 |
 | 40 |  [spring-cloud-kubernetes](https://github.com/spring-cloud/spring-cloud-kubernetes) | Kubernetes integration with Spring Cloud Discovery Client, Configuration, etc... | spring-cloud | 3534 |
-| 41 |  [hertzbeat](https://github.com/apache/hertzbeat) | An AI-powered next-generation open source real-time observability system. | apache | 7497 |
-| 42 |  [frostmourne](https://github.com/AutohomeCorp/frostmourne) | Frostmourne（霜之哀伤监控平台）是基于Elasticsearch, Prometheus, SkyWalking, InfluxDB，Mysql/TiDB，ClickHouse, SqlServer, IoTDB数据的分布式监控报警系统. Monitor &amp; alert &amp; alarm for Elasticsearch，Prometheus data。主要使用springboot2 + vue-element-admin | AutohomeCorp | 1491 |
+| 41 |  [hertzbeat](https://github.com/apache/hertzbeat) | An AI-powered next-generation open source real-time observability system. | apache | 7498 |
+| 42 |  [frostmourne](https://github.com/AutohomeCorp/frostmourne) | Frostmourne（霜之哀伤监控平台）是基于Elasticsearch, Prometheus, SkyWalking, InfluxDB，Mysql/TiDB，ClickHouse, SqlServer, IoTDB数据的分布式监控报警系统. Monitor &amp; alert &amp; alarm for Elasticsearch，Prometheus data。主要使用springboot2 + vue-element-admin | AutohomeCorp | 1490 |
 | 43 |  [iotdb](https://github.com/apache/iotdb) | Apache IoTDB | apache | 6444 |
 | 44 |  [strimzi-kafka-operator](https://github.com/strimzi/strimzi-kafka-operator) | Apache Kafka® running on Kubernetes | strimzi | 5995 |
 | 45 |  [OpensourceDotComDemos](https://github.com/bryantson/OpensourceDotComDemos) | Sample example projects referenced for opensource.com articles | bryantson | 11 |
@@ -1780,17 +1779,17 @@
 | 47 |  [zstack](https://github.com/zstackio/zstack) | ZStack - the open-source IaaS software http://zstack.org (国内用户请至 http://zstack.io) | zstackio | 1400 |
 | 48 |  [loki-logback-appender](https://github.com/loki4j/loki-logback-appender) | Fast and lightweight implementation of Logback appender for Grafana Loki | loki4j | 387 |
 | 49 |  [logback-more-appenders](https://github.com/sndyuk/logback-more-appenders) | Extra appenders for Logback. | sndyuk | 124 |
-| 50 |  [micrometer](https://github.com/micrometer-metrics/micrometer) | An application observability facade for the most popular observability tools. Think SLF4J, but for observability. | micrometer-metrics | 4913 |
+| 50 |  [micrometer](https://github.com/micrometer-metrics/micrometer) | An application observability facade for the most popular observability tools. Think SLF4J, but for observability. | micrometer-metrics | 4912 |
 | 51 |  [mqtt-jmeter](https://github.com/emqx/mqtt-jmeter) | MQTT JMeter Plugin | emqx | 485 |
-| 52 |  [ditaa](https://github.com/stathissideris/ditaa) | ditaa is a small command-line utility that can convert diagrams drawn using ascii art (&#39;drawings&#39; that contain characters that resemble lines like \| / - ), into proper bitmap graphics. | stathissideris | 1046 |
+| 52 |  [ditaa](https://github.com/stathissideris/ditaa) | ditaa is a small command-line utility that can convert diagrams drawn using ascii art (&#39;drawings&#39; that contain characters that resemble lines like \| / - ), into proper bitmap graphics. | stathissideris | 1047 |
 | 53 |  [kubehelper](https://github.com/KubeHelper/kubehelper) | KubeHelper - simplifies many daily Kubernetes cluster tasks through a web interface. Search, analysis, run commands, cron jobs, reports, filters, git synchronization and many more. | KubeHelper | 246 |
 | 54 |  [kayenta](https://github.com/spinnaker/kayenta) | Automated Canary Service | spinnaker | 1302 |
 | 55 |  [performance-tests](https://github.com/thingsboard/performance-tests) | Thingsboard performance tests | thingsboard | 50 |
-| 56 |  [skywalking](https://github.com/apache/skywalking) | APM, Application Performance Monitoring System | apache | 25043 |
-| 57 |  [onedev](https://github.com/theonedev/onedev) | The Unified and Autonomous Development Platform | theonedev | 15403 |
-| 58 |  [apicurio-registry](https://github.com/Apicurio/apicurio-registry) | An API/Schema registry - stores APIs and Schemas. | Apicurio | 970 |
+| 56 |  [skywalking](https://github.com/apache/skywalking) | APM, Application Performance Monitoring System | apache | 25046 |
+| 57 |  [onedev](https://github.com/theonedev/onedev) | The Unified and Autonomous Development Platform | theonedev | 15406 |
+| 58 |  [apicurio-registry](https://github.com/Apicurio/apicurio-registry) | An API/Schema registry - stores APIs and Schemas. | Apicurio | 972 |
 | 59 |  [log-viewer](https://github.com/sevdokimov/log-viewer) | Web UI for viewing logs | sevdokimov | 703 |
-| 60 |  [nacos](https://github.com/alibaba/nacos) | an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications. | alibaba | 33566 |
+| 60 |  [nacos](https://github.com/alibaba/nacos) | an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications. | alibaba | 33568 |
 | 61 |  [gocd](https://github.com/gocd/gocd) | GoCD - Continuous Delivery server main repository | gocd | 7442 |
 | 62 |  [helm-chartmap](https://github.com/melahn/helm-chartmap) | A tool for generating ChartMap dependency reports | melahn | 5 |
 | 63 |  [spinnaker](https://github.com/spinnaker/spinnaker) | Spinnaker is an open source, multi-cloud continuous delivery platform for releasing software changes with high velocity and confidence. | spinnaker | 9823 |
@@ -1798,12 +1797,12 @@
 | 65 |  [nmonvisualizer](https://github.com/nmonvisualizer/nmonvisualizer) | A Java GUI tool for analyzing NMON and other system stats files | nmonvisualizer | 192 |
 | 66 |  [gaia](https://github.com/gaia-app/gaia) | Gaia is a Terraform 🌍 UI for your modules, and self-service infrastructure 👨‍💻 | gaia-app | 1079 |
 | 67 |  [mqtt-cli](https://github.com/hivemq/mqtt-cli) | MQTT CLI is a useful command line interface for connecting various MQTT clients supporting MQTT 5.0 and 3.1.1 | hivemq | 365 |
-| 68 |  [kafka-ui](https://github.com/provectus/kafka-ui) | Open-Source Web UI for Apache Kafka Management | provectus | 12334 |
+| 68 |  [kafka-ui](https://github.com/provectus/kafka-ui) | Open-Source Web UI for Apache Kafka Management | provectus | 12333 |
 | 69 |  [kafdrop](https://github.com/obsidiandynamics/kafdrop) | Kafka Web UI | obsidiandynamics | 6159 |
 | 70 |  [docker-nexus3](https://github.com/sonatype/docker-nexus3) | Dockerized version of Nexus Repo Manager 3 | sonatype | 1660 |
-| 71 |  [thingsboard](https://github.com/thingsboard/thingsboard) | All-in-one IoT Platform - Device management, data collection, processing and visualization. | thingsboard | 22777 |
+| 71 |  [thingsboard](https://github.com/thingsboard/thingsboard) | All-in-one IoT Platform - Device management, data collection, processing and visualization. | thingsboard | 22778 |
 | 72 |  [netdata-java-orchestrator](https://github.com/simartn/netdata-java-orchestrator) | Netdata Java Plugin Daemon | simartn | 26 |
-| 73 |  [keycloak](https://github.com/keycloak/keycloak) | Open Source Identity and Access Management For Modern Applications and Services | keycloak | 38337 |
+| 73 |  [keycloak](https://github.com/keycloak/keycloak) | Open Source Identity and Access Management For Modern Applications and Services | keycloak | 38349 |
 | 74 |  [cosbench](https://github.com/intel-cloud/cosbench) | a benchmark tool for cloud object storage service | intel-cloud | 596 |
 | 75 |  [athenz](https://github.com/AthenZ/athenz) | Open source platform for X.509 certificate based service authentication and fine grained access control in dynamic infrastructures. Athenz supports provisioning and configuration (centralized authorization) use cases as well as serving/runtime (decentralized authorization) use cases. | AthenZ | 1016 |
 | 76 |  [sematext-logsene-android](https://github.com/sematext/sematext-logsene-android) | Sematext Logs Client Library for Android | sematext | 22 |
@@ -1816,11 +1815,11 @@
 | 83 |  [ansible-plugin](https://github.com/jenkinsci/ansible-plugin) | Jenkins Ansible plugin | jenkinsci | 233 |
 | 84 |  [kairosdb](https://github.com/kairosdb/kairosdb) | Fast scalable time series database | kairosdb | 1756 |
 | 85 |  [opentsdb](https://github.com/OpenTSDB/opentsdb) | A scalable, distributed Time Series Database. | OpenTSDB | 5064 |
-| 86 |  [freeotp-android](https://github.com/freeotp/freeotp-android) |  | freeotp | 1690 |
+| 86 |  [freeotp-android](https://github.com/freeotp/freeotp-android) |  | freeotp | 1689 |
 | 87 |  [Bastillion](https://github.com/Loophole-LLC/Bastillion) | Bastillion gives you a clean, browser-based way to manage SSH access across all your systems—like a bastion host with a friendly dashboard. | Loophole-LLC | 3560 |
 | 88 |  [ItopEnterprise](https://github.com/michael71/ItopEnterprise) | Android Application for the IT Service Management Tool iTop - see www.combodo.com. License GPLv3 | michael71 | 17 |
-| 89 |  [elasticsearch](https://github.com/elastic/elasticsearch) | Free and Open Source, Distributed, RESTful Search Engine | elastic | 79488 |
-| 90 |  [logstash](https://github.com/elastic/logstash) | Logstash - transport and process your logs, events, or other data | elastic | 14988 |
+| 89 |  [elasticsearch](https://github.com/elastic/elasticsearch) | Free and Open Source, Distributed, RESTful Search Engine | elastic | 79490 |
+| 90 |  [logstash](https://github.com/elastic/logstash) | Logstash - transport and process your logs, events, or other data | elastic | 14987 |
 | 91 |  [cloudstack](https://github.com/apache/cloudstack) | Apache CloudStack is an opensource Infrastructure as a Service (IaaS) cloud computing platform | apache | 3148 |
 | 92 |  [TProfiler](https://github.com/alibaba/TProfiler) | TProfiler是一个可以在生产环境长期使用的性能分析工具 | alibaba | 2364 |
 
@@ -1829,21 +1828,21 @@
 ## JavaScript
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [OpenClash](https://github.com/vernesong/OpenClash) | A Clash Client For OpenWrt | vernesong | 28530 |
-| 2 |  [Cloudflare-proxy](https://github.com/eooce/Cloudflare-proxy) | Running VLESS + trojan + shadowsocks on cloudflare workers and snippets..........在workers或snippets上部署vless/trojan/shadowsocks代理节点，主流客户端一键订阅 | eooce | 3138 |
-| 3 |  [certd](https://github.com/certd/certd) | 开源SSL证书管理工具；全自动证书申请、更新、续期；通配符证书，泛域名证书申请；证书自动化部署到阿里云、腾讯云、主机、群晖、宝塔；https证书，pfx证书，der证书，TLS证书，nginx证书自动续签自动部署 | certd | 5174 |
+| 1 |  [OpenClash](https://github.com/vernesong/OpenClash) | A Clash Client For OpenWrt | vernesong | 28537 |
+| 2 |  [Cloudflare-proxy](https://github.com/eooce/Cloudflare-proxy) | Running VLESS + trojan + shadowsocks on cloudflare workers and snippets..........在workers或snippets上部署vless/trojan/shadowsocks代理节点，主流客户端一键订阅 | eooce | 3142 |
+| 3 |  [certd](https://github.com/certd/certd) | 开源SSL证书管理工具；全自动证书申请、更新、续期；通配符证书，泛域名证书申请；证书自动化部署到阿里云、腾讯云、主机、群晖、宝塔；https证书，pfx证书，der证书，TLS证书，nginx证书自动续签自动部署 | certd | 5175 |
 | 4 |  [katello](https://github.com/Katello/katello) | Katello integrates open source systems management tools into a single solution for controlling the lifecycle of your machines. | Katello | 428 |
 | 5 |  [semantic-release](https://github.com/semantic-release/semantic-release) | 📦🚀 Fully automated version management and package publishing | semantic-release | 24231 |
 | 6 |  [webhook.site](https://github.com/webhooksite/webhook.site) | ⚓️ Easily test HTTP webhooks with this handy tool that displays requests instantly. | webhooksite | 6832 |
 | 7 |  [portainer-backup](https://github.com/dockur/portainer-backup) | Portainer Backup Utility | dockur | 139 |
-| 8 |  [uni-app](https://github.com/dcloudio/uni-app) | A cross-platform framework using Vue.js | dcloudio | 41700 |
+| 8 |  [uni-app](https://github.com/dcloudio/uni-app) | A cross-platform framework using Vue.js | dcloudio | 41701 |
 | 9 |  [repolinter](https://github.com/todogroup/repolinter) | Repolinter, The Open Source Repository Linter | todogroup | 466 |
 | 10 |  [actions-setup-cekit](https://github.com/cekit/actions-setup-cekit) | Setup your GitHub Actions workflow with Container Evolution Kit (CEKit) | cekit | 4 |
 | 11 |  [dingtalk-stream-sdk-nodejs](https://github.com/open-dingtalk/dingtalk-stream-sdk-nodejs) | Nodejs SDK for DingTalk Stream Mode API, Compared with the webhook mode, it is easier to access the DingTalk chatbot | open-dingtalk | 42 |
 | 12 |  [action-tmate](https://github.com/mxschmitt/action-tmate) | Debug your GitHub Actions via SSH by using tmate to get access to the runner system itself. | mxschmitt | 3595 |
 | 13 |  [github-openvpn-connect-action](https://github.com/kota65535/github-openvpn-connect-action) | GitHub Action for connecting to OpenVPN server. | kota65535 | 125 |
-| 14 |  [webpack](https://github.com/webpack/webpack) | A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through &#34;loaders&#34;, modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff. | webpack | 66042 |
-| 15 |  [mdx](https://github.com/mdx-js/mdx) | Markdown for the component era | mdx-js | 19888 |
+| 14 |  [webpack](https://github.com/webpack/webpack) | A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through &#34;loaders&#34;, modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff. | webpack | 66021 |
+| 15 |  [mdx](https://github.com/mdx-js/mdx) | Markdown for the component era | mdx-js | 19889 |
 | 16 |  [gitlab-runner-action](https://github.com/edersonbrilhante/gitlab-runner-action) | GitHub Action to run your own GitLab Runner inside a GitHub Runner | edersonbrilhante | 10 |
 | 17 |  [examples](https://github.com/serverless/examples) | Serverless Examples – A collection of boilerplates and examples of serverless architectures built with the Serverless Framework on AWS Lambda, Microsoft Azure, Google Cloud Functions, and more. | serverless | 11518 |
 | 18 |  [serverless](https://github.com/serverless/serverless) | ⚡ Serverless Framework – Effortlessly build apps that auto-scale, incur zero costs when idle, and require minimal maintenance using AWS Lambda and other managed cloud services. | serverless | 46937 |
@@ -1853,7 +1852,7 @@
 | 22 |  [payload-info-action](https://github.com/Dovyski/payload-info-action) | Github Action to extract info from the webhook payload object using jq filters. | Dovyski | 6 |
 | 23 |  [worldstar](https://github.com/dyatko/worldstar) | Generates world map chart of GitHub stargazers | dyatko | 36 |
 | 24 |  [grpcui](https://github.com/fullstorydev/grpcui) | An interactive web UI for gRPC, along the lines of postman | fullstorydev | 5938 |
-| 25 |  [shields](https://github.com/badges/shields) | Concise, consistent, and legible badges in SVG and raster format | badges | 27508 |
+| 25 |  [shields](https://github.com/badges/shields) | Concise, consistent, and legible badges in SVG and raster format | badges | 27513 |
 | 26 |  [gitexporter](https://github.com/open-condo-software/gitexporter) | Make some private GitHub repo directories public | open-condo-software | 88 |
 | 27 |  [git2consul](https://github.com/breser/git2consul) | Mirrors the contents of a git repository into Consul KVs. | breser | 766 |
 | 28 |  [keyserver](https://github.com/mailvelope/keyserver) | A simple OpenPGP public key server that validates email address ownership of uploaded keys. | mailvelope | 484 |
@@ -1862,51 +1861,51 @@
 | 31 |  [webvirtcloud-docker](https://github.com/MuratovAS/webvirtcloud-docker) | WebVirtCloud is virtualization web interface for admins and users | MuratovAS | 8 |
 | 32 |  [saltshaker](https://github.com/yueyongyue/saltshaker) | GUI For SaltStack | yueyongyue | 311 |
 | 33 |  [freeboard](https://github.com/Freeboard/freeboard) | A damn-sexy, open source real-time dashboard builder for IOT and other web mashups. A free open-source alternative to Geckoboard. | Freeboard | 6504 |
-| 34 |  [overcast](https://github.com/andrewchilds/overcast) | Orchestrate VMs from your terminal | andrewchilds | 484 |
+| 34 |  [overcast](https://github.com/andrewchilds/overcast) | Orchestrate VMs from your terminal | andrewchilds | 483 |
 | 35 |  [vizceral](https://github.com/Netflix/vizceral) | WebGL visualization for displaying animated traffic graphs | Netflix | 4100 |
 | 36 |  [pass-web](https://github.com/BenoitZugmeyer/pass-web) | A web interface for pass | BenoitZugmeyer | 28 |
 | 37 |  [vault-action](https://github.com/hashicorp/vault-action) | A GitHub Action that simplifies using HashiCorp Vault™ secrets as build variables. | hashicorp | 515 |
-| 38 |  [node-red](https://github.com/node-red/node-red) | Low-code programming for event-driven applications | node-red | 23970 |
-| 39 |  [webvirtmgr](https://github.com/retspen/webvirtmgr) | WebVirtMgr panel for manage virtual machine | retspen | 2096 |
+| 38 |  [node-red](https://github.com/node-red/node-red) | Low-code programming for event-driven applications | node-red | 23976 |
+| 39 |  [webvirtmgr](https://github.com/retspen/webvirtmgr) | WebVirtMgr panel for manage virtual machine | retspen | 2095 |
 | 40 |  [alpine-chrome](https://github.com/jlandure/alpine-chrome) | Chrome Headless docker images built upon alpine official image | jlandure | 2138 |
 | 41 |  [json2md](https://github.com/IonicaBizau/json2md) | :pushpin: A JSON to Markdown converter. | IonicaBizau | 655 |
 | 42 |  [hacknical](https://github.com/ecmadao/hacknical) | Hacknical, hacker &amp; technical. A website for GitHub user to make a better resume. | ecmadao | 1542 |
 | 43 |  [git-cz](https://github.com/streamich/git-cz) | Semantic Git commits | streamich | 1880 |
 | 44 |  [splunk-3D-graph-network-topology-viz](https://github.com/splunk/splunk-3D-graph-network-topology-viz) | Plot relationships between objects with force directed graph based on ThreeJS/WebGL. | splunk | 28 |
 | 45 |  [kr8s](https://github.com/oslabs-beta/kr8s) | Docker/Kubernetes Visualization Tool | oslabs-beta | 132 |
-| 46 |  [OpenLens](https://github.com/MuhammedKalkan/OpenLens) | OpenLens Binary Build Repository | MuhammedKalkan | 4461 |
+| 46 |  [OpenLens](https://github.com/MuhammedKalkan/OpenLens) | OpenLens Binary Build Repository | MuhammedKalkan | 4460 |
 | 47 |  [cerebro](https://github.com/lmenezes/cerebro) |  | lmenezes | 5599 |
 | 48 |  [screenity](https://github.com/alyssaxuu/screenity) | The free and privacy-friendly screen recorder with no limits 🎥 | alyssaxuu | 19056 |
 | 49 |  [bce-client](https://github.com/baidubce/bce-client) | 百度云-客户端 | baidubce | 5 |
-| 50 |  [wekan](https://github.com/wekan/wekan) | FLOSS kanban, built with Meteor. Official Public Support at GitHub issues only. Official Private Pre-Paid Support at https://wekan.fi/commercial-support/ only. Translation PRs to imports/i18n/data/en.i18n.json, other translations at https://app.transifex.com/wekan/wekan . No telemetry. | wekan | 21189 |
+| 50 |  [wekan](https://github.com/wekan/wekan) | FLOSS kanban, built with Meteor. Official Public Support at GitHub issues only. Official Private Pre-Paid Support at https://wekan.fi/commercial-support/ only. Translation PRs to imports/i18n/data/en.i18n.json, other translations at https://app.transifex.com/wekan/wekan . No telemetry. | wekan | 21190 |
 | 51 |  [docsify-mermaid-zoom](https://github.com/corentinleberre/docsify-mermaid-zoom) | A simple Docsify plugin enabling zoom in mermaid diagrams | corentinleberre | 23 |
 | 52 |  [mermaid-docsify](https://github.com/Leward/mermaid-docsify) | A plugin to render mermaid diagrams in docsify | Leward | 88 |
 | 53 |  [skooner](https://github.com/skooner-k8s/skooner) | Simple Kubernetes real-time dashboard and management. | skooner-k8s | 1445 |
-| 54 |  [dockerlabs](https://github.com/collabnix/dockerlabs) | Docker  - Beginners \| Intermediate \| Advanced | collabnix | 8036 |
+| 54 |  [dockerlabs](https://github.com/collabnix/dockerlabs) | Docker  - Beginners \| Intermediate \| Advanced | collabnix | 8037 |
 | 55 |  [boot4go-etcdv3-browser](https://github.com/gohutool/boot4go-etcdv3-browser) | a Etcd client with javascipt | gohutool | 112 |
 | 56 |  [docute](https://github.com/egoist/docute) | 📚 Effortless documentation, done right. | egoist | 3792 |
-| 57 |  [smashing](https://github.com/Smashing/smashing) | The exceptionally handsome dashboard framework in Ruby and Coffeescript. | Smashing | 3295 |
-| 58 |  [mermaid-cli](https://github.com/mermaid-js/mermaid-cli) | Command line tool for the Mermaid library | mermaid-js | 5225 |
+| 57 |  [smashing](https://github.com/Smashing/smashing) | The exceptionally handsome dashboard framework in Ruby and Coffeescript. | Smashing | 3293 |
+| 58 |  [mermaid-cli](https://github.com/mermaid-js/mermaid-cli) | Command line tool for the Mermaid library | mermaid-js | 5226 |
 | 59 |  [citizen](https://github.com/outsideris/citizen) | A Private Terraform Module/Provider Registry | outsideris | 650 |
-| 60 |  [nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | Docker container for managing Nginx proxy hosts with a simple, powerful interface | NginxProxyManager | 35016 |
+| 60 |  [nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | Docker container for managing Nginx proxy hosts with a simple, powerful interface | NginxProxyManager | 35024 |
 | 61 |  [spice-web-client](https://github.com/eyeos/spice-web-client) | A full featured and high performance SPICE web client written in Javascript and HTML5 | eyeos | 318 |
 | 62 |  [postcat](https://github.com/Postcatlab/postcat) | Postcat 是一个可扩展的 API 工具平台。集合基础的 API 管理和测试功能，并且可以通过插件简化你的 API 开发工作，让你可以更快更好地创建 API。An extensible API tool. | Postcatlab | 5525 |
 | 63 |  [TDengineGUI](https://github.com/ericyangpan/TDengineGUI) | A simple TDengine DeskTop Manager | ericyangpan | 92 |
 | 64 |  [Kubricks](https://github.com/kubricksllc/Kubricks) | Visualizer/troubleshooting tool for single Kubernetes clusters | kubricksllc | 132 |
 | 65 |  [apisix-acme](https://github.com/TMaize/apisix-acme) | apisix acme tool, support 2.x and 3.x | TMaize | 31 |
 | 66 |  [decap-cms](https://github.com/decaporg/decap-cms) | A Git-based CMS for static site generators (formerly Netlify CMS) | decaporg | 19514 |
-| 67 |  [stackedit](https://github.com/benweet/stackedit) | In-browser Markdown editor | benweet | 23119 |
-| 68 |  [editor.md](https://github.com/pandao/editor.md) | The open source embeddable online markdown editor (component). | pandao | 14309 |
-| 69 |  [openwrt-packages](https://github.com/kenzok8/openwrt-packages) | openwrt常用软件包 | kenzok8 | 7205 |
+| 67 |  [stackedit](https://github.com/benweet/stackedit) | In-browser Markdown editor | benweet | 23120 |
+| 68 |  [editor.md](https://github.com/pandao/editor.md) | The open source embeddable online markdown editor (component). | pandao | 14306 |
+| 69 |  [openwrt-packages](https://github.com/kenzok8/openwrt-packages) | openwrt常用软件包 | kenzok8 | 7207 |
 | 70 |  [piechart-panel](https://github.com/grafana/piechart-panel) | Pie Chart Panel Plugin | grafana | 154 |
 | 71 |  [onedrive-cli](https://github.com/lionello/onedrive-cli) | Command line interface and MCP for OneDrive | lionello | 180 |
 | 72 |  [k8-web-terminal](https://github.com/jcops/k8-web-terminal) | 一个k8s web终端连接工具，在前后端分离或未分离项目中心中，也可以把此项目无缝集成，开箱即用。 | jcops | 134 |
 | 73 |  [gitlab-alerts](https://github.com/ealexhaywood/gitlab-alerts) | GitLab Integration for Prometheus Alertmanager | ealexhaywood | 5 |
-| 74 |  [reverse-shell-generator](https://github.com/0dayCTF/reverse-shell-generator) | Hosted Reverse Shell generator with a ton of functionality. -- (Great for CTFs) | 0dayCTF | 4144 |
+| 74 |  [reverse-shell-generator](https://github.com/0dayCTF/reverse-shell-generator) | Hosted Reverse Shell generator with a ton of functionality. -- (Great for CTFs) | 0dayCTF | 4146 |
 | 75 |  [kube-ops-view](https://github.com/hjacobs/kube-ops-view) | Kubernetes Operational View - read-only system dashboard for multiple K8s clusters | hjacobs | 1833 |
 | 76 |  [7zip-binaries](https://github.com/Alex-Kondakov/7zip-binaries) | Standalone 7-Zip binaries for Mac, Linux and Windows | Alex-Kondakov | 9 |
 | 77 |  [vtop](https://github.com/MrRio/vtop) | Wow such top. So stats. More better than regular top. | MrRio | 4171 |
-| 78 |  [uptime-kuma](https://github.com/louislam/uptime-kuma) | A fancy self-hosted monitoring tool | louislam | 95437 |
+| 78 |  [uptime-kuma](https://github.com/louislam/uptime-kuma) | A fancy self-hosted monitoring tool | louislam | 95475 |
 | 79 |  [terraform-ui](https://github.com/derBroBro/terraform-ui) | A simple WebUI for terraform.io | derBroBro | 67 |
 | 80 |  [rclone-webui-react](https://github.com/rclone/rclone-webui-react) | A full fledged UI for the rclone cloud sync tool | rclone | 1556 |
 | 81 |  [AlloyTimer](https://github.com/AlloyTeam/AlloyTimer) | AlloyTimer定时器 - 番茄工作法的时间管理应用 | AlloyTeam | 201 |
@@ -1926,15 +1925,15 @@
 | 95 |  [etcd-adminer](https://github.com/srimaln91/etcd-adminer) | A web based management UI for ETCD | srimaln91 | 12 |
 | 96 |  [cmdb](https://github.com/voilet/cmdb) | cmdb saltstack | voilet | 1061 |
 | 97 |  [etcd-browser](https://github.com/henszey/etcd-browser) | A quick and easy way to view/edit basic keys in etcd. | henszey | 682 |
-| 98 |  [sweetalert2](https://github.com/sweetalert2/sweetalert2) | ✨ A beautiful, responsive, highly customizable and accessible (WAI-ARIA) replacement for JavaScript&#39;s popup boxes. Zero dependencies. 🇺🇦🇪🇺 | sweetalert2 | 18100 |
-| 99 |  [Echo-Server](https://github.com/Ealenn/Echo-Server) | REST Server Tests (Echo-Server) API / Docker / Kubernetes / Helm | Ealenn | 331 |
-| 100 |  [goldpinger](https://github.com/bloomberg/goldpinger) | Debugging tool for Kubernetes which tests and displays connectivity between nodes in the cluster. | bloomberg | 2746 |
-| 101 |  [AriaNg](https://github.com/mayswind/AriaNg) | AriaNg, a modern web frontend making aria2 easier to use. | mayswind | 13301 |
-| 102 |  [jsdelivr](https://github.com/jsdelivr/jsdelivr) | A free, fast, and reliable Open Source CDN for npm, GitHub, Javascript, and ESM | jsdelivr | 6448 |
-| 103 |  [lighthouse](https://github.com/GoogleChrome/lighthouse) | Automated auditing, performance metrics, and best practices for the web. | GoogleChrome | 31359 |
+| 98 |  [sweetalert2](https://github.com/sweetalert2/sweetalert2) | ✨ A beautiful, responsive, highly customizable and accessible (WAI-ARIA) replacement for JavaScript&#39;s popup boxes. Zero dependencies. 🇺🇦🇪🇺 | sweetalert2 | 18101 |
+| 99 |  [Echo-Server](https://github.com/Ealenn/Echo-Server) | REST Server Tests (Echo-Server) API / Docker / Kubernetes / Helm | Ealenn | 330 |
+| 100 |  [goldpinger](https://github.com/bloomberg/goldpinger) | Debugging tool for Kubernetes which tests and displays connectivity between nodes in the cluster. | bloomberg | 2747 |
+| 101 |  [AriaNg](https://github.com/mayswind/AriaNg) | AriaNg, a modern web frontend making aria2 easier to use. | mayswind | 13300 |
+| 102 |  [jsdelivr](https://github.com/jsdelivr/jsdelivr) | A free, fast, and reliable Open Source CDN for npm, GitHub, Javascript, and ESM | jsdelivr | 6450 |
+| 103 |  [lighthouse](https://github.com/GoogleChrome/lighthouse) | Automated auditing, performance metrics, and best practices for the web. | GoogleChrome | 31363 |
 | 104 |  [push-bot](https://github.com/tans/push-bot) | 实现推送消息到微信个人和群 | tans | 372 |
 | 105 |  [PrometheusAlert](https://github.com/feiyu563/PrometheusAlert) | Prometheus Alert是开源的运维告警中心消息转发系统,支持主流的监控系统Prometheus,Zabbix,日志系统Graylog和数据可视化系统Grafana发出的预警消息,支持钉钉,微信,华为云短信,腾讯云短信,腾讯云电话,阿里云短信,阿里云电话等 | feiyu563 | 3352 |
-| 106 |  [elasticsearch-HQ](https://github.com/ElasticHQ/elasticsearch-HQ) | Monitoring and Management Web Application for ElasticSearch instances and clusters. | ElasticHQ | 4987 |
+| 106 |  [elasticsearch-HQ](https://github.com/ElasticHQ/elasticsearch-HQ) | Monitoring and Management Web Application for ElasticSearch instances and clusters. | ElasticHQ | 4988 |
 | 107 |  [spekt8](https://github.com/spekt8/spekt8) | Visualize your Kubernetes cluster in real time | spekt8 | 740 |
 | 108 |  [svg-term-cli](https://github.com/marionebl/svg-term-cli) | Share terminal sessions via SVG and CSS | marionebl | 4250 |
 | 109 |  [helm-github](https://github.com/web-seven/helm-github) | Helm plugin for install charts from Github Releases | web-seven | 14 |
@@ -1942,27 +1941,27 @@
 | 111 |  [xlskubectl](https://github.com/learnk8s/xlskubectl) | xlskubectl — a spreadsheet to control your Kubernetes cluster | learnk8s | 2003 |
 | 112 |  [kubetools](https://github.com/collabnix/kubetools) | Kubetools - Curated List of Kubernetes Tools | collabnix | 3496 |
 | 113 |  [markdownload](https://github.com/deathau/markdownload) | A Firefox and Google Chrome extension to clip websites and download them into a readable markdown file. | deathau | 4074 |
-| 114 |  [FastGithub](https://github.com/RC1844/FastGithub) | 快速跳转GitHub镜像网站、镜像克隆下载的猴油脚本 | RC1844 | 601 |
-| 115 |  [asciinema-player](https://github.com/asciinema/asciinema-player) | Web player for terminal session recordings and live streams | asciinema | 2941 |
-| 116 |  [Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | The iconic SVG, font, and CSS toolkit | FortAwesome | 77077 |
+| 114 |  [FastGithub](https://github.com/RC1844/FastGithub) | 快速跳转GitHub镜像网站、镜像克隆下载的猴油脚本 | RC1844 | 602 |
+| 115 |  [asciinema-player](https://github.com/asciinema/asciinema-player) | Web player for terminal session recordings and live streams | asciinema | 2942 |
+| 116 |  [Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | The iconic SVG, font, and CSS toolkit | FortAwesome | 77078 |
 | 117 |  [e3w](https://github.com/soyking/e3w) | etcd v3 Web UI | soyking | 580 |
 | 118 |  [etcdkeeper](https://github.com/evildecay/etcdkeeper) | web ui client for etcd | evildecay | 1427 |
 | 119 |  [k8s-ubuntu-desktop](https://github.com/jmcdice/k8s-ubuntu-desktop) | Web Based (novnc) Ubuntu Linux Desktop (Mate) for Kubernetes | jmcdice | 15 |
 | 120 |  [cassandra-web](https://github.com/orzhaha/cassandra-web) | cassandra web ui | orzhaha | 95 |
-| 121 |  [AnotherRedisDesktopManager](https://github.com/qishibo/AnotherRedisDesktopManager) | 🚀🚀🚀A faster, better and more stable Redis desktop manager [GUI client], compatible with Linux, Windows, Mac. | qishibo | 34872 |
+| 121 |  [AnotherRedisDesktopManager](https://github.com/qishibo/AnotherRedisDesktopManager) | 🚀🚀🚀A faster, better and more stable Redis desktop manager [GUI client], compatible with Linux, Windows, Mac. | qishibo | 34873 |
 | 122 |  [redis-ui](https://github.com/patrikx3/redis-ui) | 📡 P3X Redis UI: A highly functional and convenient database GUI that fits in your pocket, accessible on both responsive web and desktop applications. | patrikx3 | 811 |
 | 123 |  [kubelive](https://github.com/ameerthehacker/kubelive) | kubectl tool reinvented to be more reactive and interactive :fire: | ameerthehacker | 606 |
 | 124 |  [FlyFish](https://github.com/CloudWise-OpenSource/FlyFish) | FlyFish is a data visualization coding platform. We can create a data model quickly in a simple way, and quickly generate a set of data visualization solutions by dragging. | CloudWise-OpenSource | 962 |
-| 125 |  [ChromeAppHeroes](https://github.com/zhaoolee/ChromeAppHeroes) | 🌈谷粒-Chrome插件英雄榜, 为优秀的Chrome插件写一本中文说明书, 让Chrome插件英雄们造福人类~  ChromePluginHeroes, Write a Chinese manual for the excellent Chrome plugin, let the Chrome plugin heroes benefit the human~ 公众号「0加1」同步更新 | zhaoolee | 25971 |
+| 125 |  [ChromeAppHeroes](https://github.com/zhaoolee/ChromeAppHeroes) | 🌈谷粒-Chrome插件英雄榜, 为优秀的Chrome插件写一本中文说明书, 让Chrome插件英雄们造福人类~  ChromePluginHeroes, Write a Chinese manual for the excellent Chrome plugin, let the Chrome plugin heroes benefit the human~ 公众号「0加1」同步更新 | zhaoolee | 25973 |
 | 126 |  [spug](https://github.com/openspug/spug) | Spug is a lightweight agent-free automatic operation and maintenance platform designed for small and medium-sized enterprises. It integrates host management, host batch execution, host online terminal, file management, application release and deployment, pipelines, online task planning, configuration center, monitoring, alarm and so on. | openspug | 11131 |
-| 127 |  [edex-ui](https://github.com/GitSquared/edex-ui) | A cross-platform, customizable science fiction terminal emulator with advanced monitoring &amp; touchscreen support. | GitSquared | 45028 |
+| 127 |  [edex-ui](https://github.com/GitSquared/edex-ui) | A cross-platform, customizable science fiction terminal emulator with advanced monitoring &amp; touchscreen support. | GitSquared | 45032 |
 | 128 |  [markdown-viewer](https://github.com/eolinker/markdown-viewer) | 超轻量级的Markdown文档展示系统，仅需几行代码配置，即可将Markdown文档包装成带目录层级的网站，方便人员查看。可用于快速构建企业帮助文档、博客、教程、图片站等等。目前已用于支持eoLinker旗下所有帮助文档。 | eolinker | 12 |
 | 129 |  [yapi](https://github.com/YMFE/yapi) | YApi 是一个可本地部署的、打通前后端及QA的、可视化的接口管理平台 | YMFE | 27676 |
 | 130 |  [DownGit](https://github.com/MinhasKamal/DownGit) | Create GitHub Resource Download Link | MinhasKamal | 2280 |
 | 131 |  [kubeview](https://github.com/benc-uk/kubeview) | KubeView is a Kubernetes cluster visualization tool that provides a graphical representation of your cluster&#39;s resources and their relationships | benc-uk | 1222 |
 | 132 |  [elastalert-kibana-plugin](https://github.com/bitsensor/elastalert-kibana-plugin) | ElastAlert Kibana Plugin | bitsensor | 547 |
 | 133 |  [hwamei](https://github.com/tlikai/hwamei) | 企业微信webhook，企业微信群机器人webhook，支持Github、Gitlab、Sentry等Webhook | tlikai | 199 |
-| 134 |  [gridstudio](https://github.com/ricklamers/gridstudio) | Grid studio is a web-based application for data science with full integration of open source data science frameworks and languages. | ricklamers | 8799 |
+| 134 |  [gridstudio](https://github.com/ricklamers/gridstudio) | Grid studio is a web-based application for data science with full integration of open source data science frameworks and languages. | ricklamers | 8798 |
 | 135 |  [ui-for-docker](https://github.com/kevana/ui-for-docker) | A web interface for Docker, formerly known as DockerUI. This repo is not maintained | kevana | 5054 |
 | 136 |  [linux-dash](https://github.com/tariqbuilds/linux-dash) | A beautiful web dashboard for Linux | tariqbuilds | 10571 |
 | 137 |  [top-flows](https://github.com/sflow-rt/top-flows) | Real-time top network flows | sflow-rt | 3 |
@@ -1989,14 +1988,14 @@
 | 158 |  [PromAnsible](https://github.com/cloudfirst/PromAnsible) | PromAnsible, 集成了Prometheuse(基于时间序列数据的服务监控系统)和Ansible(超级简单好用的IT自动化系统)，并通过事件报警机制把二者紧密的结合在一起，并配以简单易用的WebUI，真正实现了监控-报警-处理一条龙的全自动化服务。 | cloudfirst | 197 |
 | 159 |  [alignak-backend](https://github.com/Alignak-monitoring-contrib/alignak-backend) | Backend for alignak (REST API for configuration, retention, livestate, logs) based on Python Eve | Alignak-monitoring-contrib | 11 |
 | 160 |  [aria-ng-gui](https://github.com/Xmader/aria-ng-gui) | 一个 Aria2 图形界面客户端 \| An Aria2 GUI for Windows &amp; Linux &amp; MacOS | Xmader | 2023 |
-| 161 |  [FIR](https://github.com/certsocietegenerale/FIR) | Fast Incident Response | certsocietegenerale | 2055 |
-| 162 |  [mapscii](https://github.com/rastapasta/mapscii) | 🗺  MapSCII is a Braille &amp; ASCII world map renderer for your console - enter =&amp;gt; telnet mapscii.me &amp;lt;= on Mac (brew install telnet) and Linux, connect with PuTTY on Windows | rastapasta | 9297 |
+| 161 |  [FIR](https://github.com/certsocietegenerale/FIR) | Fast Incident Response | certsocietegenerale | 2056 |
+| 162 |  [mapscii](https://github.com/rastapasta/mapscii) | 🗺  MapSCII is a Braille &amp; ASCII world map renderer for your console - enter =&amp;gt; telnet mapscii.me &amp;lt;= on Mac (brew install telnet) and Linux, connect with PuTTY on Windows | rastapasta | 9298 |
 | 163 |  [sqlpad](https://github.com/sqlpad/sqlpad) | Web-based SQL editor | sqlpad | 5181 |
-| 164 |  [kimchi](https://github.com/kimchi-project/kimchi) | An HTML5 management interface for KVM guests | kimchi-project | 3193 |
+| 164 |  [kimchi](https://github.com/kimchi-project/kimchi) | An HTML5 management interface for KVM guests | kimchi-project | 3192 |
 | 165 |  [molten](https://github.com/martinhoefling/molten) | Molten is a WebUI for the REST API exposed by Saltstack. | martinhoefling | 204 |
 | 166 |  [angular-alerta-webui](https://github.com/alerta/angular-alerta-webui) | Alerta Web UI 6.0 (DEPRECATED) - See latest version Web UI 7.0 | alerta | 69 |
 | 167 |  [d3-flame-graph](https://github.com/spiermar/d3-flame-graph) | A D3.js plugin that produces flame graphs from hierarchical data. | spiermar | 983 |
-| 168 |  [brackets](https://github.com/adobe/brackets) | An open source code editor for the web, written in JavaScript, HTML and CSS. | adobe | 32950 |
+| 168 |  [brackets](https://github.com/adobe/brackets) | An open source code editor for the web, written in JavaScript, HTML and CSS. | adobe | 32948 |
 | 169 |  [dashing](https://github.com/Shopify/dashing) | The exceptionally handsome dashboard framework in Ruby and Coffeescript. | Shopify | 10889 |
 | 170 |  [WeApp-Password](https://github.com/LCTT/WeApp-Password) | 运维密码微信小程序 | LCTT | 125 |
 | 171 |  [fail2web](https://github.com/Sean-Der/fail2web) | a fail2ban GUI powered by fail2rest | Sean-Der | 578 |
@@ -2009,8 +2008,8 @@
 | 178 |  [cli-dashboard](https://github.com/graylog-labs/cli-dashboard) | A Graylog stream dashboard that runs in your shell. | graylog-labs | 217 |
 | 179 |  [openstack-logstash](https://github.com/godaddy/openstack-logstash) | Logstash and Kibana configs for OpenStack Havana | godaddy | 37 |
 | 180 |  [flapjack.io](https://github.com/flapjack/flapjack.io) | flapjack.io content | flapjack | 3 |
-| 181 |  [docsify](https://github.com/docsifyjs/docsify) | 🃏 A magical documentation site generator. | docsifyjs | 31633 |
-| 182 |  [graphite-web](https://github.com/graphite-project/graphite-web) | A highly scalable real-time graphing system | graphite-project | 6143 |
+| 181 |  [docsify](https://github.com/docsifyjs/docsify) | 🃏 A magical documentation site generator. | docsifyjs | 31631 |
+| 182 |  [graphite-web](https://github.com/graphite-project/graphite-web) | A highly scalable real-time graphing system | graphite-project | 6144 |
 | 183 |  [statsd](https://github.com/statsd/statsd) | Daemon for easy but powerful stats aggregation | statsd | 18081 |
 | 184 |  [vector](https://github.com/Netflix/vector) | Vector is an on-host performance monitoring framework which exposes hand picked high resolution metrics to every engineer’s browser. | Netflix | 3559 |
 | 185 |  [cabot](https://github.com/arachnys/cabot) | Self-hosted, easily-deployable monitoring and alerts service - like a lightweight PagerDuty | arachnys | 5669 |
@@ -2022,7 +2021,7 @@
 | 191 |  [jit](https://github.com/philogb/jit) | The JavaScript InfoVis Toolkit provides tools for creating Interactive Data Visualizations for the Web | philogb | 1500 |
 | 192 |  [protovis](https://github.com/mbostock/protovis) | A visualization toolkit for JavaScript using SVG. | mbostock | 625 |
 | 193 |  [csclient](https://github.com/ragnar-johannsson/csclient) | CloudStack API client for Node.js | ragnar-johannsson | 7 |
-| 194 |  [noVNC](https://github.com/novnc/noVNC) | VNC client web application | novnc | 14284 |
+| 194 |  [noVNC](https://github.com/novnc/noVNC) | VNC client web application | novnc | 14286 |
 | 195 |  [gopro-hls](https://github.com/kschzt/gopro-hls) | HTTP Live Streaming front end for GoPro: Combines a multi-file GoPro HLS stream into one steady stream and serves it via HTTP | kschzt | 41 |
 | 196 |  [xac](https://github.com/jonludlam/xac) | Xen API console | jonludlam | 16 |
 | 197 |  [xenapi-jquery](https://github.com/HPieters/xenapi-jquery) | A Xen API XMLRPC jQuery Client Library for working with XenServers (&amp; XCP). | HPieters | 8 |
@@ -2046,8 +2045,8 @@
 | 215 |  [jsonview-chrome](https://github.com/jamiew/jsonview-chrome) | DEPRECATED – Beautify how Chrome displays JSON - port of the Firefox extension. NOT JSONView in the Chrome store | jamiew | 140 |
 | 216 |  [jsoneditor](https://github.com/josdejong/jsoneditor) | A web-based tool to view, edit, format, and validate JSON | josdejong | 12269 |
 | 217 |  [angular-schema-form](https://github.com/json-schema-form/angular-schema-form) | Generate forms from a JSON schema, with AngularJS! | json-schema-form | 2451 |
-| 218 |  [three.js](https://github.com/mrdoob/three.js) | JavaScript 3D Library. | mrdoob | 120915 |
-| 219 |  [json-editor](https://github.com/jdorn/json-editor) | JSON Schema Based Editor | jdorn | 5808 |
+| 218 |  [three.js](https://github.com/mrdoob/three.js) | JavaScript 3D Library. | mrdoob | 120988 |
+| 219 |  [json-editor](https://github.com/jdorn/json-editor) | JSON Schema Based Editor | jdorn | 5806 |
 | 220 |  [alpaca](https://github.com/gitana/alpaca) | Alpaca provides the easiest way to generate interactive HTML5 forms for web and mobile applications. It uses JSON Schema and simple Handlebars templates to generate great looking, dynamic user interfaces on top of Twitter Bootstrap, jQuery UI, jQuery Mobile and HTML5. | gitana | 1299 |
 | 221 |  [form](https://github.com/jquery-form/form) | jQuery Form Plugin | jquery-form | 5136 |
 | 222 |  [jquery-serialize-object](https://github.com/macek/jquery-serialize-object) | Converts HTML form into JavaScript object | macek | 1096 |
@@ -2070,13 +2069,13 @@
 | 9 |  [k3s-ansible](https://github.com/timothystewart6/k3s-ansible) | The easiest way to bootstrap a self-hosted High Availability Kubernetes cluster.  A fully automated HA k3s etcd install with kube-vip, MetalLB, and more.  Build. Destroy. Repeat. | timothystewart6 | 3037 |
 | 10 |  [benchmark-operator](https://github.com/cloud-bulldozer/benchmark-operator) | The Chuck Norris of cloud benchmarks | cloud-bulldozer | 309 |
 | 11 |  [kubeasz](https://github.com/easzlab/kubeasz) | 使用Ansible脚本安装K8S集群，介绍组件交互原理，方便直接，不受国内网络环境影响 | easzlab | 11469 |
-| 12 |  [kubespray](https://github.com/kubernetes-sigs/kubespray) | Deploy a Production Ready Kubernetes Cluster | kubernetes-sigs | 18888 |
+| 12 |  [kubespray](https://github.com/kubernetes-sigs/kubespray) | Deploy a Production Ready Kubernetes Cluster | kubernetes-sigs | 18889 |
 | 13 |  [ansible-harden-windows](https://github.com/juju4/ansible-harden-windows) | Ansible role to harden windows system | juju4 | 177 |
 | 14 |  [openssh-formula](https://github.com/saltstack-formulas/openssh-formula) |  | saltstack-formulas | 90 |
 | 15 |  [ansible-role-certbot](https://github.com/CentOS/ansible-role-certbot) |  | CentOS | 4 |
 | 16 |  [ansible-role-baseline](https://github.com/CentOS/ansible-role-baseline) |  | CentOS | 2 |
-| 17 |  [ansible-collection-hardening](https://github.com/dev-sec/ansible-collection-hardening) | This Ansible collection provides battle tested hardening for Linux, SSH, nginx, MySQL | dev-sec | 5571 |
-| 18 |  [netboot.xyz](https://github.com/netbootxyz/netboot.xyz) | Your favorite operating systems in one place.  A network-based bootable operating system installer based on iPXE. | netbootxyz | 12827 |
+| 17 |  [ansible-collection-hardening](https://github.com/dev-sec/ansible-collection-hardening) | This Ansible collection provides battle tested hardening for Linux, SSH, nginx, MySQL | dev-sec | 5573 |
+| 18 |  [netboot.xyz](https://github.com/netbootxyz/netboot.xyz) | Your favorite operating systems in one place.  A network-based bootable operating system installer based on iPXE. | netbootxyz | 12831 |
 | 19 |  [ansible-role-filebeat](https://github.com/geerlingguy/ansible-role-filebeat) | Ansible Role - Filebeat for ELK stack | geerlingguy | 158 |
 
 **[⬆ Back to Index](#-contents)**
@@ -2085,7 +2084,7 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [kubernetes-mixin](https://github.com/kubernetes-sigs/kubernetes-mixin) | A set of Grafana dashboards and Prometheus alerts for Kubernetes. | kubernetes-sigs | 2501 |
-| 2 |  [argocd-example-apps](https://github.com/argoproj/argocd-example-apps) | Example Apps to Demonstrate Argo CD | argoproj | 2216 |
+| 2 |  [argocd-example-apps](https://github.com/argoproj/argocd-example-apps) | Example Apps to Demonstrate Argo CD | argoproj | 2218 |
 | 3 |  [kube-prometheus](https://github.com/prometheus-operator/kube-prometheus) | Use Prometheus to monitor Kubernetes and applications running on Kubernetes | prometheus-operator | 7768 |
 | 4 |  [jsonnet](https://github.com/google/jsonnet) | Jsonnet - The data templating language | google | 7607 |
 
@@ -2103,13 +2102,13 @@
 ## Kotlin
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [NekoBoxForAndroid](https://github.com/MatsuriDayo/NekoBoxForAndroid) | NekoBox for Android / sing-box / universal proxy toolchain for Android | MatsuriDayo | 23697 |
-| 2 |  [v2rayNG](https://github.com/2dust/v2rayNG) | A V2Ray client for Android, support Xray core and v2fly core | 2dust | 67562 |
+| 1 |  [NekoBoxForAndroid](https://github.com/MatsuriDayo/NekoBoxForAndroid) | NekoBox for Android / sing-box / universal proxy toolchain for Android | MatsuriDayo | 23701 |
+| 2 |  [v2rayNG](https://github.com/2dust/v2rayNG) | A V2Ray client for Android, support Xray core and v2fly core | 2dust | 67621 |
 | 3 |  [V2RayNG](https://github.com/v2ray/V2RayNG) | This project is currently discontinued. Please use this code with care and considering adopt it. | v2ray | 294 |
 | 4 |  [helm-maven-plugin](https://github.com/deviceinsight/helm-maven-plugin) | Maven Plugin for Helm Charts | deviceinsight | 48 |
 | 5 |  [docker-compose-viz-mermaid](https://github.com/derlin/docker-compose-viz-mermaid) | Generate beautiful visuals from docker-compose files. The mermaid graph can be exported to PNG, SVG, or edited directly in https://mermaid.live. | derlin | 43 |
 | 6 |  [keel](https://github.com/spinnaker/keel) | Spinnaker&#39;s declarative service | spinnaker | 108 |
-| 7 |  [Magisk](https://github.com/topjohnwu/Magisk) | The Magic Mask for Android | topjohnwu | 64720 |
+| 7 |  [Magisk](https://github.com/topjohnwu/Magisk) | The Magic Mask for Android | topjohnwu | 64741 |
 | 8 |  [microconfig](https://github.com/microconfig/microconfig) | Modern tool for microservice configuration management | microconfig | 320 |
 
 **[⬆ Back to Index](#-contents)**
@@ -2117,17 +2116,17 @@
 ## Lua
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [z.lua](https://github.com/skywind3000/z.lua) | :zap: A new cd command that helps you navigate faster by learning your habits. | skywind3000 | 3148 |
+| 1 |  [z.lua](https://github.com/skywind3000/z.lua) | :zap: A new cd command that helps you navigate faster by learning your habits. | skywind3000 | 3147 |
 | 2 |  [VeryNginx](https://github.com/alexazhou/VeryNginx) | A very powerful and friendly  nginx base on lua-nginx-module( openresty ) which provide WAF, Control Panel, and Dashboards. | alexazhou | 5967 |
 | 3 |  [packer.nvim](https://github.com/wbthomason/packer.nvim) | A use-package inspired plugin manager for Neovim. Uses native packages, supports Luarocks dependencies, written in Lua, allows for expressive config | wbthomason | 8079 |
 | 4 |  [yaml.nvim](https://github.com/cuducos/yaml.nvim) | 🍒 YAML toolkit for Neovim users | cuducos | 235 |
-| 5 |  [OpenWRTInvasion](https://github.com/acecilia/OpenWRTInvasion) | Root shell exploit for several Xiaomi routers: 4A Gigabit, 4A 100M, 4, 4C, 3Gv2, 4Q, miWifi 3C... | acecilia | 1838 |
+| 5 |  [OpenWRTInvasion](https://github.com/acecilia/OpenWRTInvasion) | Root shell exploit for several Xiaomi routers: 4A Gigabit, 4A 100M, 4, 4C, 3Gv2, 4Q, miWifi 3C... | acecilia | 1839 |
 | 6 |  [openstar](https://github.com/starjun/openstar) | lua waf,nginx+lua,openresty,luajit,waf+,cdn,nginx | starjun | 1276 |
 | 7 |  [skywalking-nginx-lua](https://github.com/apache/skywalking-nginx-lua) | The Nginx Lua agent for Apache SkyWalking | apache | 202 |
-| 8 |  [ntopng](https://github.com/ntop/ntopng) | Web-based Traffic and Cybersecurity Network Traffic Monitoring | ntop | 8403 |
-| 9 |  [apisix](https://github.com/apache/apisix) | The Cloud-Native API Gateway and AI Gateway | apache | 17427 |
+| 8 |  [ntopng](https://github.com/ntop/ntopng) | Web-based Traffic and Cybersecurity Network Traffic Monitoring | ntop | 8405 |
+| 9 |  [apisix](https://github.com/apache/apisix) | The Cloud-Native API Gateway and AI Gateway | apache | 17428 |
 | 10 |  [command-t](https://github.com/wincent/command-t) | ⌨️ Fast file navigation for Neovim and Vim | wincent | 2780 |
-| 11 |  [kong](https://github.com/Kong/kong) | 🦍 The API and AI Gateway | Kong | 44475 |
+| 11 |  [kong](https://github.com/Kong/kong) | 🦍 The API and AI Gateway | Kong | 44477 |
 | 12 |  [PhotoStation-Upload-Lr-Plugin](https://github.com/flingo64/PhotoStation-Upload-Lr-Plugin) | Photo StatLr (aka PhotoStation Upload) is a Lightroom Publish and Export Service Plugin that enables the export /publishing of photos and videos from Lr to a Synology Photo Station. It uploads the photos/videos and all required thumbnails. It can download comments and ratings and do a real two-way synch of various metadata (tags, ratings, labels). | flingo64 | 214 |
 | 13 |  [lsyncd](https://github.com/lsyncd/lsyncd) | Lsyncd (Live Syncing Daemon) synchronizes local directories with remote targets | lsyncd | 6078 |
 
@@ -2158,7 +2157,7 @@
 | 4 |  [hubble](https://github.com/cilium/hubble) | Hubble - Network, Service &amp; Security Observability for Kubernetes using eBPF | cilium | 4410 |
 | 5 |  [dockerfiles](https://github.com/chatwork/dockerfiles) |  | chatwork | 35 |
 | 6 |  [KVM-Opencore](https://github.com/thenickdude/KVM-Opencore) | OpenCore disk image for running macOS VMs on Proxmox/QEMU | thenickdude | 1530 |
-| 7 |  [ntp_exporter](https://github.com/sapcc/ntp_exporter) | Prometheus exporter for NTP offset/stratum of a client | sapcc | 57 |
+| 7 |  [ntp_exporter](https://github.com/sapcc/ntp_exporter) | Prometheus exporter for NTP offset/stratum of a client | sapcc | 56 |
 | 8 |  [helm-charts](https://github.com/fluxcd-community/helm-charts) | Community maintained Helm charts for Flux | fluxcd-community | 163 |
 | 9 |  [blue-book](https://github.com/lyz-code/blue-book) | My personal knowledge repository | lyz-code | 975 |
 | 10 |  [docker-mdbook](https://github.com/peaceiris/docker-mdbook) | Alpine-based Docker Images for mdBook: CPU Architectures amd64 and arm64 are supported. | peaceiris | 56 |
@@ -2251,7 +2250,7 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [0install](https://github.com/0install/0install) | the core 0install package | 0install | 587 |
-| 2 |  [unison](https://github.com/bcpierce00/unison) | Unison file synchronizer | bcpierce00 | 5625 |
+| 2 |  [unison](https://github.com/bcpierce00/unison) | Unison file synchronizer | bcpierce00 | 5628 |
 | 3 |  [xen-api](https://github.com/xapi-project/xen-api) | The Xapi Project&#39;s XenAPI Server | xapi-project | 368 |
 
 **[⬆ Back to Index](#-contents)**
@@ -2259,7 +2258,7 @@
 ## Objective-C
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [chrome-cli](https://github.com/prasmussen/chrome-cli) | Control Google Chrome from the command line | prasmussen | 2817 |
+| 1 |  [chrome-cli](https://github.com/prasmussen/chrome-cli) | Control Google Chrome from the command line | prasmussen | 2818 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -2273,18 +2272,18 @@
 ## Others
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [Books](https://github.com/holyshell/Books) | Some special ebooks，一些个人喜欢同时也比较特别的电子书 | holyshell | 1982 |
+| 1 |  [Books](https://github.com/holyshell/Books) | Some special ebooks，一些个人喜欢同时也比较特别的电子书 | holyshell | 1983 |
 | 2 |  [Mac-list](https://github.com/qianguyihao/Mac-list) | Mac软件清单、Mac使用技巧整理，正在不断完善中。努力做到最全。 | qianguyihao | 4520 |
-| 3 |  [terrashark](https://github.com/LukasNiessen/terrashark) | Terraform Skill for Claude Code and Codex. LLMs hallucinate a lot with Terraform - TerraShark fixes this. It eliminates hallucinations, is designed for modular and secure code and grounds your IaC in the official Hashicorp Terraform best practices. | LukasNiessen | 532 |
-| 4 |  [Awesome-NAS-Docker](https://github.com/TWO-ICE/Awesome-NAS-Docker) | 一个专注于 NAS 和 Docker 部署的开源项目合集，覆盖 AI、开发、数据管理、多媒体、运维等场景，提供一键式部署指南和实用教程，让 NAS 变身全能生产力工具！ | TWO-ICE | 4467 |
-| 5 |  [Clash](https://github.com/clashdownload/Clash) | Clash官网各版本Clash下载地址及备份下载地址 | clashdownload | 4813 |
-| 6 |  [awesome-vibe-coding](https://github.com/filipecalegario/awesome-vibe-coding) | A curated list of vibe coding references, collaborating with AI to write code. | filipecalegario | 5487 |
-| 7 |  [HowToCook](https://github.com/Anduin2017/HowToCook) | Programmer&#39;s guide about how to cook at home. | Anduin2017 | 104694 |
-| 8 |  [SSR-V2ray-Trojan-vpn](https://github.com/hwanz/SSR-V2ray-Trojan-vpn) | 免费机场公益机场收集/免费vpn-定时更新 | hwanz | 8247 |
-| 9 |  [nostr](https://github.com/nostr-protocol/nostr) | a truly censorship-resistant alternative to Twitter that has a chance of working | nostr-protocol | 12173 |
-| 10 |  [note](https://github.com/vikyd/note) | 一些技术笔记 | vikyd | 497 |
+| 3 |  [terrashark](https://github.com/LukasNiessen/terrashark) | Terraform Skill for Claude Code and Codex. LLMs hallucinate a lot with Terraform - TerraShark fixes this. It eliminates hallucinations, is designed for modular and secure code and grounds your IaC in the official Hashicorp Terraform best practices. | LukasNiessen | 533 |
+| 4 |  [Awesome-NAS-Docker](https://github.com/TWO-ICE/Awesome-NAS-Docker) | 一个专注于 NAS 和 Docker 部署的开源项目合集，覆盖 AI、开发、数据管理、多媒体、运维等场景，提供一键式部署指南和实用教程，让 NAS 变身全能生产力工具！ | TWO-ICE | 4468 |
+| 5 |  [Clash](https://github.com/clashdownload/Clash) | Clash官网各版本Clash下载地址及备份下载地址 | clashdownload | 4814 |
+| 6 |  [awesome-vibe-coding](https://github.com/filipecalegario/awesome-vibe-coding) | A curated list of vibe coding references, collaborating with AI to write code. | filipecalegario | 5488 |
+| 7 |  [HowToCook](https://github.com/Anduin2017/HowToCook) | Programmer&#39;s guide about how to cook at home. | Anduin2017 | 104727 |
+| 8 |  [SSR-V2ray-Trojan-vpn](https://github.com/hwanz/SSR-V2ray-Trojan-vpn) | 免费机场公益机场收集/免费vpn-定时更新 | hwanz | 8257 |
+| 9 |  [nostr](https://github.com/nostr-protocol/nostr) | a truly censorship-resistant alternative to Twitter that has a chance of working | nostr-protocol | 12174 |
+| 10 |  [note](https://github.com/vikyd/note) | 一些技术笔记 | vikyd | 496 |
 | 11 |  [pierced](https://github.com/open-dingtalk/pierced) | 钉钉内网穿透 | open-dingtalk | 2251 |
-| 12 |  [docker-compose-postgres](https://github.com/felipewom/docker-compose-postgres) | Docker-Compose with PostgreSQL for local development ready to use | felipewom | 225 |
+| 12 |  [docker-compose-postgres](https://github.com/felipewom/docker-compose-postgres) | Docker-Compose with PostgreSQL for local development ready to use | felipewom | 224 |
 | 13 |  [kafka-kraft](https://github.com/Guilhermesfl/kafka-kraft) | Kafka KRaft mode | Guilhermesfl | 4 |
 | 14 |  [ngrok-tunneling-action](https://github.com/apogiatzis/ngrok-tunneling-action) | A github action to tunnel traffic into Github Workflow pipeline using ngrok | apogiatzis | 13 |
 | 15 |  [ngrok-tunnel-action](https://github.com/LuisBoto/ngrok-tunnel-action) | 🧪 Github Action to tunnel traffic from a Github runner using Ngrok | LuisBoto | 8 |
@@ -2293,7 +2292,7 @@
 | 18 |  [git-commit-template](https://github.com/joelparkerhenderson/git-commit-template) | Git commit template for better commit messages | joelparkerhenderson | 237 |
 | 19 |  [actions-webhook](https://github.com/s1h-org/actions-webhook) | A little sample on how to trigger a GitHub Action via webhook, as explained in the blog post | s1h-org | 5 |
 | 20 |  [Mindmap](https://github.com/Ignitetechnologies/Mindmap) | This repository will contain many mindmaps for cyber security technologies, methodologies, courses, and certifications in a tree structure to give brief details about them | Ignitetechnologies | 9629 |
-| 21 |  [gitignore](https://github.com/github/gitignore) | A collection of useful .gitignore templates | github | 176508 |
+| 21 |  [gitignore](https://github.com/github/gitignore) | A collection of useful .gitignore templates | github | 176513 |
 | 22 |  [awesome-tf](https://github.com/shuaibiyy/awesome-tf) | Curated list of resources on HashiCorp&#39;s Terraform and OpenTofu | shuaibiyy | 6692 |
 | 23 |  [ack-chart](https://github.com/aws-controllers-k8s/ack-chart) | one chart to rule them all. | aws-controllers-k8s | 25 |
 | 24 |  [PExplorer](https://github.com/slorelee/PExplorer) | a portable shell program(desktop, startmenu, taskbar, notifyarea, etc), whitch can run in Windows 7, 8, 8.1, 10, Windows Server 2008, 2012, 2016, 2019 and the Windows Preinstallation Environment(WinPE).The shell part&#39;s source code of WinXShell. It is a freely available program intended as replacement of MS Windows Explorer for Windows(PE). It is based on the ROS Explorer. | slorelee | 175 |
@@ -2304,51 +2303,51 @@
 | 29 |  [IOT-Technical-Guide](https://github.com/xiaoxiao-IOT/IOT-Technical-Guide) | 最好的物联网技术指南 - 抽丝拨茧Thingsboard和思考阿里云物联网平台 | xiaoxiao-IOT | 1 |
 | 30 |  [vagrant-centos-7-cloud-init-nocloud-iso](https://github.com/jdeathe/vagrant-centos-7-cloud-init-nocloud-iso) | Demonstration of CentOS-7 Cloud-Init with VirtualBox and a NoCloud ISO datasource. | jdeathe | 4 |
 | 31 |  [awesome-awesome](https://github.com/emijrp/awesome-awesome) | A curated list of awesome curated lists of many topics. | emijrp | 3255 |
-| 32 |  [awesome-workflow-engines](https://github.com/meirwah/awesome-workflow-engines) | A curated list of awesome open source workflow engines | meirwah | 7974 |
+| 32 |  [awesome-workflow-engines](https://github.com/meirwah/awesome-workflow-engines) | A curated list of awesome open source workflow engines | meirwah | 7975 |
 | 33 |  [awesome-git](https://github.com/dictcp/awesome-git) | A curated list of amazingly awesome Git tools, resources and shiny things | dictcp | 2990 |
 | 34 |  [helmfile-intuitive-values-handling](https://github.com/derlin/helmfile-intuitive-values-handling) | How to manage values (globals, environment, release-specific) intuitively within helmfile | derlin | 28 |
 | 35 |  [awesome-vim](https://github.com/akrawchyk/awesome-vim) | The Vim plugin shortlist | akrawchyk | 2134 |
 | 36 |  [awesome-db-tools](https://github.com/mgramin/awesome-db-tools) | Everything that makes working with databases easier | mgramin | 5381 |
 | 37 |  [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) | A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql | dhamaniasad | 12206 |
 | 38 |  [awesome-neo4j](https://github.com/neueda/awesome-neo4j) | A curated list of Neo4j resources. | neueda | 564 |
-| 39 |  [awesome-devenv](https://github.com/jondot/awesome-devenv) | A curated list of awesome tools, resources and workflow tips making an awesome development environment. | jondot | 3426 |
-| 40 |  [awesome-actions](https://github.com/sdras/awesome-actions) | A curated list of awesome actions to use on GitHub | sdras | 28509 |
+| 39 |  [awesome-devenv](https://github.com/jondot/awesome-devenv) | A curated list of awesome tools, resources and workflow tips making an awesome development environment. | jondot | 3429 |
+| 40 |  [awesome-actions](https://github.com/sdras/awesome-actions) | A curated list of awesome actions to use on GitHub | sdras | 28514 |
 | 41 |  [awesome-tdengine](https://github.com/taosdata/awesome-tdengine) | 🎉 A curated list of awesome projects related to TDengine | taosdata | 65 |
-| 42 |  [awesome-workshopper](https://github.com/therebelrobot/awesome-workshopper) | A list of CLI workshopper/adventure tutorials for various things. Inspired by awesome. | therebelrobot | 2315 |
+| 42 |  [awesome-workshopper](https://github.com/therebelrobot/awesome-workshopper) | A list of CLI workshopper/adventure tutorials for various things. Inspired by awesome. | therebelrobot | 2316 |
 | 43 |  [awesome-computer-history](https://github.com/watson/awesome-computer-history) | An Awesome List of computer history videos, documentaries and related folklore | watson | 2982 |
 | 44 |  [awesome-iot](https://github.com/HQarroum/awesome-iot) | 🤖 A curated list of awesome Internet of Things projects and resources. | HQarroum | 4587 |
-| 45 |  [awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) | A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python | lukasz-madon | 55604 |
+| 45 |  [awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) | A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python | lukasz-madon | 55811 |
 | 46 |  [awesome-internships](https://github.com/lodthe/awesome-internships) | A curated list of tech internships resources. | lodthe | 537 |
 | 47 |  [awesome-json](https://github.com/burningtree/awesome-json) | A curated list of awesome JSON libraries and resources. | burningtree | 1582 |
 | 48 |  [awesome-sre-tools](https://github.com/SquadcastHub/awesome-sre-tools) | A curated list of Site Reliability and Production Engineering Tools | SquadcastHub | 1535 |
 | 49 |  [SRE-cheat-sheet](https://github.com/shibumi/SRE-cheat-sheet) | A vocabulary collection for SREs | shibumi | 244 |
-| 50 |  [awesome-sre](https://github.com/dastergon/awesome-sre) | A curated list of Site Reliability and Production Engineering resources. | dastergon | 13820 |
+| 50 |  [awesome-sre](https://github.com/dastergon/awesome-sre) | A curated list of Site Reliability and Production Engineering resources. | dastergon | 13823 |
 | 51 |  [awesome-no-login-web-apps](https://github.com/aviaryan/awesome-no-login-web-apps) | 🚀 Awesome (free) web apps that work without login | aviaryan | 3454 |
 | 52 |  [awesome-markdown](https://github.com/BubuAnabelas/awesome-markdown) | :memo: Delightful Markdown stuff. | BubuAnabelas | 969 |
 | 53 |  [awesome-prometheus](https://github.com/warpnet/awesome-prometheus) | A curated list of awesome Prometheus resources, projects and tools. | warpnet | 1870 |
-| 54 |  [awesome-ansible](https://github.com/ansible-community/awesome-ansible) | Awesome Ansible List | ansible-community | 1979 |
-| 55 |  [awesome-qr-code](https://github.com/make-github-pseudonymous-again/awesome-qr-code) | A curated list of awesome QR code libraries, software and resources | make-github-pseudonymous-again | 157 |
-| 56 |  [awesome-chatgpt](https://github.com/sindresorhus/awesome-chatgpt) | 🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI [SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE OF TOO MANY LOW QUALITY SUBMISSIONS] | sindresorhus | 6531 |
-| 57 |  [awesome-sysadmin](https://github.com/kahun/awesome-sysadmin) | A curated list of amazingly awesome open source sysadmin resources inspired by Awesome PHP. | kahun | 24366 |
-| 58 |  [awesome-ssh](https://github.com/moul/awesome-ssh) | :computer: A curated list of SSH resources. | moul | 2884 |
+| 54 |  [awesome-ansible](https://github.com/ansible-community/awesome-ansible) | Awesome Ansible List | ansible-community | 1980 |
+| 55 |  [awesome-qr-code](https://github.com/make-github-pseudonymous-again/awesome-qr-code) | A curated list of awesome QR code libraries, software and resources | make-github-pseudonymous-again | 158 |
+| 56 |  [awesome-chatgpt](https://github.com/sindresorhus/awesome-chatgpt) | 🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI [SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE OF TOO MANY LOW QUALITY SUBMISSIONS] | sindresorhus | 6533 |
+| 57 |  [awesome-sysadmin](https://github.com/kahun/awesome-sysadmin) | A curated list of amazingly awesome open source sysadmin resources inspired by Awesome PHP. | kahun | 24365 |
+| 58 |  [awesome-ssh](https://github.com/moul/awesome-ssh) | :computer: A curated list of SSH resources. | moul | 2885 |
 | 59 |  [awesome-iam](https://github.com/kdeldycke/awesome-iam) | 👤 Identity and Access Management knowledge for cloud platforms | kdeldycke | 2337 |
-| 60 |  [awesome](https://github.com/sindresorhus/awesome) | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] | sindresorhus | 551200 |
+| 60 |  [awesome](https://github.com/sindresorhus/awesome) | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] | sindresorhus | 551677 |
 | 61 |  [awesome-ci](https://github.com/ligurio/awesome-ci) | The list of continuous integration services and tools | ligurio | 4190 |
 | 62 |  [n2n](https://github.com/lucktu/n2n) | Provide the binaries(edges and supernodes) of n2n that I collected | lucktu | 620 |
 | 63 |  [shadowsocks](https://github.com/wangwt/shadowsocks) | shadowsocks的最新地址 | wangwt | 360 |
 | 64 |  [url](https://github.com/caomeicloud/url) |  | caomeicloud | 431 |
-| 65 |  [nvidia-docker](https://github.com/NVIDIA/nvidia-docker) | Build and run Docker containers leveraging NVIDIA GPUs | NVIDIA | 17647 |
+| 65 |  [nvidia-docker](https://github.com/NVIDIA/nvidia-docker) | Build and run Docker containers leveraging NVIDIA GPUs | NVIDIA | 17644 |
 | 66 |  [mdtoc](https://github.com/zloeber/mdtoc) | Markdown table-of-contents generator | zloeber | 1 |
 | 67 |  [k8s-gitops](https://github.com/zloeber/k8s-gitops) | GitOps principles to define kubernetes cluster state via code | zloeber | 1 |
-| 68 |  [spec](https://github.com/devcontainers/spec) | Development Containers: Use a container as a full-featured development environment. | devcontainers | 5876 |
-| 69 |  [awesome-courses](https://github.com/prakhar1989/awesome-courses) | :books: List of awesome university courses for learning Computer Science! | prakhar1989 | 73569 |
+| 68 |  [spec](https://github.com/devcontainers/spec) | Development Containers: Use a container as a full-featured development environment. | devcontainers | 5877 |
+| 69 |  [awesome-courses](https://github.com/prakhar1989/awesome-courses) | :books: List of awesome university courses for learning Computer Science! | prakhar1989 | 73594 |
 | 70 |  [awscli-aliases](https://github.com/awslabs/awscli-aliases) | Repository for AWS CLI aliases. | awslabs | 484 |
 | 71 |  [tailscale-synology](https://github.com/tailscale/tailscale-synology) | Synology packages for tailscale.com | tailscale | 1003 |
 | 72 |  [cost-analyzer](https://github.com/kubecost/cost-analyzer) | Helm tarball repository for Kubecost product | kubecost | 54 |
 | 73 |  [awesome-monitoring](https://github.com/Enapiuz/awesome-monitoring) | List of tools for monitoring and analyze everything | Enapiuz | 441 |
 | 74 |  [connect](https://github.com/1Password/connect) | Access your 1Password secrets using a 1Password Connect Server | 1Password | 236 |
 | 75 |  [awesome-fastapi](https://github.com/mjhea0/awesome-fastapi) | A curated list of awesome things related to FastAPI | mjhea0 | 11814 |
-| 76 |  [awesome-flask](https://github.com/mjhea0/awesome-flask) | A curated list of awesome things related to Flask | mjhea0 | 1820 |
+| 76 |  [awesome-flask](https://github.com/mjhea0/awesome-flask) | A curated list of awesome things related to Flask | mjhea0 | 1821 |
 | 77 |  [awesome-python-web-frameworks](https://github.com/sfermigier/awesome-python-web-frameworks) | A curated list of awesome Python Web Frameworks (micro, full-stack, REST, etc.) | sfermigier | 204 |
 | 78 |  [awesome-static-generators](https://github.com/myles/awesome-static-generators) | A curated list of static web site generators. | myles | 3768 |
 | 79 |  [mqttbs](https://github.com/emqx/mqttbs) | MQTT Benchmark Suite | emqx | 37 |
@@ -2358,7 +2357,7 @@
 | 83 |  [grafana-dashboards](https://github.com/rfmoz/grafana-dashboards) | Grafana dashboards | rfmoz | 1803 |
 | 84 |  [awesome-chatops](https://github.com/exAspArk/awesome-chatops) | :robot: A collection of awesome things about ChatOps – managing operations through a chat | exAspArk | 988 |
 | 85 |  [strimzi-kafka-connect-eventhubs](https://github.com/abhirockzz/strimzi-kafka-connect-eventhubs) | Kafka Connect on Kubernetes using Strimzi Operator | abhirockzz | 6 |
-| 86 |  [GLaDOS](https://github.com/glados-network/GLaDOS) | status of GLaDOS | glados-network | 2807 |
+| 86 |  [GLaDOS](https://github.com/glados-network/GLaDOS) | status of GLaDOS | glados-network | 2808 |
 | 87 |  [grafana-awesome](https://github.com/zuchka/grafana-awesome) | a list of awesome Grafana tools &amp; resources, both official and community-built | zuchka | 74 |
 | 88 |  [kibana-alerta](https://github.com/alerta/kibana-alerta) | Log alerts to Elasticsearch and view them in Kibana | alerta | 29 |
 | 89 |  [ops-itop](https://github.com/ops-itop/ops-itop) | 基于 iTop 的运维平台发行版 - Ops platform based on iTop | ops-itop | 1 |
@@ -2369,16 +2368,16 @@
 | 94 |  [cloud-image-ubuntu-from-scratch](https://github.com/mvallim/cloud-image-ubuntu-from-scratch) | This procedure shows how to create a cloud image Ubuntu from scratch to run on Cloud environments (EC2, GCE, Azure, QEMU and VirtualBox). | mvallim | 99 |
 | 95 |  [grafana-dashboards-kubernetes](https://github.com/dotdc/grafana-dashboards-kubernetes) | A set of modern Grafana dashboards for Kubernetes. | dotdc | 3839 |
 | 96 |  [cn-mirror-awesome](https://github.com/ddliu/cn-mirror-awesome) | 镜像类资源集 | ddliu | 20 |
-| 97 |  [Thanks-Mirror](https://github.com/opsre/Thanks-Mirror) | 整理记录各个包管理器，系统镜像，以及常用软件的好用镜像，Thanks Mirror。     走过路过，如觉不错，麻烦点个赞👆🌟 | opsre | 3062 |
+| 97 |  [Thanks-Mirror](https://github.com/opsre/Thanks-Mirror) | 整理记录各个包管理器，系统镜像，以及常用软件的好用镜像，Thanks Mirror。     走过路过，如觉不错，麻烦点个赞👆🌟 | opsre | 3061 |
 | 98 |  [artwork](https://github.com/cncf/artwork) | 🎨 CNCF-related logos and artwork | cncf | 684 |
 | 99 |  [awesome-startpage](https://github.com/jnmcfly/awesome-startpage) | This is a carefully compiled list of remarkable projects with the focus on startpages. | jnmcfly | 1343 |
-| 100 |  [modern-unix](https://github.com/ibraheemdev/modern-unix) | A collection of modern/faster/saner alternatives to common unix commands. | ibraheemdev | 33045 |
-| 101 |  [awesome-mqtt](https://github.com/awesome-mqtt/awesome-mqtt) | Curated list of MQTT brokers, clients, tools, resources and more. | awesome-mqtt | 2421 |
-| 102 |  [awesome-wireguard](https://github.com/cedrickchee/awesome-wireguard) | A curated list of WireGuard tools, projects, and resources. | cedrickchee | 1517 |
+| 100 |  [modern-unix](https://github.com/ibraheemdev/modern-unix) | A collection of modern/faster/saner alternatives to common unix commands. | ibraheemdev | 33046 |
+| 101 |  [awesome-mqtt](https://github.com/awesome-mqtt/awesome-mqtt) | Curated list of MQTT brokers, clients, tools, resources and more. | awesome-mqtt | 2423 |
+| 102 |  [awesome-wireguard](https://github.com/cedrickchee/awesome-wireguard) | A curated list of WireGuard tools, projects, and resources. | cedrickchee | 1518 |
 | 103 |  [choerodon](https://github.com/open-hand/choerodon) | Open Source Multi-Cloud Integrated Platform | open-hand | 2394 |
 | 104 |  [document-cn-translation-of-skywalking](https://github.com/SkyAPM/document-cn-translation-of-skywalking) | [已过期,请使用官网AI文档] The CN translation version of Apache SkyWalking document | SkyAPM | 608 |
 | 105 |  [awesome-docsify](https://github.com/docsifyjs/awesome-docsify) | 💖 A curated list of awesome things related to docsify | docsifyjs | 2667 |
-| 106 |  [clash-rules](https://github.com/Loyalsoldier/clash-rules) | 🦄️ 🎃 👻 Clash Premium 规则集(RULE-SET)，兼容 ClashX Pro、Clash for Windows 等基于 Clash Premium 内核的客户端。 | Loyalsoldier | 29715 |
+| 106 |  [clash-rules](https://github.com/Loyalsoldier/clash-rules) | 🦄️ 🎃 👻 Clash Premium 规则集(RULE-SET)，兼容 ClashX Pro、Clash for Windows 等基于 Clash Premium 内核的客户端。 | Loyalsoldier | 29725 |
 | 107 |  [ratel-doc](https://github.com/dotbalo/ratel-doc) | Kubernetes Dashboard 一键式 Kubernetes多集群资源管理平台 k8s 管理平台 | dotbalo | 222 |
 | 108 |  [charts](https://github.com/rancher/charts) | Github based Helm Chart Index Repository providing charts crafted for Rancher Manager | rancher | 433 |
 | 109 |  [infinit](https://github.com/infinit/infinit) | The Infinit policy-based software-defined storage platform. | infinit | 368 |
@@ -2387,9 +2386,9 @@
 | 112 |  [flux2-multi-tenancy](https://github.com/fluxcd/flux2-multi-tenancy) | Manage multi-tenant clusters with Flux | fluxcd | 613 |
 | 113 |  [openebs](https://github.com/openebs/openebs) | A popular &amp; widely deployed Open Source Container Native Storage platform for Stateful Persistent Applications on Kubernetes. | openebs | 9859 |
 | 114 |  [docker-registry-cn-mirror-test](https://github.com/docker-practice/docker-registry-cn-mirror-test) | 测试国内 docker registry 镜像 \| 测试结果请到 Actions 标签详情页查看 | docker-practice | 631 |
-| 115 |  [toml](https://github.com/toml-lang/toml) | Tom&#39;s Obvious, Minimal Language | toml-lang | 20684 |
+| 115 |  [toml](https://github.com/toml-lang/toml) | Tom&#39;s Obvious, Minimal Language | toml-lang | 20686 |
 | 116 |  [starred](https://github.com/gmolveau/starred) | my list of starred github repos | gmolveau | 18 |
-| 117 |  [awesome-tmux](https://github.com/rothgar/awesome-tmux) | A list of awesome resources for tmux | rothgar | 10507 |
+| 117 |  [awesome-tmux](https://github.com/rothgar/awesome-tmux) | A list of awesome resources for tmux | rothgar | 10506 |
 | 118 |  [krew-index](https://github.com/kubernetes-sigs/krew-index) | Plugin index for https://github.com/kubernetes-sigs/krew. This repo is for plugin maintainers. | kubernetes-sigs | 706 |
 | 119 |  [awesome-helm](https://github.com/cdwv/awesome-helm) | Collaborative list of awesome helm charts and resources. PRs are welcome! | cdwv | 1123 |
 | 120 |  [helm-chart-docker-compose](https://github.com/turnerlabs/helm-chart-docker-compose) | A Helm chart that deploys a web app defined in docker-compose.yml to Kubernetes | turnerlabs | 13 |
@@ -2398,29 +2397,29 @@
 | 123 |  [english-wordlists](https://github.com/mahavivo/english-wordlists) | 常用英语词汇表 | mahavivo | 2565 |
 | 124 |  [English-Vocabulary-Word-List](https://github.com/jnoodle/English-Vocabulary-Word-List) | Common English Vocabulary Word List | jnoodle | 442 |
 | 125 |  [dockprom](https://github.com/stefanprodan/dockprom) | Docker hosts and containers monitoring with Prometheus, Grafana, cAdvisor, NodeExporter and AlertManager | stefanprodan | 6582 |
-| 126 |  [HEU_KMS_Activator](https://github.com/zbezj/HEU_KMS_Activator) |  | zbezj | 44910 |
-| 127 |  [google-10000-english](https://github.com/first20hours/google-10000-english) | This repo contains a list of the 10,000 most common English words in order of frequency, as determined by n-gram frequency analysis of the Google&#39;s Trillion Word Corpus. | first20hours | 4513 |
+| 126 |  [HEU_KMS_Activator](https://github.com/zbezj/HEU_KMS_Activator) |  | zbezj | 44925 |
+| 127 |  [google-10000-english](https://github.com/first20hours/google-10000-english) | This repo contains a list of the 10,000 most common English words in order of frequency, as determined by n-gram frequency analysis of the Google&#39;s Trillion Word Corpus. | first20hours | 4514 |
 | 128 |  [static-binaries](https://github.com/yunchih/static-binaries) | A set of commonly-used static binaries | yunchih | 219 |
-| 129 |  [awesome-security-hardening](https://github.com/decalage2/awesome-security-hardening) | A collection of awesome security hardening guides, tools and other resources | decalage2 | 6636 |
+| 129 |  [awesome-security-hardening](https://github.com/decalage2/awesome-security-hardening) | A collection of awesome security hardening guides, tools and other resources | decalage2 | 6637 |
 | 130 |  [skopeo-binary](https://github.com/lework/skopeo-binary) | Generate skopeo binaries. | lework | 127 |
-| 131 |  [sheetjs](https://github.com/SheetJS/sheetjs) | 📗 SheetJS Spreadsheet Data Toolkit -- New home https://git.sheetjs.com/SheetJS/sheetjs | SheetJS | 36335 |
+| 131 |  [sheetjs](https://github.com/SheetJS/sheetjs) | 📗 SheetJS Spreadsheet Data Toolkit -- New home https://git.sheetjs.com/SheetJS/sheetjs | SheetJS | 36339 |
 | 132 |  [ansible-racktables-propel](https://github.com/chojayr/ansible-racktables-propel) | playbook to add automatically your server info (physical\|virtual) on Racktables | chojayr | 12 |
 | 133 |  [xFsRedir](https://github.com/fanxiushu/xFsRedir) |  | fanxiushu | 97 |
-| 134 |  [security-onion](https://github.com/Security-Onion-Solutions/security-onion) | Security Onion 16.04 - Linux distro for threat hunting, enterprise security monitoring, and log management | Security-Onion-Solutions | 3139 |
+| 134 |  [security-onion](https://github.com/Security-Onion-Solutions/security-onion) | Security Onion 16.04 - Linux distro for threat hunting, enterprise security monitoring, and log management | Security-Onion-Solutions | 3138 |
 | 135 |  [awx-container](https://github.com/geerlingguy/awx-container) | Ansible Container project that manages the lifecycle of AWX on Docker. | geerlingguy | 291 |
 | 136 |  [Windows-VirtIO](https://github.com/ILLKX/Windows-VirtIO) | Windows原版镜像(带VirtIO) | ILLKX | 177 |
 | 137 |  [awesome-minio](https://github.com/minio/awesome-minio) | A curated list of Awesome MinIO community projects. | minio | 668 |
-| 138 |  [shipyard](https://github.com/ehazlett/shipyard) | Composable Docker Management | ehazlett | 6305 |
+| 138 |  [shipyard](https://github.com/ehazlett/shipyard) | Composable Docker Management | ehazlett | 6304 |
 | 139 |  [docker-chocolatey.server](https://github.com/takhyon/docker-chocolatey.server) |  | takhyon | 11 |
 | 140 |  [ansible-lockdown](https://github.com/ansible/ansible-lockdown) | Archived, new content in https://github.com/ansible-lockdown | ansible | 459 |
-| 141 |  [awesome-shell](https://github.com/alebcay/awesome-shell) | A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php. | alebcay | 38094 |
+| 141 |  [awesome-shell](https://github.com/alebcay/awesome-shell) | A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php. | alebcay | 38100 |
 | 142 |  [Win32-OpenSSH](https://github.com/PowerShell/Win32-OpenSSH) | Win32 port of OpenSSH | PowerShell | 8437 |
-| 143 |  [How-To-Secure-A-Linux-Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) | An evolving how-to guide for securing a Linux server. | imthenachoman | 32140 |
-| 144 |  [the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) | Master the command line, in one page | jlevy | 162950 |
-| 145 |  [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | A list of Free Software network services and web applications which can be hosted on your own servers | awesome-selfhosted | 345374 |
-| 146 |  [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) | A topic-centric list of HQ open datasets. | awesomedata | 80862 |
-| 147 |  [awesome-php](https://github.com/ziadoz/awesome-php) | A curated list of amazingly awesome PHP libraries, resources and shiny things. | ziadoz | 32822 |
-| 148 |  [Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) | A collection of various awesome lists for hackers, pentesters and security researchers | Hack-with-Github | 127921 |
+| 143 |  [How-To-Secure-A-Linux-Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) | An evolving how-to guide for securing a Linux server. | imthenachoman | 32141 |
+| 144 |  [the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) | Master the command line, in one page | jlevy | 162957 |
+| 145 |  [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | A list of Free Software network services and web applications which can be hosted on your own servers | awesome-selfhosted | 345647 |
+| 146 |  [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) | A topic-centric list of HQ open datasets. | awesomedata | 80875 |
+| 147 |  [awesome-php](https://github.com/ziadoz/awesome-php) | A curated list of amazingly awesome PHP libraries, resources and shiny things. | ziadoz | 32824 |
+| 148 |  [Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) | A collection of various awesome lists for hackers, pentesters and security researchers | Hack-with-Github | 128011 |
 | 149 |  [architect-awesome](https://github.com/xingshaocheng/architect-awesome) | 后端架构师技术图谱 | xingshaocheng | 60819 |
 | 150 |  [osquery-attck](https://github.com/teoseller/osquery-attck) | Mapping the MITRE ATT&amp;CK Matrix with Osquery | teoseller | 815 |
 | 151 |  [huaweicloud-sdk-release](https://github.com/huaweicloud/huaweicloud-sdk-release) | This repo stores the package of SDKs. | huaweicloud | 20 |
@@ -2429,7 +2428,7 @@
 | 154 |  [awesome-saltstack](https://github.com/hbokh/awesome-saltstack) | 🧂 A collaborative curated list of awesome SaltStack resources, tutorials and other salted stuff. | hbokh | 541 |
 | 155 |  [postern-stuff](https://github.com/postern-overwal/postern-stuff) | Postern binaries &amp; documents &amp; configurations | postern-overwal | 839 |
 | 156 |  [stacktach](https://github.com/openstack-archive/stacktach) | MOVED: now at https://opendev.org/x/stacktach | openstack-archive | 83 |
-| 157 |  [awesome-docker](https://github.com/veggiemonk/awesome-docker) | :whale: A curated list of Docker resources and projects | veggiemonk | 37367 |
+| 157 |  [awesome-docker](https://github.com/veggiemonk/awesome-docker) | :whale: A curated list of Docker resources and projects | veggiemonk | 37375 |
 | 158 |  [HIDS](https://github.com/grayddq/HIDS) | HIDS全称是Host-based Intrusion Detection System，即基于主机型入侵检测系统，HIDS运行依赖这样一个原理：一个成功的入侵者一般而言都会留下他们入侵的痕迹。本人更倾向于通过记录主机的重要信息变更来发现入侵者。 本项目由两部分组成：一部分osquery、另一部分监控脚本来补充osquery规则的不足； 本文是第一部分osquery规则部分，实现绝大部分主机信息监控。 | grayddq | 107 |
 | 159 |  [fleet](https://github.com/kolide/fleet) | A flexible control server for osquery fleets | kolide | 1094 |
 | 160 |  [minemeld](https://github.com/PaloAltoNetworks/minemeld) | Main MineMeld documentation repo | PaloAltoNetworks | 369 |
@@ -2487,18 +2486,18 @@
 | 1 |  [monorepo-split-github-action](https://github.com/danharrin/monorepo-split-github-action) | GitHub Action for Monorepo Split | danharrin | 120 |
 | 2 |  [jump](https://github.com/daledavies/jump) | Jump is a self-hosted startpage and real-time status page for your server designed to be simple, stylish, fast and secure. | daledavies | 603 |
 | 3 |  [Pentest-Docker](https://github.com/arch3rPro/Pentest-Docker) | 基于CasaOS容器云构建的渗透测试平台 - A Home Cloud Container Platform Built For Learning Penetration And Network Security | arch3rPro | 119 |
-| 4 |  [Organizr](https://github.com/causefx/Organizr) | HTPC/Homelab Services Organizer - Written in PHP | causefx | 5828 |
-| 5 |  [kanboard](https://github.com/kanboard/kanboard) | Kanban project management software | kanboard | 10004 |
+| 4 |  [Organizr](https://github.com/causefx/Organizr) | HTPC/Homelab Services Organizer - Written in PHP | causefx | 5830 |
+| 5 |  [kanboard](https://github.com/kanboard/kanboard) | Kanban project management software | kanboard | 10007 |
 | 6 |  [Monitorr](https://github.com/Monitorr/Monitorr) | &#34;Monitorr” is a self-hosted PHP web app that monitors the status of local and remote network services, websites, and applications. | Monitorr | 677 |
 | 7 |  [nfsen-ng](https://github.com/mbolli/nfsen-ng) | Responsive NetFlow visualizer built on top of nfdump tools. | mbolli | 296 |
 | 8 |  [centreon](https://github.com/centreon/centreon) | Centreon is a network, system and application monitoring tool. Centreon is the only AIOps Platform Providing Holistic Visibility to Complex IT Workflows from Cloud to Edge. | centreon | 173 |
-| 9 |  [Heimdall](https://github.com/linuxserver/Heimdall) | An Application dashboard and launcher | linuxserver | 9440 |
+| 9 |  [Heimdall](https://github.com/linuxserver/Heimdall) | An Application dashboard and launcher | linuxserver | 9442 |
 | 10 |  [dnsgui](https://github.com/kroy-the-rabbit/dnsgui) | A web GUI running a local DNS server with Unbound. | kroy-the-rabbit | 57 |
 | 11 |  [diskover-community](https://github.com/diskoverdata/diskover-community) | Diskover Community Edition - Open source file indexer, file search engine and data management and analytics powered by Elasticsearch | diskoverdata | 1835 |
-| 12 |  [BookStack](https://github.com/BookStackApp/BookStack) | NOW MANAGED ON CODEBERG | BookStackApp | 19171 |
+| 12 |  [BookStack](https://github.com/BookStackApp/BookStack) | NOW MANAGED ON CODEBERG | BookStackApp | 19173 |
 | 13 |  [sysPass](https://github.com/nuxsmin/sysPass) | Systems Password Manager | nuxsmin | 996 |
-| 14 |  [phoronix-test-suite](https://github.com/phoronix-test-suite/phoronix-test-suite) | The Phoronix Test Suite open-source, cross-platform automated testing/benchmarking software. | phoronix-test-suite | 3173 |
-| 15 |  [PrivateBin](https://github.com/PrivateBin/PrivateBin) | A minimalist, open source online pastebin where the server has zero knowledge of pasted data. Data is encrypted/decrypted in the browser using 256 bits AES. | PrivateBin | 8803 |
+| 14 |  [phoronix-test-suite](https://github.com/phoronix-test-suite/phoronix-test-suite) | The Phoronix Test Suite open-source, cross-platform automated testing/benchmarking software. | phoronix-test-suite | 3174 |
+| 15 |  [PrivateBin](https://github.com/PrivateBin/PrivateBin) | A minimalist, open source online pastebin where the server has zero knowledge of pasted data. Data is encrypted/decrypted in the browser using 256 bits AES. | PrivateBin | 8806 |
 | 16 |  [racktables](https://github.com/ibettinger/racktables) | RackTables source code | ibettinger | 20 |
 | 17 |  [ipxe-phpmenu](https://github.com/skunkie/ipxe-phpmenu) | PHP menu with authentication for iPXE | skunkie | 64 |
 | 18 |  [pxe-3](https://github.com/EntropyWorks/pxe-3) | pxeboot with iPXE &amp; ERPXE | EntropyWorks | 1 |
@@ -2512,7 +2511,7 @@
 | 26 |  [osTicket](https://github.com/LiveHelperChat/osTicket) | osTicket extension for Live Helper Chat | LiveHelperChat | 28 |
 | 27 |  [osTicket-plugins](https://github.com/osTicket/osTicket-plugins) | Core plugins for osTicket (v1.8+) | osTicket | 171 |
 | 28 |  [racktables-contribs](https://github.com/collabnix/racktables-contribs) | RackTables contribs: scripts and helper files | collabnix | 2 |
-| 29 |  [cachet](https://github.com/cachethq/cachet) | 🚦 Cachet, the open source, self-hosted status page system. | cachethq | 15271 |
+| 29 |  [cachet](https://github.com/cachethq/cachet) | 🚦 Cachet, the open source, self-hosted status page system. | cachethq | 15272 |
 | 30 |  [itop](https://github.com/BFastovetskiy/itop) |  | BFastovetskiy | 15 |
 | 31 |  [itop_FAQ](https://github.com/bollwarm/itop_FAQ) | itop FAQ 中文常见问题列表 | bollwarm | 24 |
 | 32 |  [cmdbApi](https://github.com/ops-itop/cmdbApi) | itop cmdb API | ops-itop | 15 |
@@ -2523,7 +2522,7 @@
 | 37 |  [histou](https://github.com/Griesbacher/histou) | Adds templates to Grafana in combination with nagflux | Griesbacher | 36 |
 | 38 |  [self-service-password](https://github.com/plewin/self-service-password) | abandoned v2 proposal -- needs rework | plewin | 1 |
 | 39 |  [osTicket](https://github.com/osTicket/osTicket) | The osTicket open source ticketing system official project repository, for versions 1.8 and later | osTicket | 4028 |
-| 40 |  [snipe-it](https://github.com/grokability/snipe-it) | A free open source IT asset/license management system | grokability | 15364 |
+| 40 |  [snipe-it](https://github.com/grokability/snipe-it) | A free open source IT asset/license management system | grokability | 15366 |
 | 41 |  [custom-ticket-fields-access-for-itop](https://github.com/vbkunin/custom-ticket-fields-access-for-itop) |  | vbkunin | 3 |
 | 42 |  [itop-extensions](https://github.com/lndevnull/itop-extensions) | Extensions for Combodo&#39;s ITIL Solution:   iTop (http://www.combodo.com/itop) | lndevnull | 12 |
 | 43 |  [itop_modules](https://github.com/certifiedg33k/itop_modules) | These are iTop customization modules created for need in my work which may be useful to others | certifiedg33k | 8 |
@@ -2551,7 +2550,7 @@
 | 65 |  [dalfry-racktables](https://github.com/dalfry/dalfry-racktables) | Dalfry&#39;s Racktables Hacks | dalfry | 3 |
 | 66 |  [racktables](https://github.com/mostly1/racktables) |  | mostly1 | 1 |
 | 67 |  [racktables-contribs](https://github.com/RackTables/racktables-contribs) | RackTables contribs: plug-ins, scripts, images and other useful files | RackTables | 111 |
-| 68 |  [racktables](https://github.com/RackTables/racktables) | RackTables current development repository | RackTables | 814 |
+| 68 |  [racktables](https://github.com/RackTables/racktables) | RackTables current development repository | RackTables | 815 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -2573,10 +2572,10 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [fai](https://github.com/faiproject/fai) | non-interactive system to install, customize and manage Linux systems | faiproject | 415 |
-| 2 |  [netdisco](https://github.com/netdisco/netdisco) | A web-based network management tool. | netdisco | 957 |
-| 3 |  [swaks](https://github.com/jetmore/swaks) | Swaks - Swiss Army Knife for SMTP | jetmore | 1362 |
+| 2 |  [netdisco](https://github.com/netdisco/netdisco) | A web-based network management tool. | netdisco | 959 |
+| 3 |  [swaks](https://github.com/jetmore/swaks) | Swaks - Swiss Army Knife for SMTP | jetmore | 1363 |
 | 4 |  [check-mk-goodies](https://github.com/hweidner/check-mk-goodies) | Some useful Linux checks for the Checkmk monitoring system | hweidner | 65 |
-| 5 |  [cloc](https://github.com/AlDanial/cloc) | cloc counts blank lines, comment lines, and physical lines of source code in many programming languages. | AlDanial | 23717 |
+| 5 |  [cloc](https://github.com/AlDanial/cloc) | cloc counts blank lines, comment lines, and physical lines of source code in many programming languages. | AlDanial | 23720 |
 | 6 |  [munin](https://github.com/munin-monitoring/munin) | Main repository for munin master / node / plugins | munin-monitoring | 2151 |
 | 7 |  [check_smart](https://github.com/Napsty/check_smart) | Monitoring Plugin to check hard drives, solid state drives and NVMe drives using SMART | Napsty | 81 |
 | 8 |  [ravada](https://github.com/UPC/ravada) | Remote Virtual Desktops Manager | UPC | 656 |
@@ -2589,7 +2588,7 @@
 | 15 |  [mirrorlists-code](https://github.com/CentOS/mirrorlists-code) | Git repositories holding needed scripts for mirrors crawlers and mirrorlist/isoredirect nodes | CentOS | 8 |
 | 16 |  [vyatta-wireguard](https://github.com/Lochnair/vyatta-wireguard) |  | Lochnair | 696 |
 | 17 |  [keepass4web](https://github.com/lixmal/keepass4web) | [deprecated] KeePass databases served on the web | lixmal | 165 |
-| 18 |  [FlameGraph](https://github.com/brendangregg/FlameGraph) | Stack trace visualizer | brendangregg | 19872 |
+| 18 |  [FlameGraph](https://github.com/brendangregg/FlameGraph) | Stack trace visualizer | brendangregg | 19873 |
 | 19 |  [Zabbix-Template-Linux-Collectd_libvirt](https://github.com/tcpcloud/Zabbix-Template-Linux-Collectd_libvirt) | A Zabbix template for monitoring libvirt stats over collectd | tcpcloud | 12 |
 | 20 |  [shd-nagios-plugins-opensource](https://github.com/SHD-System-Haus-Dresden-GmbH/shd-nagios-plugins-opensource) | Nagios Plugins from SHD | SHD-System-Haus-Dresden-GmbH | 1 |
 | 21 |  [omd](https://github.com/mgarces/omd) | This is a mirror of the git repository in http://git.mathias-kettner.de/omd.git | mgarces | 1 |
@@ -2610,13 +2609,13 @@
 ## PowerShell
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [DisableSogouNetwork](https://github.com/yongxin-ms/DisableSogouNetwork) | 使用Windows防火墙禁用搜狗输入法网络，防止泄露隐私 | yongxin-ms | 375 |
-| 2 |  [runner-images](https://github.com/actions/runner-images) | GitHub Actions runner images | actions | 13651 |
+| 1 |  [DisableSogouNetwork](https://github.com/yongxin-ms/DisableSogouNetwork) | 使用Windows防火墙禁用搜狗输入法网络，防止泄露隐私 | yongxin-ms | 376 |
+| 2 |  [runner-images](https://github.com/actions/runner-images) | GitHub Actions runner images | actions | 13655 |
 | 3 |  [hv-packer](https://github.com/marcinbojko/hv-packer) | Hyper-V Generation 2 Packer Templates for Windows 2019/2022,  AlmaLinux 8.x/AlmaLinux 9.x/RockyLinux 8.x/9.x/OracleLinux 8.x/9.x Ubuntu 20.04/Ubuntu 22.04/Ubuntu 24.04 | marcinbojko | 215 |
-| 4 |  [MultiOS-USB](https://github.com/Mexit/MultiOS-USB) | Boot operating systems directly from ISO/WIM images | Mexit | 1178 |
+| 4 |  [MultiOS-USB](https://github.com/Mexit/MultiOS-USB) | Boot operating systems directly from ISO/WIM images | Mexit | 1179 |
 | 5 |  [AwesomeCSV](https://github.com/secretGeek/AwesomeCSV) | 🕶️A curated list of awesome tools for dealing with CSV. | secretGeek | 962 |
 | 6 |  [msi-installer](https://github.com/netdata/msi-installer) | Netdata MSI Installer for Windows | netdata | 27 |
-| 7 |  [Office-Tool](https://github.com/YerongAI/Office-Tool) | Office Tool Plus localization projects. | YerongAI | 14908 |
+| 7 |  [Office-Tool](https://github.com/YerongAI/Office-Tool) | Office Tool Plus localization projects. | YerongAI | 14909 |
 | 8 |  [cmder](https://github.com/cmderdev/cmder) | Lovely console emulator package for Windows | cmderdev | 27026 |
 | 9 |  [Windows-10-Annoyance-Free-Automated-Install](https://github.com/ryanmaclean/Windows-10-Annoyance-Free-Automated-Install) | A guide to creating a Windows 10 install without all of the &#34;extras&#34; - disabled One Drive, Soda Crush, etc | ryanmaclean | 16 |
 | 10 |  [windows-pe-vagrant](https://github.com/rgl/windows-pe-vagrant) | An example Windows PE (WinPE) iso built in a vagrant environment | rgl | 21 |
@@ -2625,7 +2624,7 @@
 | 13 |  [concfg](https://github.com/lukesampson/concfg) | Import / export Windows console settings | lukesampson | 873 |
 | 14 |  [boxstarter](https://github.com/chocolatey-community/boxstarter) | Repeatable, reboot resilient windows environment installations made easy using Chocolatey packages | chocolatey-community | 1370 |
 | 15 |  [windows-kvm-unattend](https://github.com/Hivos/windows-kvm-unattend) | scripts and howto for unattended windows server installs on kvm platform | Hivos | 9 |
-| 16 |  [Scoop](https://github.com/ScoopInstaller/Scoop) | A command-line installer for Windows. | ScoopInstaller | 24880 |
+| 16 |  [Scoop](https://github.com/ScoopInstaller/Scoop) | A command-line installer for Windows. | ScoopInstaller | 24888 |
 | 17 |  [windows-imaging-tools](https://github.com/cloudbase/windows-imaging-tools) | Tools to automate the creation of a Windows image for OpenStack, supporting KVM, Hyper-V, ESXi and more. | cloudbase | 797 |
 
 **[⬆ Back to Index](#-contents)**
@@ -2633,16 +2632,16 @@
 ## Python
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [yt-dlp](https://github.com/yt-dlp/yt-dlp) | A feature-rich command-line audio/video downloader | yt-dlp | 214751 |
+| 1 |  [yt-dlp](https://github.com/yt-dlp/yt-dlp) | A feature-rich command-line audio/video downloader | yt-dlp | 214998 |
 | 2 |  [zizhitongjian](https://github.com/JY0284/zizhitongjian) | 资治通鉴，文言/白话文对照文本。前五卷交互探索：https://jy0284.github.io/zizhitongjian/explore/ 文白对照阅读：https://jy0284.github.io/zizhitongjian/ | JY0284 | 435 |
-| 3 |  [hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | NousResearch | 270709 |
-| 4 |  [skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | anthropics | 207115 |
-| 5 |  [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | MCP Server for Computer Use in Windows | CursorTouch | 12803 |
-| 6 |  [pipenv](https://github.com/pypa/pipenv) | Python Development Workflow for Humans. | pypa | 25014 |
+| 3 |  [hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | NousResearch | 271121 |
+| 4 |  [skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | anthropics | 207427 |
+| 5 |  [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | MCP Server for Computer Use in Windows | CursorTouch | 12837 |
+| 6 |  [pipenv](https://github.com/pypa/pipenv) | Python Development Workflow for Humans. | pypa | 25015 |
 | 7 |  [aws-shell](https://github.com/awslabs/aws-shell) | An integrated shell for working with the AWS CLI. | awslabs | 7330 |
-| 8 |  [Video-Downloader](https://github.com/EvilCult/Video-Downloader) | 下载youku,letv,sohu,tudou,bilibili,acfun,iqiyi等网站分段视频文件，提供mac&amp;win独立App。 | EvilCult | 1456 |
-| 9 |  [vibe-coding-cn](https://github.com/2025Emma/vibe-coding-cn) |  | 2025Emma | 23261 |
-| 10 |  [spec-kit](https://github.com/github/spec-kit) | 💫 Toolkit to help you get started with SDD or any other process! | github | 155185 |
+| 8 |  [Video-Downloader](https://github.com/EvilCult/Video-Downloader) | 下载youku,letv,sohu,tudou,bilibili,acfun,iqiyi等网站分段视频文件，提供mac&amp;win独立App。 | EvilCult | 1457 |
+| 9 |  [vibe-coding-cn](https://github.com/2025Emma/vibe-coding-cn) |  | 2025Emma | 23268 |
+| 10 |  [spec-kit](https://github.com/github/spec-kit) | 💫 Toolkit to help you get started with SDD or any other process! | github | 155343 |
 | 11 |  [repo-policy-compliance](https://github.com/canonical/repo-policy-compliance) | repo-policy-compliance - charm repository. | canonical | 4 |
 | 12 |  [cmdb](https://github.com/veops/cmdb) | CMDB: configuration and management of IT resources | veops | 2288 |
 | 13 |  [mkdocs-markdownextradata-plugin](https://github.com/rosscdh/mkdocs-markdownextradata-plugin) | A MkDocs plugin that injects the mkdocs.yml extra variables into the markdown template | rosscdh | 92 |
@@ -2655,9 +2654,9 @@
 | 20 |  [dingtalk-stream-sdk-python](https://github.com/open-dingtalk/dingtalk-stream-sdk-python) | Python SDK for DingTalk Stream Mode API, Compared with the webhook mode, it is easier to access the DingTalk chatbot | open-dingtalk | 183 |
 | 21 |  [python-ngrok](https://github.com/hauntek/python-ngrok) | 基于Python 编写的高性能Ngrok客户端，有效解决内存泄漏 | hauntek | 345 |
 | 22 |  [gitlab-templates](https://github.com/chesapeaketechnology/gitlab-templates) | A repository of shared GitLab pipelines templates | chesapeaketechnology | 15 |
-| 23 |  [docker-android](https://github.com/budtmo/docker-android) | Android in docker solution with noVNC supported, video recording, mcp server and AI-agent | budtmo | 16289 |
+| 23 |  [docker-android](https://github.com/budtmo/docker-android) | Android in docker solution with noVNC supported, video recording, mcp server and AI-agent | budtmo | 16292 |
 | 24 |  [cp-all-in-one](https://github.com/confluentinc/cp-all-in-one) | docker-compose.yml files for cp-all-in-one , cp-all-in-one-community, cp-all-in-one-cloud, Apache Kafka Confluent Platform | confluentinc | 1163 |
-| 25 |  [dify](https://github.com/langgenius/dify) | Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. | langgenius | 162867 |
+| 25 |  [dify](https://github.com/langgenius/dify) | Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. | langgenius | 162922 |
 | 26 |  [openconnect-sso](https://github.com/vlaci/openconnect-sso) | Wrapper script for OpenConnect supporting Azure AD (SAMLv2) authentication to Cisco SSL-VPNs | vlaci | 380 |
 | 27 |  [aria2-download-and-release](https://github.com/cathaysia/aria2-download-and-release) | use aria2 download files by github actions | cathaysia | 4 |
 | 28 |  [datax-web-docker](https://github.com/wensaus/datax-web-docker) | datax-web-docker | wensaus | 50 |
@@ -2667,41 +2666,41 @@
 | 32 |  [DingtalkChatbot](https://github.com/zhuifengshen/DingtalkChatbot) | 钉钉群自定义机器人消息Python封装 | zhuifengshen | 1311 |
 | 33 |  [kolla-ansible](https://github.com/openstack/kolla-ansible) | Ansible deployment of the Kolla containers. Mirror of code maintained at opendev.org. | openstack | 900 |
 | 34 |  [iredis](https://github.com/laixintao/iredis) | Interactive Redis: A Terminal Client for Redis with AutoCompletion and Syntax Highlighting. | laixintao | 2764 |
-| 35 |  [megalinter](https://github.com/oxsecurity/megalinter) | 🦙 MegaLinter analyzes 50 languages, 22 formats, 21 tooling formats, excessive copy-pastes, spelling mistakes and security issues in your repository sources with a GitHub Action, other CI tools or locally. | oxsecurity | 2675 |
+| 35 |  [megalinter](https://github.com/oxsecurity/megalinter) | 🦙 MegaLinter analyzes 50 languages, 22 formats, 21 tooling formats, excessive copy-pastes, spelling mistakes and security issues in your repository sources with a GitHub Action, other CI tools or locally. | oxsecurity | 2676 |
 | 36 |  [envyaml](https://github.com/thesimj/envyaml) | Simple YAML configuration file parser | thesimj | 78 |
 | 37 |  [vault-certificate-deploy](https://github.com/rvojcik/vault-certificate-deploy) | Deploy SSL/TLS certificates from HashiCorp&#39;s Vault server. | rvojcik | 9 |
 | 38 |  [psycopg](https://github.com/psycopg/psycopg) | New generation PostgreSQL database adapter for the Python programming language | psycopg | 2548 |
-| 39 |  [patroni](https://github.com/patroni/patroni) | A template for PostgreSQL High Availability with Etcd, Consul, ZooKeeper, or Kubernetes | patroni | 8884 |
+| 39 |  [patroni](https://github.com/patroni/patroni) | A template for PostgreSQL High Availability with Etcd, Consul, ZooKeeper, or Kubernetes | patroni | 8885 |
 | 40 |  [thingsboard-cli](https://github.com/ascentio-tech/thingsboard-cli) | Thingsboard Command Line Interface | ascentio-tech | 2 |
 | 41 |  [thingsboard-python-rest-client](https://github.com/thingsboard/thingsboard-python-rest-client) | ThingsBoard REST API client | thingsboard | 87 |
 | 42 |  [kafka-cluster-ansible](https://github.com/116davinder/kafka-cluster-ansible) | Fully Managed Apache Kafka Cluster with Ansible &amp; Terraform. | 116davinder | 37 |
 | 43 |  [ansible-role-minio](https://github.com/ricsanfre/ansible-role-minio) | Ansible role for installing and configuring Minio | ricsanfre | 72 |
 | 44 |  [imageswap-webhook](https://github.com/phenixblue/imageswap-webhook) | Image Swap Mutating Admission Webhook for Kubernetes | phenixblue | 166 |
-| 45 |  [GScan](https://github.com/grayddq/GScan) | 本程序旨在为安全应急响应人员对Linux主机排查时提供便利，实现主机侧Checklist的自动全面化检测，根据检测结果自动数据聚合，进行黑客攻击路径溯源。 | grayddq | 2827 |
+| 45 |  [GScan](https://github.com/grayddq/GScan) | 本程序旨在为安全应急响应人员对Linux主机排查时提供便利，实现主机侧Checklist的自动全面化检测，根据检测结果自动数据聚合，进行黑客攻击路径溯源。 | grayddq | 2828 |
 | 46 |  [terraform-tui](https://github.com/idoavrah/terraform-tui) | Terraform textual UI | idoavrah | 1300 |
 | 47 |  [terramagic](https://github.com/miltlima/terramagic) | 🐍 - Wizard tool for create folders and terraform files automated, written in Python ! | miltlima | 48 |
 | 48 |  [pepper](https://github.com/saltstack/pepper) | A library and stand-alone CLI tools to access a salt-api instance | saltstack | 259 |
-| 49 |  [Resume-Matcher](https://github.com/srbhr/Resume-Matcher) | The #1 AI Harness for Building Resumes, PDFs, Cover Letters &amp; more, locally with 100+ LLMs support. | srbhr | 29576 |
+| 49 |  [Resume-Matcher](https://github.com/srbhr/Resume-Matcher) | The #1 AI Harness for Building Resumes, PDFs, Cover Letters &amp; more, locally with 100+ LLMs support. | srbhr | 29585 |
 | 50 |  [livecd-tools](https://github.com/livecd-tools/livecd-tools) | Tools for building live CDs using DNF | livecd-tools | 257 |
 | 51 |  [Horus](https://github.com/Y0ngg4n/Horus) | Horus is a customizable browser startpage/dashboard with Kubernetes application discovery and Uptime Kuma integration | Y0ngg4n | 3 |
-| 52 |  [git-filter-repo](https://github.com/newren/git-filter-repo) | Quickly rewrite git repository history (filter-branch replacement) | newren | 13620 |
+| 52 |  [git-filter-repo](https://github.com/newren/git-filter-repo) | Quickly rewrite git repository history (filter-branch replacement) | newren | 13623 |
 | 53 |  [airflow-code-editor](https://github.com/andreax79/airflow-code-editor) | A plugin for Apache Airflow that allows you to edit DAGs in browser | andreax79 | 470 |
 | 54 |  [pg_chameleon](https://github.com/the4thdoctor/pg_chameleon) | MySQL to PostgreSQL replica system | the4thdoctor | 444 |
 | 55 |  [mist-ce](https://github.com/mistio/mist-ce) | Mist is an open source, multicloud management platform | mistio | 1910 |
-| 56 |  [mypy](https://github.com/python/mypy) | Optional static typing for Python | python | 20760 |
+| 56 |  [mypy](https://github.com/python/mypy) | Optional static typing for Python | python | 20762 |
 | 57 |  [incus](https://github.com/zabbly/incus) | Incus package repository | zabbly | 584 |
-| 58 |  [nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) | Automated Nginx Reverse Proxy for Docker | nginx-proxy | 19959 |
-| 59 |  [diagrams](https://github.com/mingrammer/diagrams) | :art: Diagram as Code for prototyping cloud system architectures | mingrammer | 42853 |
+| 58 |  [nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) | Automated Nginx Reverse Proxy for Docker | nginx-proxy | 19960 |
+| 59 |  [diagrams](https://github.com/mingrammer/diagrams) | :art: Diagram as Code for prototyping cloud system architectures | mingrammer | 42855 |
 | 60 |  [bounca](https://github.com/repleo/bounca) | BounCA is a web tool to generate self-signed SSL certificates and setup a key infrastructure | repleo | 180 |
 | 61 |  [check-mqtt](https://github.com/jpmens/check-mqtt) | A Nagios/Icinga plugin for testing an MQTT broker | jpmens | 65 |
-| 62 |  [keep](https://github.com/keephq/keep) | The open-source AIOps and alert management platform | keephq | 12605 |
+| 62 |  [keep](https://github.com/keephq/keep) | The open-source AIOps and alert management platform | keephq | 12608 |
 | 63 |  [awesome-dash](https://github.com/ucg8j/awesome-dash) | A curated list of awesome Dash (plotly) resources | ucg8j | 2274 |
 | 64 |  [mck8s](https://github.com/moule3053/mck8s) | mck8s: Orchestration platform for multi-cluster k8s environments | moule3053 | 74 |
-| 65 |  [word_cloud](https://github.com/amueller/word_cloud) | A little word cloud generator in Python | amueller | 10543 |
+| 65 |  [word_cloud](https://github.com/amueller/word_cloud) | A little word cloud generator in Python | amueller | 10544 |
 | 66 |  [openwisp-monitoring](https://github.com/openwisp/openwisp-monitoring) | Network monitoring system written in Python and Django, designed to be extensible, programmable, scalable and easy to use by end users: once the system is configured, monitoring checks, alerts and metric collection happens automatically. | openwisp | 262 |
 | 67 |  [k8s-security-dashboard](https://github.com/k8scop/k8s-security-dashboard) | A security monitoring solution for Kubernetes | k8scop | 132 |
 | 68 |  [kubetop](https://github.com/LeastAuthority/kubetop) | A top(1)-like tool for Kubernetes. | LeastAuthority | 187 |
-| 69 |  [cluster-template](https://github.com/onedr0p/cluster-template) | A template for deploying a Talos Kubernetes cluster including Flux for GitOps | onedr0p | 2847 |
+| 69 |  [cluster-template](https://github.com/onedr0p/cluster-template) | A template for deploying a Talos Kubernetes cluster including Flux for GitOps | onedr0p | 2848 |
 | 70 |  [cli-dictionary](https://github.com/cli-dictionary/cli-dictionary) | Dictionary for command line. | cli-dictionary | 46 |
 | 71 |  [community-ops](https://github.com/zufardhiyaulhaq/community-ops) | Example GitOps pattern for multiple Kubernetes clusters using ArgoCD, sealed-secrets, Helmfile, Kustomize, and python scripts. Implemented in my Kubernetes clusters. | zufardhiyaulhaq | 32 |
 | 72 |  [pandashells](https://github.com/robdmc/pandashells) | :panda_face: Bringing the python data stack to the shell prompt | robdmc | 791 |
@@ -2716,33 +2715,33 @@
 | 81 |  [lastversion](https://github.com/dvershinin/lastversion) | Find the latest release version of an arbitrary project | dvershinin | 461 |
 | 82 |  [aws-ec2-instance-connect-cli](https://github.com/aws/aws-ec2-instance-connect-cli) | This is an all-in-one client for EC2 Instance Connect that handles key brokerage and establishing connection to EC2 Instances through an interface near-identical to standard system ssh, sftp, and other utilities. | aws | 168 |
 | 83 |  [delete-docker-registry-image](https://github.com/burnettk/delete-docker-registry-image) | If you are running a private v2 docker registry, and you are storing your data on disk, running this script from the machine where the data lives will let you fully delete an image or tag | burnettk | 717 |
-| 84 |  [devops-exercises](https://github.com/bregman-arie/devops-exercises) | Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions | bregman-arie | 87136 |
+| 84 |  [devops-exercises](https://github.com/bregman-arie/devops-exercises) | Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions | bregman-arie | 87148 |
 | 85 |  [Algorithms](https://github.com/BluesChang/Algorithms) | 剑指Offer（第二版）/程序员代码面试指南（第2版）/LeetCode/LintCode | BluesChang | 85 |
 | 86 |  [jtbl](https://github.com/kellyjonbrazil/jtbl) | CLI tool to convert JSON and JSON Lines to terminal, CSV, HTTP, and markdown tables | kellyjonbrazil | 347 |
-| 87 |  [python-fire](https://github.com/google/python-fire) | Python Fire is a library for automatically generating command line interfaces (CLIs) from absolutely any Python object. | google | 28239 |
+| 87 |  [python-fire](https://github.com/google/python-fire) | Python Fire is a library for automatically generating command line interfaces (CLIs) from absolutely any Python object. | google | 28240 |
 | 88 |  [djLint](https://github.com/djlint/djLint) | HTML template formatter and linter for Django, Jinja, Twig, Nunjucks, Handlebars, Mustache, Liquid, Go templates, Angular, Tera, Askama and Mako. Formats markup and template syntax together, and lints for accessibility, correctness and style. CLI, language server (LSP), pre-commit hook, VS Code and Zed extensions, and plugins for AI coding agents. | djlint | 969 |
 | 89 |  [gitlabci-lint-pre-commit-hook](https://github.com/emmeowzing/gitlabci-lint-pre-commit-hook) | A pre-commit hook that lints Gitlab CI configurations | emmeowzing | 20 |
-| 90 |  [funNLP](https://github.com/fighting41love/funNLP) | 中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌词库、汽车零件词库、连续英文切割、各种中文词向量、公司名字大全、古诗词库、IT词库、财经词库、成语词库、地名词库、历史名人词库、诗词词库、医学词库、饮食词库、法律词库、汽车词库、动物词库、中文聊天语料、中文谣言数据、百度中文问答数据集、句子相似度匹配算法集合、bert资源、文本生成&amp;摘要相关工具、cocoNLP信息抽取工具、国内电话号码正则匹配、清华大学XLORE:中英文跨语言百科知识图谱、清华大学人工智能技术系列报告、自然语言生成、NLU太难了系列、自动对联数据及机器人、用户名黑名单列表、罪名法务名词及分类模型、微信公众号语料、cs224n深度学习自然语言处理课程、中文手写汉字识别、中文自然语言处理 语料/数据集、变量命名神器、分词语料库+代码、任务型对话英文数据集、ASR 语音数据集 + 基于深度学习的中文语音识别系统、笑声检测器、Microsoft多语言数字/单位/如日期时间识别包、中华新华字典数据库及api(包括常用歇后语、成语、词语和汉字)、文档图谱自动生成、SpaCy 中文模型、Common Voice语音识别数据集新版、神经网络关系抽取、基于bert的命名实体识别、关键词(Keyphrase)抽取包pke、基于医疗领域知识图谱的问答系统、基于依存句法与语义角色标注的事件三元组抽取、依存句法分析4万句高质量标注数据、cnocr：用来做中文OCR的Python3包、中文人物关系知识图谱项目、中文nlp竞赛项目及代码汇总、中文字符数据、speech-aligner: 从“人声语音”及其“语言文本”产生音素级别时间对齐标注的工具、AmpliGraph: 知识图谱表示学习(Python)库：知识图谱概念链接预测、Scattertext 文本可视化(python)、语言/知识表示工具：BERT &amp; ERNIE、中文对比英文自然语言处理NLP的区别综述、Synonyms中文近义词工具包、HarvestText领域自适应文本挖掘工具（新词发现-情感分析-实体链接等）、word2word：(Python)方便易用的多语言词-词对集：62种语言/3,564个多语言对、语音识别语料生成工具：从具有音频/字幕的在线视频创建自动语音识别(ASR)语料库、构建医疗实体识别的模型（包含词典和语料标注）、单文档非监督的关键词抽取、Kashgari中使用gpt-2语言模型、开源的金融投资数据提取工具、文本自动摘要库TextTeaser: 仅支持英文、人民日报语料处理工具集、一些关于自然语言的基本模型、基于14W歌曲知识库的问答尝试--功能包括歌词接龙and已知歌词找歌曲以及歌曲歌手歌词三角关系的问答、基于Siamese bilstm模型的相似句子判定模型并提供训练数据集和测试数据集、用Transformer编解码模型实现的根据Hacker News文章标题自动生成评论、用BERT进行序列标记和文本分类的模板代码、LitBank：NLP数据集——支持自然语言处理和计算人文学科任务的100部带标记英文小说语料、百度开源的基准信息抽取系统、虚假新闻数据集、Facebook: LAMA语言模型分析，提供Transformer-XL/BERT/ELMo/GPT预训练语言模型的统一访问接口、CommonsenseQA：面向常识的英文QA挑战、中文知识图谱资料、数据及工具、各大公司内部里大牛分享的技术文档 PDF 或者 PPT、自然语言生成SQL语句（英文）、中文NLP数据增强（EDA）工具、英文NLP数据增强工具 、基于医药知识图谱的智能问答系统、京东商品知识图谱、基于mongodb存储的军事领域知识图谱问答项目、基于远监督的中文关系抽取、语音情感分析、中文ULMFiT-情感分析-文本分类-语料及模型、一个拍照做题程序、世界各国大规模人名库、一个利用有趣中文语料库 qingyun 训练出来的中文聊天机器人、中文聊天机器人seqGAN、省市区镇行政区划数据带拼音标注、教育行业新闻语料库包含自动文摘功能、开放了对话机器人-知识图谱-语义理解-自然语言处理工具及数据、中文知识图谱：基于百度百科中文页面-抽取三元组信息-构建中文知识图谱、masr: 中文语音识别-提供预训练模型-高识别率、Python音频数据增广库、中文全词覆盖BERT及两份阅读理解数据、ConvLab：开源多域端到端对话系统平台、中文自然语言处理数据集、基于最新版本rasa搭建的对话系统、基于TensorFlow和BERT的管道式实体及关系抽取、一个小型的证券知识图谱/知识库、复盘所有NLP比赛的TOP方案、OpenCLaP：多领域开源中文预训练语言模型仓库、UER：基于不同语料+编码器+目标任务的中文预训练模型仓库、中文自然语言处理向量合集、基于金融-司法领域(兼有闲聊性质)的聊天机器人、g2pC：基于上下文的汉语读音自动标记模块、Zincbase 知识图谱构建工具包、诗歌质量评价/细粒度情感诗歌语料库、快速转化「中文数字」和「阿拉伯数字」、百度知道问答语料库、基于知识图谱的问答系统、jieba_fast 加速版的jieba、正则表达式教程、中文阅读理解数据集、基于BERT等最新语言模型的抽取式摘要提取、Python利用深度学习进行文本摘要的综合指南、知识图谱深度学习相关资料整理、维基大规模平行文本语料、StanfordNLP 0.2.0：纯Python版自然语言处理包、NeuralNLP-NeuralClassifier：腾讯开源深度学习文本分类工具、端到端的封闭域对话系统、中文命名实体识别：NeuroNER vs. BertNER、新闻事件线索抽取、2019年百度的三元组抽取比赛：“科学空间队”源码、基于依存句法的开放域文本知识三元组抽取和知识库构建、中文的GPT2训练代码、ML-NLP - 机器学习(Machine Learning)NLP面试中常考到的知识点和代码实现、nlp4han:中文自然语言处理工具集(断句/分词/词性标注/组块/句法分析/语义分析/NER/N元语法/HMM/代词消解/情感分析/拼写检查、XLM：Facebook的跨语言预训练语言模型、用基于BERT的微调和特征提取方法来进行知识图谱百度百科人物词条属性抽取、中文自然语言处理相关的开放任务-数据集-当前最佳结果、CoupletAI - 基于CNN+Bi-LSTM+Attention 的自动对对联系统、抽象知识图谱、MiningZhiDaoQACorpus - 580万百度知道问答数据挖掘项目、brat rapid annotation tool: 序列标注工具、大规模中文知识图谱数据：1.4亿实体、数据增强在机器翻译及其他nlp任务中的应用及效果、allennlp阅读理解:支持多种数据和模型、PDF表格数据提取工具 、 Graphbrain：AI开源软件库和科研工具，目的是促进自动意义提取和文本理解以及知识的探索和推断、简历自动筛选系统、基于命名实体识别的简历自动摘要、中文语言理解测评基准，包括代表性的数据集&amp;基准模型&amp;语料库&amp;排行榜、树洞 OCR 文字识别 、从包含表格的扫描图片中识别表格和文字、语声迁移、Python口语自然语言处理工具集(英文)、 similarity：相似度计算工具包，java编写、海量中文预训练ALBERT模型 、Transformers 2.0 、基于大规模音频数据集Audioset的音频增强 、Poplar：网页版自然语言标注工具、图片文字去除，可用于漫画翻译 、186种语言的数字叫法库、Amazon发布基于知识的人-人开放领域对话数据集 、中文文本纠错模块代码、繁简体转换 、 Python实现的多种文本可读性评价指标、类似于人名/地名/组织机构名的命名体识别数据集 、东南大学《知识图谱》研究生课程(资料)、. 英文拼写检查库 、 wwsearch是企业微信后台自研的全文检索引擎、CHAMELEON：深度学习新闻推荐系统元架构 、 8篇论文梳理BERT相关模型进展与反思、DocSearch：免费文档搜索引擎、 LIDA：轻量交互式对话标注工具 、aili - the fastest in-memory index in the East 东半球最快并发索引 、知识图谱车音工作项目、自然语言生成资源大全 、中日韩分词库mecab的Python接口库、中文文本摘要/关键词提取、汉字字符特征提取器 (featurizer)，提取汉字的特征（发音特征、字形特征）用做深度学习的特征、中文生成任务基准测评 、中文缩写数据集、中文任务基准测评 - 代表性的数据集-基准(预训练)模型-语料库-baseline-工具包-排行榜、PySS3：面向可解释AI的SS3文本分类器机器可视化工具 、中文NLP数据集列表、COPE - 格律诗编辑程序、doccano：基于网页的开源协同多语言文本标注工具 、PreNLP：自然语言预处理库、简单的简历解析器，用来从简历中提取关键信息、用于中文闲聊的GPT2模型：GPT2-chitchat、基于检索聊天机器人多轮响应选择相关资源列表(Leaderboards、Datasets、Papers)、(Colab)抽象文本摘要实现集锦(教程 、词语拼音数据、高效模糊搜索工具、NLP数据增广资源集、微软对话机器人框架 、 GitHub Typo Corpus：大规模GitHub多语言拼写错误/语法错误数据集、TextCluster：短文本聚类预处理模块 Short text cluster、面向语音识别的中文文本规范化、BLINK：最先进的实体链接库、BertPunc：基于BERT的最先进标点修复模型、Tokenizer：快速、可定制的文本词条化库、中文语言理解测评基准，包括代表性的数据集、基准(预训练)模型、语料库、排行榜、spaCy 医学文本挖掘与信息提取 、 NLP任务示例项目代码集、 python拼写检查库、chatbot-list - 行业内关于智能客服、聊天机器人的应用和架构、算法分享和介绍、语音质量评价指标(MOSNet, BSSEval, STOI, PESQ, SRMR)、 用138GB语料训练的法文RoBERTa预训练语言模型 、BERT-NER-Pytorch：三种不同模式的BERT中文NER实验、无道词典 - 有道词典的命令行版本，支持英汉互查和在线查询、2019年NLP亮点回顾、 Chinese medical dialogue data 中文医疗对话数据集 、最好的汉字数字(中文数字)-阿拉伯数字转换工具、 基于百科知识库的中文词语多词义/义项获取与特定句子词语语义消歧、awesome-nlp-sentiment-analysis - 情感分析、情绪原因识别、评价对象和评价词抽取、LineFlow：面向所有深度学习框架的NLP数据高效加载器、中文医学NLP公开资源整理 、MedQuAD：(英文)医学问答数据集、将自然语言数字串解析转换为整数和浮点数、Transfer Learning in Natural Language Processing (NLP) 、面向语音识别的中文/英文发音辞典、Tokenizers：注重性能与多功能性的最先进分词器、CLUENER 细粒度命名实体识别 Fine Grained Named Entity Recognition、 基于BERT的中文命名实体识别、中文谣言数据库、NLP数据集/基准任务大列表、nlp相关的一些论文及代码, 包括主题模型、词向量(Word Embedding)、命名实体识别(NER)、文本分类(Text Classificatin)、文本生成(Text Generation)、文本相似性(Text Similarity)计算等，涉及到各种与nlp相关的算法，基于keras和tensorflow 、Python文本挖掘/NLP实战示例、 Blackstone：面向非结构化法律文本的spaCy pipeline和NLP模型通过同义词替换实现文本“变脸” 、中文 预训练 ELECTREA 模型: 基于对抗学习 pretrain Chinese Model 、albert-chinese-ner - 用预训练语言模型ALBERT做中文NER 、基于GPT2的特定主题文本生成/文本增广、开源预训练语言模型合集、多语言句向量包、编码、标记和实现：一种可控高效的文本生成方法、 英文脏话大列表 、attnvis：GPT2、BERT等transformer语言模型注意力交互可视化、CoVoST：Facebook发布的多语种语音-文本翻译语料库，包括11种语言(法语、德语、荷兰语、俄语、西班牙语、意大利语、土耳其语、波斯语、瑞典语、蒙古语和中文)的语音、文字转录及英文译文、Jiagu自然语言处理工具 - 以BiLSTM等模型为基础，提供知识图谱关系抽取 中文分词 词性标注 命名实体识别 情感分析 新词发现 关键词 文本摘要 文本聚类等功能、用unet实现对文档表格的自动检测，表格重建、NLP事件提取文献资源列表 、 金融领域自然语言处理研究资源大列表、CLUEDatasetSearch - 中英文NLP数据集：搜索所有中文NLP数据集，附常用英文NLP数据集 、medical_NER - 中文医学知识图谱命名实体识别 、(哈佛)讲因果推理的免费书、知识图谱相关学习资料/数据集/工具资源大列表、Forte：灵活强大的自然语言处理pipeline工具集 、Python字符串相似性算法库、PyLaia：面向手写文档分析的深度学习工具包、TextFooler：针对文本分类/推理的对抗文本生成模块、Haystack：灵活、强大的可扩展问答(QA)框架、中文关键短语抽取工具 | fighting41love | 85004 |
+| 90 |  [funNLP](https://github.com/fighting41love/funNLP) | 中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌词库、汽车零件词库、连续英文切割、各种中文词向量、公司名字大全、古诗词库、IT词库、财经词库、成语词库、地名词库、历史名人词库、诗词词库、医学词库、饮食词库、法律词库、汽车词库、动物词库、中文聊天语料、中文谣言数据、百度中文问答数据集、句子相似度匹配算法集合、bert资源、文本生成&amp;摘要相关工具、cocoNLP信息抽取工具、国内电话号码正则匹配、清华大学XLORE:中英文跨语言百科知识图谱、清华大学人工智能技术系列报告、自然语言生成、NLU太难了系列、自动对联数据及机器人、用户名黑名单列表、罪名法务名词及分类模型、微信公众号语料、cs224n深度学习自然语言处理课程、中文手写汉字识别、中文自然语言处理 语料/数据集、变量命名神器、分词语料库+代码、任务型对话英文数据集、ASR 语音数据集 + 基于深度学习的中文语音识别系统、笑声检测器、Microsoft多语言数字/单位/如日期时间识别包、中华新华字典数据库及api(包括常用歇后语、成语、词语和汉字)、文档图谱自动生成、SpaCy 中文模型、Common Voice语音识别数据集新版、神经网络关系抽取、基于bert的命名实体识别、关键词(Keyphrase)抽取包pke、基于医疗领域知识图谱的问答系统、基于依存句法与语义角色标注的事件三元组抽取、依存句法分析4万句高质量标注数据、cnocr：用来做中文OCR的Python3包、中文人物关系知识图谱项目、中文nlp竞赛项目及代码汇总、中文字符数据、speech-aligner: 从“人声语音”及其“语言文本”产生音素级别时间对齐标注的工具、AmpliGraph: 知识图谱表示学习(Python)库：知识图谱概念链接预测、Scattertext 文本可视化(python)、语言/知识表示工具：BERT &amp; ERNIE、中文对比英文自然语言处理NLP的区别综述、Synonyms中文近义词工具包、HarvestText领域自适应文本挖掘工具（新词发现-情感分析-实体链接等）、word2word：(Python)方便易用的多语言词-词对集：62种语言/3,564个多语言对、语音识别语料生成工具：从具有音频/字幕的在线视频创建自动语音识别(ASR)语料库、构建医疗实体识别的模型（包含词典和语料标注）、单文档非监督的关键词抽取、Kashgari中使用gpt-2语言模型、开源的金融投资数据提取工具、文本自动摘要库TextTeaser: 仅支持英文、人民日报语料处理工具集、一些关于自然语言的基本模型、基于14W歌曲知识库的问答尝试--功能包括歌词接龙and已知歌词找歌曲以及歌曲歌手歌词三角关系的问答、基于Siamese bilstm模型的相似句子判定模型并提供训练数据集和测试数据集、用Transformer编解码模型实现的根据Hacker News文章标题自动生成评论、用BERT进行序列标记和文本分类的模板代码、LitBank：NLP数据集——支持自然语言处理和计算人文学科任务的100部带标记英文小说语料、百度开源的基准信息抽取系统、虚假新闻数据集、Facebook: LAMA语言模型分析，提供Transformer-XL/BERT/ELMo/GPT预训练语言模型的统一访问接口、CommonsenseQA：面向常识的英文QA挑战、中文知识图谱资料、数据及工具、各大公司内部里大牛分享的技术文档 PDF 或者 PPT、自然语言生成SQL语句（英文）、中文NLP数据增强（EDA）工具、英文NLP数据增强工具 、基于医药知识图谱的智能问答系统、京东商品知识图谱、基于mongodb存储的军事领域知识图谱问答项目、基于远监督的中文关系抽取、语音情感分析、中文ULMFiT-情感分析-文本分类-语料及模型、一个拍照做题程序、世界各国大规模人名库、一个利用有趣中文语料库 qingyun 训练出来的中文聊天机器人、中文聊天机器人seqGAN、省市区镇行政区划数据带拼音标注、教育行业新闻语料库包含自动文摘功能、开放了对话机器人-知识图谱-语义理解-自然语言处理工具及数据、中文知识图谱：基于百度百科中文页面-抽取三元组信息-构建中文知识图谱、masr: 中文语音识别-提供预训练模型-高识别率、Python音频数据增广库、中文全词覆盖BERT及两份阅读理解数据、ConvLab：开源多域端到端对话系统平台、中文自然语言处理数据集、基于最新版本rasa搭建的对话系统、基于TensorFlow和BERT的管道式实体及关系抽取、一个小型的证券知识图谱/知识库、复盘所有NLP比赛的TOP方案、OpenCLaP：多领域开源中文预训练语言模型仓库、UER：基于不同语料+编码器+目标任务的中文预训练模型仓库、中文自然语言处理向量合集、基于金融-司法领域(兼有闲聊性质)的聊天机器人、g2pC：基于上下文的汉语读音自动标记模块、Zincbase 知识图谱构建工具包、诗歌质量评价/细粒度情感诗歌语料库、快速转化「中文数字」和「阿拉伯数字」、百度知道问答语料库、基于知识图谱的问答系统、jieba_fast 加速版的jieba、正则表达式教程、中文阅读理解数据集、基于BERT等最新语言模型的抽取式摘要提取、Python利用深度学习进行文本摘要的综合指南、知识图谱深度学习相关资料整理、维基大规模平行文本语料、StanfordNLP 0.2.0：纯Python版自然语言处理包、NeuralNLP-NeuralClassifier：腾讯开源深度学习文本分类工具、端到端的封闭域对话系统、中文命名实体识别：NeuroNER vs. BertNER、新闻事件线索抽取、2019年百度的三元组抽取比赛：“科学空间队”源码、基于依存句法的开放域文本知识三元组抽取和知识库构建、中文的GPT2训练代码、ML-NLP - 机器学习(Machine Learning)NLP面试中常考到的知识点和代码实现、nlp4han:中文自然语言处理工具集(断句/分词/词性标注/组块/句法分析/语义分析/NER/N元语法/HMM/代词消解/情感分析/拼写检查、XLM：Facebook的跨语言预训练语言模型、用基于BERT的微调和特征提取方法来进行知识图谱百度百科人物词条属性抽取、中文自然语言处理相关的开放任务-数据集-当前最佳结果、CoupletAI - 基于CNN+Bi-LSTM+Attention 的自动对对联系统、抽象知识图谱、MiningZhiDaoQACorpus - 580万百度知道问答数据挖掘项目、brat rapid annotation tool: 序列标注工具、大规模中文知识图谱数据：1.4亿实体、数据增强在机器翻译及其他nlp任务中的应用及效果、allennlp阅读理解:支持多种数据和模型、PDF表格数据提取工具 、 Graphbrain：AI开源软件库和科研工具，目的是促进自动意义提取和文本理解以及知识的探索和推断、简历自动筛选系统、基于命名实体识别的简历自动摘要、中文语言理解测评基准，包括代表性的数据集&amp;基准模型&amp;语料库&amp;排行榜、树洞 OCR 文字识别 、从包含表格的扫描图片中识别表格和文字、语声迁移、Python口语自然语言处理工具集(英文)、 similarity：相似度计算工具包，java编写、海量中文预训练ALBERT模型 、Transformers 2.0 、基于大规模音频数据集Audioset的音频增强 、Poplar：网页版自然语言标注工具、图片文字去除，可用于漫画翻译 、186种语言的数字叫法库、Amazon发布基于知识的人-人开放领域对话数据集 、中文文本纠错模块代码、繁简体转换 、 Python实现的多种文本可读性评价指标、类似于人名/地名/组织机构名的命名体识别数据集 、东南大学《知识图谱》研究生课程(资料)、. 英文拼写检查库 、 wwsearch是企业微信后台自研的全文检索引擎、CHAMELEON：深度学习新闻推荐系统元架构 、 8篇论文梳理BERT相关模型进展与反思、DocSearch：免费文档搜索引擎、 LIDA：轻量交互式对话标注工具 、aili - the fastest in-memory index in the East 东半球最快并发索引 、知识图谱车音工作项目、自然语言生成资源大全 、中日韩分词库mecab的Python接口库、中文文本摘要/关键词提取、汉字字符特征提取器 (featurizer)，提取汉字的特征（发音特征、字形特征）用做深度学习的特征、中文生成任务基准测评 、中文缩写数据集、中文任务基准测评 - 代表性的数据集-基准(预训练)模型-语料库-baseline-工具包-排行榜、PySS3：面向可解释AI的SS3文本分类器机器可视化工具 、中文NLP数据集列表、COPE - 格律诗编辑程序、doccano：基于网页的开源协同多语言文本标注工具 、PreNLP：自然语言预处理库、简单的简历解析器，用来从简历中提取关键信息、用于中文闲聊的GPT2模型：GPT2-chitchat、基于检索聊天机器人多轮响应选择相关资源列表(Leaderboards、Datasets、Papers)、(Colab)抽象文本摘要实现集锦(教程 、词语拼音数据、高效模糊搜索工具、NLP数据增广资源集、微软对话机器人框架 、 GitHub Typo Corpus：大规模GitHub多语言拼写错误/语法错误数据集、TextCluster：短文本聚类预处理模块 Short text cluster、面向语音识别的中文文本规范化、BLINK：最先进的实体链接库、BertPunc：基于BERT的最先进标点修复模型、Tokenizer：快速、可定制的文本词条化库、中文语言理解测评基准，包括代表性的数据集、基准(预训练)模型、语料库、排行榜、spaCy 医学文本挖掘与信息提取 、 NLP任务示例项目代码集、 python拼写检查库、chatbot-list - 行业内关于智能客服、聊天机器人的应用和架构、算法分享和介绍、语音质量评价指标(MOSNet, BSSEval, STOI, PESQ, SRMR)、 用138GB语料训练的法文RoBERTa预训练语言模型 、BERT-NER-Pytorch：三种不同模式的BERT中文NER实验、无道词典 - 有道词典的命令行版本，支持英汉互查和在线查询、2019年NLP亮点回顾、 Chinese medical dialogue data 中文医疗对话数据集 、最好的汉字数字(中文数字)-阿拉伯数字转换工具、 基于百科知识库的中文词语多词义/义项获取与特定句子词语语义消歧、awesome-nlp-sentiment-analysis - 情感分析、情绪原因识别、评价对象和评价词抽取、LineFlow：面向所有深度学习框架的NLP数据高效加载器、中文医学NLP公开资源整理 、MedQuAD：(英文)医学问答数据集、将自然语言数字串解析转换为整数和浮点数、Transfer Learning in Natural Language Processing (NLP) 、面向语音识别的中文/英文发音辞典、Tokenizers：注重性能与多功能性的最先进分词器、CLUENER 细粒度命名实体识别 Fine Grained Named Entity Recognition、 基于BERT的中文命名实体识别、中文谣言数据库、NLP数据集/基准任务大列表、nlp相关的一些论文及代码, 包括主题模型、词向量(Word Embedding)、命名实体识别(NER)、文本分类(Text Classificatin)、文本生成(Text Generation)、文本相似性(Text Similarity)计算等，涉及到各种与nlp相关的算法，基于keras和tensorflow 、Python文本挖掘/NLP实战示例、 Blackstone：面向非结构化法律文本的spaCy pipeline和NLP模型通过同义词替换实现文本“变脸” 、中文 预训练 ELECTREA 模型: 基于对抗学习 pretrain Chinese Model 、albert-chinese-ner - 用预训练语言模型ALBERT做中文NER 、基于GPT2的特定主题文本生成/文本增广、开源预训练语言模型合集、多语言句向量包、编码、标记和实现：一种可控高效的文本生成方法、 英文脏话大列表 、attnvis：GPT2、BERT等transformer语言模型注意力交互可视化、CoVoST：Facebook发布的多语种语音-文本翻译语料库，包括11种语言(法语、德语、荷兰语、俄语、西班牙语、意大利语、土耳其语、波斯语、瑞典语、蒙古语和中文)的语音、文字转录及英文译文、Jiagu自然语言处理工具 - 以BiLSTM等模型为基础，提供知识图谱关系抽取 中文分词 词性标注 命名实体识别 情感分析 新词发现 关键词 文本摘要 文本聚类等功能、用unet实现对文档表格的自动检测，表格重建、NLP事件提取文献资源列表 、 金融领域自然语言处理研究资源大列表、CLUEDatasetSearch - 中英文NLP数据集：搜索所有中文NLP数据集，附常用英文NLP数据集 、medical_NER - 中文医学知识图谱命名实体识别 、(哈佛)讲因果推理的免费书、知识图谱相关学习资料/数据集/工具资源大列表、Forte：灵活强大的自然语言处理pipeline工具集 、Python字符串相似性算法库、PyLaia：面向手写文档分析的深度学习工具包、TextFooler：针对文本分类/推理的对抗文本生成模块、Haystack：灵活、强大的可扩展问答(QA)框架、中文关键短语抽取工具 | fighting41love | 85012 |
 | 91 |  [hikaru](https://github.com/haxsaw/hikaru) | Move smoothly between Kubernetes YAML and Python for creating/updating/componentizing configurations. | haxsaw | 209 |
 | 92 |  [kubediff](https://github.com/weaveworks/kubediff) | Kubediff: a tool for Kubernetes to show differences between running state and version controlled configuration. | weaveworks | 1174 |
-| 93 |  [yamllint](https://github.com/adrienverge/yamllint) | A linter for YAML files. | adrienverge | 3500 |
+| 93 |  [yamllint](https://github.com/adrienverge/yamllint) | A linter for YAML files. | adrienverge | 3501 |
 | 94 |  [gefyra](https://github.com/gefyrahq/gefyra) | Blazingly-fast :rocket:, rock-solid, local application development :arrow_right: with Kubernetes. | gefyrahq | 799 |
 | 95 |  [hull](https://github.com/vidispine/hull) | The incredible HULL - Helm Uniform Layer Library - is a Helm library chart to improve Helm chart based workflows. | vidispine | 292 |
 | 96 |  [cmak-docker](https://github.com/eshepelyuk/cmak-docker) | CMAK (prev. Kafka Manager) and cmak2zk docker images | eshepelyuk | 220 |
 | 97 |  [cmak-operator](https://github.com/eshepelyuk/cmak-operator) | CMAK (prev. Kafka Manager) for Kubernetes | eshepelyuk | 59 |
 | 98 |  [strimzi-kafka-cli](https://github.com/SystemCraftsman/strimzi-kafka-cli) | Command Line Interface and MCP Server for the Strimzi Kafka Operator | SystemCraftsman | 93 |
-| 99 |  [cassandra-medusa](https://github.com/thelastpickle/cassandra-medusa) | Apache Cassandra Backup and Restore Tool | thelastpickle | 297 |
-| 100 |  [asciimatics](https://github.com/peterbrittain/asciimatics) | A cross platform package to do curses-like operations, plus higher level APIs and widgets to create text UIs and ASCII art animations | peterbrittain | 4315 |
+| 99 |  [cassandra-medusa](https://github.com/thelastpickle/cassandra-medusa) | Apache Cassandra Backup and Restore Tool | thelastpickle | 296 |
+| 100 |  [asciimatics](https://github.com/peterbrittain/asciimatics) | A cross platform package to do curses-like operations, plus higher level APIs and widgets to create text UIs and ASCII art animations | peterbrittain | 4316 |
 | 101 |  [rq-dashboard](https://github.com/Parallels/rq-dashboard) | Flask-based web front-end for monitoring RQ queues | Parallels | 1518 |
 | 102 |  [microservices-demo](https://github.com/microservices-demo/microservices-demo) | Deployment scripts &amp; config for Sock Shop | microservices-demo | 3776 |
 | 103 |  [container-app-conf](https://github.com/markusressel/container-app-conf) | Convenient configuration of containerized applications | markusressel | 5 |
-| 104 |  [keel-telegram-bot](https://github.com/markusressel/keel-telegram-bot) | A telegram bot for https://keel.sh/ and Helm Controller | markusressel | 12 |
-| 105 |  [checkov](https://github.com/bridgecrewio/checkov) | Prevent cloud misconfigurations and find vulnerabilities during build-time in infrastructure as code, container images and open source packages with Checkov by Bridgecrew. | bridgecrewio | 9216 |
+| 104 |  [keel-telegram-bot](https://github.com/markusressel/keel-telegram-bot) | A telegram bot for https://keel.sh/ and Helm Controller | markusressel | 11 |
+| 105 |  [checkov](https://github.com/bridgecrewio/checkov) | Prevent cloud misconfigurations and find vulnerabilities during build-time in infrastructure as code, container images and open source packages with Checkov by Bridgecrew. | bridgecrewio | 9218 |
 | 106 |  [OpenCDN](https://github.com/firefoxbug/OpenCDN) | OpenCDN是一套快速部署CDN加速的工具。 | firefoxbug | 135 |
 | 107 |  [awesome-django](https://github.com/wsvincent/awesome-django) | A curated list of awesome things related to Django | wsvincent | 11320 |
-| 108 |  [flet](https://github.com/flet-dev/flet) | Build realtime web, mobile and desktop apps in Python only. No frontend experience required. | flet-dev | 17618 |
+| 108 |  [flet](https://github.com/flet-dev/flet) | Build realtime web, mobile and desktop apps in Python only. No frontend experience required. | flet-dev | 17620 |
 | 109 |  [mkdocs-mermaid2-plugin](https://github.com/fralau/mkdocs-mermaid2-plugin) | A Mermaid graphs plugin for mkdocs | fralau | 289 |
-| 110 |  [mkdocs](https://github.com/mkdocs/mkdocs) | Project documentation with Markdown. | mkdocs | 22606 |
+| 110 |  [mkdocs](https://github.com/mkdocs/mkdocs) | Project documentation with Markdown. | mkdocs | 22605 |
 | 111 |  [kptop](https://github.com/eslam-gomaa/kptop) | A Python tool that offers beautiful CLI monitoring based on Prometheus metrics, with Kubernetes integration through PodPortForward | eslam-gomaa | 278 |
 | 112 |  [pulp_container](https://github.com/pulp/pulp_container) | Pulp Container Registry | pulp | 32 |
 | 113 |  [scuba](https://github.com/JonathonReinhart/scuba) | Simple Container-Utilizing Build Apparatus | JonathonReinhart | 99 |
@@ -2750,7 +2749,7 @@
 | 115 |  [doku](https://github.com/amerkurev/doku) | 💽 Doku - Docker disk usage dashboard | amerkurev | 452 |
 | 116 |  [pygwalker](https://github.com/Kanaries/pygwalker) | PyGWalker: Turn your dataframe into an interactive UI for visual analysis | Kanaries | 16014 |
 | 117 |  [elasticsearch-py](https://github.com/elastic/elasticsearch-py) | Official Python client for Elasticsearch | elastic | 4391 |
-| 118 |  [kubernetes-chatgpt-bot](https://github.com/robusta-dev/kubernetes-chatgpt-bot) | A ChatGPT bot for Kubernetes issues. | robusta-dev | 907 |
+| 118 |  [kubernetes-chatgpt-bot](https://github.com/robusta-dev/kubernetes-chatgpt-bot) | A ChatGPT bot for Kubernetes issues. | robusta-dev | 906 |
 | 119 |  [gixy](https://github.com/yandex/gixy) | Nginx configuration static analyzer | yandex | 8548 |
 | 120 |  [ngxtop](https://github.com/lebinh/ngxtop) | Real-time metrics for nginx server | lebinh | 6520 |
 | 121 |  [shiv](https://github.com/linkedin/shiv) | shiv is a command line utility for building fully self contained Python zipapps as outlined in PEP 441, but with all their dependencies included. | linkedin | 1950 |
@@ -2762,9 +2761,9 @@
 | 127 |  [yq](https://github.com/kislyuk/yq) | Command-line YAML, XML, TOML processor - jq wrapper for YAML/XML/TOML documents | kislyuk | 3009 |
 | 128 |  [j2cli](https://github.com/kolypto/j2cli) | Jinja2 Command-Line Tool, reworked | kolypto | 745 |
 | 129 |  [helm-charts](https://github.com/komodorio/helm-charts) | Komodor.io public helm charts | komodorio | 81 |
-| 130 |  [aws-cli](https://github.com/aws/aws-cli) | Universal Command Line Interface for Amazon Web Services | aws | 17418 |
+| 130 |  [aws-cli](https://github.com/aws/aws-cli) | Universal Command Line Interface for Amazon Web Services | aws | 17421 |
 | 131 |  [cmdbsyncer](https://github.com/kuhn-ruess/cmdbsyncer) | Rule Based Syncronisation System with Support Checkmk, Netbox, PRTG, Ansible and many systems. | kuhn-ruess | 70 |
-| 132 |  [authentik](https://github.com/goauthentik/authentik) | The authentication glue you need. | goauthentik | 26645 |
+| 132 |  [authentik](https://github.com/goauthentik/authentik) | The authentication glue you need. | goauthentik | 26657 |
 | 133 |  [buku](https://github.com/jarun/buku) | :bookmark: Personal mini-web in text | jarun | 7265 |
 | 134 |  [docker-socket-proxy](https://github.com/Tecnativa/docker-socket-proxy) | Proxy over your Docker socket to restrict which requests it accepts | Tecnativa | 2947 |
 | 135 |  [pve-fake-subscription](https://github.com/Jamesits/pve-fake-subscription) | Disables the &#34;No valid subscription&#34; dialog on all Proxmox products, all versions. | Jamesits | 1149 |
@@ -2772,14 +2771,14 @@
 | 137 |  [proxpi](https://github.com/EpicWink/proxpi) | PyPI caching proxy | EpicWink | 208 |
 | 138 |  [OneClick-macOS-Simple-KVM](https://github.com/notAperson535/OneClick-macOS-Simple-KVM) | Tools to set up a easy, quick macOS VM in QEMU, accelerated by KVM. Works on Linux AND Windows. | notAperson535 | 963 |
 | 139 |  [prometheus-smartctl](https://github.com/matusnovak/prometheus-smartctl) | HDD S.M.A.R.T exporter for Prometheus written in Python | matusnovak | 191 |
-| 140 |  [websockify](https://github.com/novnc/websockify) | Websockify is a WebSocket to TCP proxy/bridge. This allows a browser to connect  to any application/server/service. | novnc | 4503 |
+| 140 |  [websockify](https://github.com/novnc/websockify) | Websockify is a WebSocket to TCP proxy/bridge. This allows a browser to connect  to any application/server/service. | novnc | 4504 |
 | 141 |  [docker-drag](https://github.com/NotGlop/docker-drag) | Download image from the Docker Hub HTTPS API | NotGlop | 898 |
 | 142 |  [apt-to-dnf](https://github.com/dvershinin/apt-to-dnf) | Aliases for creating &#34;apt&#34; CLI interface for RPM based distros | dvershinin | 2 |
 | 143 |  [scale-build](https://github.com/truenas/scale-build) | TrueNAS SCALE Build System | truenas | 522 |
-| 144 |  [core](https://github.com/home-assistant/core) | :house_with_garden: Open source home automation that puts local control and privacy first. | home-assistant | 92813 |
-| 145 |  [pipx](https://github.com/pypa/pipx) | Install and Run Python Applications in Isolated Environments | pypa | 13136 |
+| 144 |  [core](https://github.com/home-assistant/core) | :house_with_garden: Open source home automation that puts local control and privacy first. | home-assistant | 92826 |
+| 145 |  [pipx](https://github.com/pypa/pipx) | Install and Run Python Applications in Isolated Environments | pypa | 13129 |
 | 146 |  [passhole](https://github.com/Evidlo/passhole) | A secure hole for your passwords (KeePass CLI) | Evidlo | 231 |
-| 147 |  [fastapi](https://github.com/fastapi/fastapi) | FastAPI framework, high performance, easy to learn, fast to code, ready for production | fastapi | 105345 |
+| 147 |  [fastapi](https://github.com/fastapi/fastapi) | FastAPI framework, high performance, easy to learn, fast to code, ready for production | fastapi | 105350 |
 | 148 |  [dfimage](https://github.com/LanikSJ/dfimage) | Reverse-engineer a Dockerfile from a Docker image. | LanikSJ | 427 |
 | 149 |  [MQTT-Benchmark-Test-Tool](https://github.com/shiyazt/MQTT-Benchmark-Test-Tool) | MQTT Protocol Benchmark Test Tool | shiyazt | 3 |
 | 150 |  [birdhouse](https://github.com/eykamp/birdhouse) | Tools for the birdhouse project | eykamp | 5 |
@@ -2792,7 +2791,7 @@
 | 157 |  [thinpool_shrink](https://github.com/nkshirsagar/thinpool_shrink) | this tool will help shrink a lvm thinpool | nkshirsagar | 12 |
 | 158 |  [Nagstamon](https://github.com/HenriWahl/Nagstamon) | Nagios status monitor for your desktop. | HenriWahl | 470 |
 | 159 |  [pghoard](https://github.com/Aiven-Open/pghoard) | PostgreSQL® backup and restore service | Aiven-Open | 1425 |
-| 160 |  [healthchecks](https://github.com/healthchecks/healthchecks) | Open-source cron job and background task monitoring service, written in Python &amp; Django | healthchecks | 10607 |
+| 160 |  [healthchecks](https://github.com/healthchecks/healthchecks) | Open-source cron job and background task monitoring service, written in Python &amp; Django | healthchecks | 10610 |
 | 161 |  [skforecast](https://github.com/skforecast/skforecast) | Python library for time series forecasting using scikit-learn compatible models, statistical methods, and foundation models | skforecast | 1556 |
 | 162 |  [Thingsboard-Load-Test](https://github.com/wasslz/Thingsboard-Load-Test) | Python script that&#39;s used to do load testing on Thingsboard platform built on thingsboard-python-client-sdk | wasslz | 13 |
 | 163 |  [OpenAPT](https://github.com/ALLOcloud/OpenAPT) | Description format for APT repositories and its Python implementation using Aptly | ALLOcloud | 37 |
@@ -2808,12 +2807,12 @@
 | 173 |  [kapitan](https://github.com/kapicorp/kapitan) | Generic templated configuration management for Kubernetes, Terraform and other things | kapicorp | 1930 |
 | 174 |  [runway](https://github.com/rackspace/runway) | Simplify infrastructure/app deployment. | rackspace | 182 |
 | 175 |  [docker-registry-exporter](https://github.com/sky-uk/docker-registry-exporter) | Prometheus exporter for docker registry | sky-uk | 18 |
-| 176 |  [rescuezilla](https://github.com/rescuezilla/rescuezilla) | The Swiss Army Knife of System Recovery | rescuezilla | 2884 |
+| 176 |  [rescuezilla](https://github.com/rescuezilla/rescuezilla) | The Swiss Army Knife of System Recovery | rescuezilla | 2886 |
 | 177 |  [cookiecutter-tfmodule](https://github.com/plus3it/cookiecutter-tfmodule) | Cookiecutter template to manage consistent creation of Terraform modules. | plus3it | 9 |
 | 178 |  [terraform-inventory](https://github.com/nbering/terraform-inventory) | An Ansible dynamic inventory script to pair with nbering/terraform-provider-ansible. | nbering | 177 |
 | 179 |  [s4cmd](https://github.com/bloomreach/s4cmd) | Super S3 command line tool | bloomreach | 1392 |
 | 180 |  [python-gitlab](https://github.com/python-gitlab/python-gitlab) | A python wrapper for the GitLab API. | python-gitlab | 2484 |
-| 181 |  [pre-commit](https://github.com/pre-commit/pre-commit) | A framework for managing and maintaining multi-language pre-commit hooks. | pre-commit | 15737 |
+| 181 |  [pre-commit](https://github.com/pre-commit/pre-commit) | A framework for managing and maintaining multi-language pre-commit hooks. | pre-commit | 15736 |
 | 182 |  [adia](https://github.com/pylover/adia) | ASCII diagram language &amp; generator for UML sequence diagram. | pylover | 68 |
 | 183 |  [cloudiscovery](https://github.com/Cloud-Architects/cloudiscovery) | The tool to help you discover resources in the cloud environment | Cloud-Architects | 825 |
 | 184 |  [webterminal](https://github.com/jimmy201602/webterminal) | ssh rdp vnc telnet sftp bastion/jump web putty xshell terminal jumpserver database audit realtime monitor rz/sz 堡垒机 云桌面 linux devops sftp websocket  file management rz/sz otp 自动化运维 审计 录像 文件管理 sftp上传 实时监控 录像回放 网页版rz/sz上传下载/动态口令 go | jimmy201602 | 1730 |
@@ -2865,32 +2864,32 @@
 | 230 |  [kube-shell](https://github.com/cloudnativelabs/kube-shell) | Kubernetes shell: An integrated shell for working with the Kubernetes | cloudnativelabs | 2388 |
 | 231 |  [jinja2-cli](https://github.com/mattrobenolt/jinja2-cli) | The CLI for Jinja2 | mattrobenolt | 615 |
 | 232 |  [mini-lab](https://github.com/metal-stack/mini-lab) | a small, virtual setup to locally run the metal-stack | metal-stack | 90 |
-| 233 |  [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan! | dgtlmoon | 36344 |
+| 233 |  [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan! | dgtlmoon | 36361 |
 | 234 |  [teleport](https://github.com/tp4a/teleport) | Teleport是一款简单易用的堡垒机系统。 | tp4a | 1214 |
-| 235 |  [gh-proxy](https://github.com/hunshcn/gh-proxy) | github release、archive以及项目文件的加速项目 | hunshcn | 9100 |
-| 236 |  [activitywatch](https://github.com/ActivityWatch/activitywatch) | The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused. | ActivityWatch | 20028 |
+| 235 |  [gh-proxy](https://github.com/hunshcn/gh-proxy) | github release、archive以及项目文件的加速项目 | hunshcn | 9103 |
+| 236 |  [activitywatch](https://github.com/ActivityWatch/activitywatch) | The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused. | ActivityWatch | 20046 |
 | 237 |  [helm-image-mirror](https://github.com/shashankv02/helm-image-mirror) | Push helm charts and images used in helm charts to different chart repositories and docker image registries | shashankv02 | 28 |
 | 238 |  [helm-charts](https://github.com/elastic/helm-charts) | You know, for Kubernetes | elastic | 1909 |
 | 239 |  [mysql-operator](https://github.com/mysql/mysql-operator) | MySQL Operator for Kubernetes | mysql | 949 |
 | 240 |  [PerfKitBenchmarker](https://github.com/GoogleCloudPlatform/PerfKitBenchmarker) | PerfKit Benchmarker (PKB) contains a set of benchmarks to measure and compare cloud offerings. The benchmarks use default settings to reflect what most users will see. PerfKit Benchmarker is licensed under the Apache 2 license terms. Please make sure to read, understand and agree to the terms of the LICENSE and CONTRIBUTING files before proceeding. | GoogleCloudPlatform | 2020 |
 | 241 |  [GitStats](https://github.com/dmitryn/GitStats) | Statistics generator for git repositories. Fork of http://gitstats.sourceforge.net/ | dmitryn | 617 |
-| 242 |  [english-words](https://github.com/dwyl/english-words) | :memo: A text file containing 479k English words for all your dictionary/word-based projects e.g: auto-completion / autosuggestion | dwyl | 12367 |
-| 243 |  [rich](https://github.com/Textualize/rich) | Rich is a Python library for rich text and beautiful formatting in the terminal. | Textualize | 58121 |
+| 242 |  [english-words](https://github.com/dwyl/english-words) | :memo: A text file containing 479k English words for all your dictionary/word-based projects e.g: auto-completion / autosuggestion | dwyl | 12368 |
+| 243 |  [rich](https://github.com/Textualize/rich) | Rich is a Python library for rich text and beautiful formatting in the terminal. | Textualize | 58117 |
 | 244 |  [youdaonote-pull](https://github.com/DeppWang/youdaonote-pull) | 📝 一个一键导出 / 备份「有道云笔记」所有笔记的 Python 脚本。 A Python script to export/backup all the notes of the &#34;Youdao Note&#34;. | DeppWang | 1871 |
-| 245 |  [segno](https://github.com/heuer/segno) | Python QR Code and Micro QR Code encoder | heuer | 825 |
-| 246 |  [prowler](https://github.com/prowler-cloud/prowler) | Prowler is the world’s most widely used open-source cloud security platform that automates security and compliance across any cloud environment. | prowler-cloud | 15433 |
+| 245 |  [segno](https://github.com/heuer/segno) | Python QR Code and Micro QR Code encoder | heuer | 826 |
+| 246 |  [prowler](https://github.com/prowler-cloud/prowler) | Prowler is the world’s most widely used open-source cloud security platform that automates security and compliance across any cloud environment. | prowler-cloud | 15441 |
 | 247 |  [distro](https://github.com/python-distro/distro) | A much more elaborate replacement for Python&#39;s removed `platform.linux_distribution()` method | python-distro | 282 |
-| 248 |  [azure-cli](https://github.com/Azure/azure-cli) | Azure Command-Line Interface | Azure | 4675 |
+| 248 |  [azure-cli](https://github.com/Azure/azure-cli) | Azure Command-Line Interface | Azure | 4676 |
 | 249 |  [k3x](https://github.com/inercia/k3x) | A UI for local Kubernetes clusters created with k3d | inercia | 309 |
 | 250 |  [docker_mirror](https://github.com/silenceshell/docker_mirror) | 查找最快的docker镜像 | silenceshell | 555 |
-| 251 |  [awesome-tunneling](https://github.com/anderspitman/awesome-tunneling) | List of ngrok, Cloudflare Tunnel, Tailscale, and ZeroTier alternatives and other tunneling software and services. Focus on self-hosting. | anderspitman | 22126 |
-| 252 |  [impacket](https://github.com/fortra/impacket) | Impacket is a collection of Python classes for working with network protocols. | fortra | 16383 |
-| 253 |  [sshuttle](https://github.com/sshuttle/sshuttle) | Transparent proxy server that works as a poor man&#39;s VPN.  Forwards over ssh.  Doesn&#39;t require admin.  Works with Linux and MacOS.  Supports DNS tunneling. | sshuttle | 13707 |
+| 251 |  [awesome-tunneling](https://github.com/anderspitman/awesome-tunneling) | List of ngrok, Cloudflare Tunnel, Tailscale, and ZeroTier alternatives and other tunneling software and services. Focus on self-hosting. | anderspitman | 22128 |
+| 252 |  [impacket](https://github.com/fortra/impacket) | Impacket is a collection of Python classes for working with network protocols. | fortra | 16387 |
+| 253 |  [sshuttle](https://github.com/sshuttle/sshuttle) | Transparent proxy server that works as a poor man&#39;s VPN.  Forwards over ssh.  Doesn&#39;t require admin.  Works with Linux and MacOS.  Supports DNS tunneling. | sshuttle | 13710 |
 | 254 |  [artillery](https://github.com/BinaryDefense/artillery) | The Artillery Project is an open-source blue team tool designed to protect Linux and Windows operating systems through multiple methods. | BinaryDefense | 1040 |
 | 255 |  [pynetbox](https://github.com/netbox-community/pynetbox) | Python API client library for Netbox. | netbox-community | 696 |
-| 256 |  [netmiko](https://github.com/ktbyers/netmiko) | Multi-vendor library to simplify Paramiko SSH connections to network devices | ktbyers | 4346 |
-| 257 |  [errbot](https://github.com/errbotio/errbot) | Errbot is a chatbot, a daemon that connects to your favorite chat service and bring your tools and some fun into the conversation. | errbotio | 3315 |
-| 258 |  [wxpy](https://github.com/youfou/wxpy) | 微信机器人 / 可能是最优雅的微信个人号 API ✨✨ | youfou | 14249 |
+| 256 |  [netmiko](https://github.com/ktbyers/netmiko) | Multi-vendor library to simplify Paramiko SSH connections to network devices | ktbyers | 4349 |
+| 257 |  [errbot](https://github.com/errbotio/errbot) | Errbot is a chatbot, a daemon that connects to your favorite chat service and bring your tools and some fun into the conversation. | errbotio | 3314 |
+| 258 |  [wxpy](https://github.com/youfou/wxpy) | 微信机器人 / 可能是最优雅的微信个人号 API ✨✨ | youfou | 14248 |
 | 259 |  [virt-test](https://github.com/autotest/virt-test) | Linux Virtualization Tests | autotest | 97 |
 | 260 |  [elastalert](https://github.com/YelpArchive/elastalert) | Easy &amp; Flexible Alerting With ElasticSearch | YelpArchive | 7975 |
 | 261 |  [oz](https://github.com/clalancette/oz) | Automated installation for guest images | clalancette | 315 |
@@ -2909,14 +2908,14 @@
 | 274 |  [bandersnatch](https://github.com/pypa/bandersnatch) | A PyPI mirror client according to PEP 381 + PEP 503 + PEP 691 | pypa | 561 |
 | 275 |  [ncdu-export](https://github.com/wodny/ncdu-export) | Standalone ncdu export feature | wodny | 37 |
 | 276 |  [tunasync-scripts](https://github.com/tuna/tunasync-scripts) | Custom scripts for mirror jobs | tuna | 497 |
-| 277 |  [googler](https://github.com/jarun/googler) | :mag: Google from the terminal | jarun | 6206 |
-| 278 |  [superset](https://github.com/apache/superset) | Apache Superset is a Data Visualization and Data Exploration Platform | apache | 75889 |
-| 279 |  [mycli](https://github.com/dbcli/mycli) | Rich MySQL Terminal Client with AutoCompletion, Syntax Highlighting, and Dataframes | dbcli | 12011 |
+| 277 |  [googler](https://github.com/jarun/googler) | :mag: Google from the terminal | jarun | 6207 |
+| 278 |  [superset](https://github.com/apache/superset) | Apache Superset is a Data Visualization and Data Exploration Platform | apache | 75907 |
+| 279 |  [mycli](https://github.com/dbcli/mycli) | Rich MySQL Terminal Client with AutoCompletion, Syntax Highlighting, and Dataframes | dbcli | 12012 |
 | 280 |  [firewalld](https://github.com/firewalld/firewalld) | Stateful zone based firewall daemon with D-Bus interface | firewalld | 1064 |
 | 281 |  [keepass-inventory](https://github.com/escoreal/keepass-inventory) | Ansible inventory script to read KeePass 2.x (v4) files | escoreal | 10 |
 | 282 |  [WALinuxAgent](https://github.com/Azure/WALinuxAgent) | Microsoft Azure Linux Guest Agent | Azure | 580 |
 | 283 |  [cloudbase-init](https://github.com/cloudbase/cloudbase-init) | Cross-platform instance initialization | cloudbase | 545 |
-| 284 |  [awesome-python](https://github.com/vinta/awesome-python) | The definitive list that answers &#34;I want to do X in Python, which tool should I use?&#34; | vinta | 339487 |
+| 284 |  [awesome-python](https://github.com/vinta/awesome-python) | The definitive list that answers &#34;I want to do X in Python, which tool should I use?&#34; | vinta | 339700 |
 | 285 |  [salt-metrics](https://github.com/pengyao/salt-metrics) | Metrics for saltstack | pengyao | 28 |
 | 286 |  [salt-zabbix](https://github.com/pengyao/salt-zabbix) | 基于saltstack,结合zabbix完成服务自动化部署及监控 | pengyao | 96 |
 | 287 |  [TemPy](https://github.com/Hrabal/TemPy) | Python Object Oriented Html Templating System | Hrabal | 144 |
@@ -2925,7 +2924,7 @@
 | 290 |  [WolkConnect-Python](https://github.com/Wolkabout/WolkConnect-Python) | Python library which provides easy connectivity to WolkAbout IoT Platform. | Wolkabout | 10 |
 | 291 |  [vps-comparison](https://github.com/joedicastro/vps-comparison) | A comparison between some VPS providers. It uses Ansible to perform a series of automated benchmark tests over the VPS servers that you specify. It allows the reproducibility of those tests by anyone that wanted to compare these results to their own. All the tests results are available in order to provide independence and transparency. | joedicastro | 1430 |
 | 292 |  [apt-metalink](https://github.com/tatsuhiro-t/apt-metalink) | Make &#39;apt-get&#39; faster by downloading Debian/Ubuntu packages from multiple servers concurrently. | tatsuhiro-t | 332 |
-| 293 |  [PowerDNS-Admin](https://github.com/PowerDNS-Admin/PowerDNS-Admin) | A PowerDNS web interface with advanced features | PowerDNS-Admin | 2834 |
+| 293 |  [PowerDNS-Admin](https://github.com/PowerDNS-Admin/PowerDNS-Admin) | A PowerDNS web interface with advanced features | PowerDNS-Admin | 2835 |
 | 294 |  [jumpserver-python-sdk](https://github.com/jumpserver/jumpserver-python-sdk) |  | jumpserver | 58 |
 | 295 |  [aria2-batch-downloader](https://github.com/thereals0beit/aria2-batch-downloader) | Allows you to download files from HTTP file lists by single file or directory (with optional regex argument) | thereals0beit | 4 |
 | 296 |  [gen-auditd-service-rules](https://github.com/ljq/gen-auditd-service-rules) | linux auditd services rules generate    (Can be used for DevOps or information security level protection integration) | ljq | 3 |
@@ -2934,7 +2933,7 @@
 | 299 |  [tower-cli](https://github.com/ansible/tower-cli) | THIS TOOL IS NO LONGER UNDER ACTIVE DEVELOPMENT.  This tool is being phased out in favor of the new official AWX CLI | ansible | 356 |
 | 300 |  [fiovisualizer](https://github.com/intel/fiovisualizer) |  | intel | 124 |
 | 301 |  [ara](https://github.com/ansible-community/ara) | ARA Records Ansible and makes it easier to understand and troubleshoot. | ansible-community | 2023 |
-| 302 |  [awx](https://github.com/ansible/awx) | AWX provides a web-based user interface, REST API, and task engine built on top of Ansible. It is one of the upstream projects for Red Hat Ansible Automation Platform. | ansible | 15669 |
+| 302 |  [awx](https://github.com/ansible/awx) | AWX provides a web-based user interface, REST API, and task engine built on top of Ansible. It is one of the upstream projects for Red Hat Ansible Automation Platform. | ansible | 15671 |
 | 303 |  [virt-backup](https://github.com/aruhier/virt-backup) | Backup your kvm guests managed by libvirt | aruhier | 116 |
 | 304 |  [wssh](https://github.com/progrium/wssh) | wssh (&#34;wish&#34;) is a command-line utility/shell for WebSocket inspired by netcat | progrium | 267 |
 | 305 |  [megacli-python](https://github.com/m4ce/megacli-python) | A python library for LSI MegaCli | m4ce | 32 |
@@ -2944,7 +2943,7 @@
 | 309 |  [wok](https://github.com/kimchi-project/wok) | A cherrypy framework for multi-purpose plug-ins | kimchi-project | 246 |
 | 310 |  [kvmBackup](https://github.com/bioinformatics-ptp/kvmBackup) | A tool for KVM-qcow2 image backup | bioinformatics-ptp | 33 |
 | 311 |  [clusto](https://github.com/clusto/clusto) | Clusto is a cluster management tool.  It helps you keep track of your inventory, where it is, how it&#39;s connected, and provides an abstracted interface for interacting with the elements of the infrastructure. | clusto | 291 |
-| 312 |  [django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Open-Source Unified Vulnerability Management, DevSecOps &amp; ASPM | DefectDojo | 5386 |
+| 312 |  [django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Open-Source Unified Vulnerability Management, DevSecOps &amp; ASPM | DefectDojo | 5390 |
 | 313 |  [doorman](https://github.com/mwielgoszewski/doorman) | an osquery fleet manager | mwielgoszewski | 622 |
 | 314 |  [zentral](https://github.com/zentralopensource/zentral) | Zentral is a control plane for secure, observable Apple endpoints in enterprises. Configure, observe, and enforce the desired state of every Apple endpoint. Manage that desired state as code through GitOps and Terraform. | zentralopensource | 896 |
 | 315 |  [dd-agent](https://github.com/DataDog/dd-agent) | Datadog Agent Version 5 | DataDog | 1329 |
@@ -2965,13 +2964,13 @@
 | 330 |  [zabbix](https://github.com/firemanxbr/zabbix) | Zabbix tools | firemanxbr | 1 |
 | 331 |  [adminset](https://github.com/guohongze/adminset) | 自动化运维平台：CMDB、CD、DevOps、资产管理、任务编排、持续交付、系统监控、运维管理、配置管理 | guohongze | 3452 |
 | 332 |  [netbox-docker](https://github.com/netbox-community/netbox-docker) | 🐳  Docker Image of NetBox | netbox-community | 2845 |
-| 333 |  [netbox](https://github.com/netbox-community/netbox) | The premier source of truth powering network automation. Open source under Apache 2. Try NetBox Cloud free: https://netboxlabs.com/products/free-netbox-cloud/ | netbox-community | 22075 |
+| 333 |  [netbox](https://github.com/netbox-community/netbox) | The premier source of truth powering network automation. Open source under Apache 2. Try NetBox Cloud free: https://netboxlabs.com/products/free-netbox-cloud/ | netbox-community | 22086 |
 | 334 |  [noc](https://github.com/nocproject/noc) | Deprecated NOC mirror. Switch to the official one | nocproject | 140 |
 | 335 |  [6cloud_cmdb](https://github.com/6cloud/6cloud_cmdb) | 6cloud的CMDB平台 | 6cloud | 1 |
 | 336 |  [cherwell_device42_sync](https://github.com/device42/cherwell_device42_sync) | Sync Device42 CIs to Cherwell CMDB | device42 | 4 |
 | 337 |  [baize](https://github.com/zutianbiao/baize) | 白泽自动化运维系统：配置管理、网络探测、资产管理、业务管理、CMDB、CD、DevOps、作业编排、任务编排等功能,未来将添加监控、报警、日志分析、大数据分析等部分内容 | zutianbiao | 356 |
 | 338 |  [Server_Management_Plugin_Ansible](https://github.com/Huawei/Server_Management_Plugin_Ansible) |  | Huawei | 8 |
-| 339 |  [fail2ban](https://github.com/fail2ban/fail2ban) | Daemon to ban hosts that cause multiple authentication errors | fail2ban | 19235 |
+| 339 |  [fail2ban](https://github.com/fail2ban/fail2ban) | Daemon to ban hosts that cause multiple authentication errors | fail2ban | 19240 |
 | 340 |  [Server_Manage_Plugin](https://github.com/Huawei/Server_Manage_Plugin) | Huawei servers meet industry management standards and are compatible with various types of third-party management software.This project contains a variety of third-party plug-ins. | Huawei | 8 |
 | 341 |  [openstack-nagios-plugins](https://github.com/cirrax/openstack-nagios-plugins) | nagios/icinga plugins to monitor an openstack installation | cirrax | 22 |
 | 342 |  [grafana-backup](https://github.com/m4ce/grafana-backup) | Grafana 2.x backup tool | m4ce | 5 |
@@ -2981,7 +2980,7 @@
 | 346 |  [sushy](https://github.com/openstack/sushy) | Sushy is a small Python library to communicate with Redfish based systems. Mirror of code maintained at opendev.org. | openstack | 49 |
 | 347 |  [python-redfish-library](https://github.com/DMTF/python-redfish-library) | Python3 library for interacting with devices that support a Redfish service | DMTF | 222 |
 | 348 |  [Server_Management_Plugin_Openstack](https://github.com/Huawei/Server_Management_Plugin_Openstack) |  | Huawei | 2 |
-| 349 |  [openstack-ansible](https://github.com/openstack/openstack-ansible) | Ansible playbooks for deploying OpenStack. Mirror of code maintained at opendev.org. | openstack | 1568 |
+| 349 |  [openstack-ansible](https://github.com/openstack/openstack-ansible) | Ansible playbooks for deploying OpenStack. Mirror of code maintained at opendev.org. | openstack | 1567 |
 | 350 |  [ndmtk](https://github.com/greenpau/ndmtk) | Network Discovery and Management Toolkit | greenpau | 61 |
 | 351 |  [ansible-xml-to-json-filter](https://github.com/nasgoncalves/ansible-xml-to-json-filter) | Ansible XML to JSON filter | nasgoncalves | 9 |
 | 352 |  [redisjson-py](https://github.com/RedisJSON/redisjson-py) | An extension to redis-py for using Redis&#39; ReJSON module | RedisJSON | 163 |
@@ -2991,7 +2990,7 @@
 | 356 |  [python-itop-api](https://github.com/guillaume-philippon/python-itop-api) | API python pour iTop via l&#39;interface REST | guillaume-philippon | 18 |
 | 357 |  [xml2json](https://github.com/hay/xml2json) | Python script converts XML to JSON or the other way around | hay | 467 |
 | 358 |  [gopher](https://github.com/XieWeiXie/gopher) |  | XieWeiXie | 2 |
-| 359 |  [glances](https://github.com/nicolargo/glances) | Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems. | nicolargo | 34096 |
+| 359 |  [glances](https://github.com/nicolargo/glances) | Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems. | nicolargo | 34103 |
 | 360 |  [netdata-numsessions](https://github.com/veksh/netdata-numsessions) | Collect number of logged-on users in netdata | veksh | 2 |
 | 361 |  [ansible-provisioning](https://github.com/ansible-provisioning/ansible-provisioning) | Ansible provisioning framework - a set of modules, plugins, and documentation for provisioning with Ansible | ansible-provisioning | 372 |
 | 362 |  [kickstarter](https://github.com/jfding/kickstarter) | Kickstart file generator based on YAML formated meta data | jfding | 2 |
@@ -3007,7 +3006,7 @@
 | 372 |  [openstack-password-reset](https://github.com/vvaldez/openstack-password-reset) |  | vvaldez | 12 |
 | 373 |  [collection-of-zabbix-templates](https://github.com/zhujinhe/collection-of-zabbix-templates) | 一堆zabbix模板和笔记 | zhujinhe | 99 |
 | 374 |  [python-logstash](https://github.com/vklochan/python-logstash) | Python logging handler for Logstash. | vklochan | 461 |
-| 375 |  [ansible](https://github.com/ansible/ansible) | Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com. | ansible | 71723 |
+| 375 |  [ansible](https://github.com/ansible/ansible) | Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com. | ansible | 71711 |
 | 376 |  [reclass](https://github.com/madduck/reclass) | A recursive external node classifier for automation tools like Ansible, Puppet, and Salt | madduck | 160 |
 | 377 |  [nginxify](https://github.com/NateFerrero/nginxify) | Nginxify parses JSON configurations of NGINX config files in user home folders and creates the appropriate representations in configuration. (Not for Kevin) | NateFerrero | 35 |
 | 378 |  [pybootd](https://github.com/cloudbase/pybootd) | A minimalist bootp/dhcp/pxe and tftp server | cloudbase | 3 |
@@ -3017,20 +3016,20 @@
 | 382 |  [alerta-contrib](https://github.com/alerta/alerta-contrib) | Contributed integrations, plugins and custom webhooks | alerta | 122 |
 | 383 |  [Monitor](https://github.com/JPOPS/Monitor) |  | JPOPS | 79 |
 | 384 |  [duviz](https://github.com/soxofaan/duviz) | Command-line disk space usage visualization utility | soxofaan | 121 |
-| 385 |  [certbot](https://github.com/certbot/certbot) | Certbot is EFF&#39;s tool to obtain certs from Let&#39;s Encrypt and (optionally) auto-enable HTTPS on your server.  It can also act as a client for any other CA that uses the ACME protocol. | certbot | 33380 |
+| 385 |  [certbot](https://github.com/certbot/certbot) | Certbot is EFF&#39;s tool to obtain certs from Let&#39;s Encrypt and (optionally) auto-enable HTTPS on your server.  It can also act as a client for any other CA that uses the ACME protocol. | certbot | 33383 |
 | 386 |  [ansible](https://github.com/ramshankarjaiswal/ansible) |  | ramshankarjaiswal | 6 |
 | 387 |  [zabbix-alerta](https://github.com/alerta/zabbix-alerta) | Forward Zabbix alerts to the alerta monitoring system | alerta | 101 |
 | 388 |  [rabbitmq-zabbix](https://github.com/jasonmcintosh/rabbitmq-zabbix) | Zabbix RabbitMQ Configuration | jasonmcintosh | 248 |
 | 389 |  [nova](https://github.com/openstack/nova) | OpenStack Compute (Nova). Mirror of code maintained at opendev.org. | openstack | 3248 |
 | 390 |  [wechatpy](https://github.com/wechatpy/wechatpy) | WeChat SDK for Python | wechatpy | 4313 |
 | 391 |  [django-wechat-example](https://github.com/wechatpy/django-wechat-example) | use wechatpy in django | wechatpy | 75 |
-| 392 |  [lykchat](https://github.com/lykops/lykchat) | 便捷、稳定（7*24不间断服务）、安全、支持发送多媒体的信息发送系统，为系统管理人员提供一个基于个人微信号的信息发送工具。 | lykops | 340 |
+| 392 |  [lykchat](https://github.com/lykops/lykchat) | 便捷、稳定（7*24不间断服务）、安全、支持发送多媒体的信息发送系统，为系统管理人员提供一个基于个人微信号的信息发送工具。 | lykops | 339 |
 | 393 |  [zabbix-memory-usage](https://github.com/ad-m/zabbix-memory-usage) | Toolkit to enable effective monitoring with Zabbix use of memory by individual users. | ad-m | 6 |
 | 394 |  [prometheus-rpm](https://github.com/lest/prometheus-rpm) | Prometheus RPM Packages | lest | 249 |
 | 395 |  [pymegacli](https://github.com/uber/pymegacli) | Python API wrapper around MegaCli64 | uber | 15 |
 | 396 |  [ZabbixPythonApi](https://github.com/yrjsg/ZabbixPythonApi) | Zabbix API for python | yrjsg | 55 |
 | 397 |  [zabbix-client](https://github.com/jesuslosada/zabbix-client) | Zabbix API wrapper | jesuslosada | 16 |
-| 398 |  [cookiecutter](https://github.com/cookiecutter/cookiecutter) | A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects. | cookiecutter | 25195 |
+| 398 |  [cookiecutter](https://github.com/cookiecutter/cookiecutter) | A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects. | cookiecutter | 25196 |
 | 399 |  [ftpbench](https://github.com/selectel/ftpbench) | Benchmark for load testing FTP servers | selectel | 12 |
 | 400 |  [parallel-ssh](https://github.com/ParallelSSH/parallel-ssh) | Asynchronous parallel SSH client library. | ParallelSSH | 1289 |
 | 401 |  [pssh](https://github.com/lilydjwg/pssh) | Parallel SSH Tools | lilydjwg | 354 |
@@ -3040,21 +3039,21 @@
 | 405 |  [ceph-nagios-plugins](https://github.com/ceph/ceph-nagios-plugins) | Nagios plugins for Ceph | ceph | 82 |
 | 406 |  [zabbix-cli](https://github.com/unioslo/zabbix-cli) | Command-line interface for Zabbix | unioslo | 243 |
 | 407 |  [zas_agent](https://github.com/vulogov/zas_agent) | Zabbix Agent Simulator | vulogov | 45 |
-| 408 |  [nelkit](https://github.com/networklore/nelkit) |  | networklore | 44 |
+| 408 |  [nelkit](https://github.com/networklore/nelkit) |  | networklore | 43 |
 | 409 |  [snmpsim](https://github.com/etingof/snmpsim) | SNMP Simulator | etingof | 460 |
 | 410 |  [tcollector](https://github.com/OpenTSDB/tcollector) | Data collection framework for OpenTSDB | OpenTSDB | 508 |
 | 411 |  [Diamond](https://github.com/python-diamond/Diamond) | Diamond is a python daemon that collects system metrics and publishes them to Graphite (and others). It is capable of collecting cpu, memory, network, i/o, load and disk metrics. Additionally, it features an API for implementing custom collectors for gathering metrics from almost any source. | python-diamond | 1750 |
 | 412 |  [psdash](https://github.com/Jahaja/psdash) | A linux system information web dashboard using psutils and flask | Jahaja | 2403 |
-| 413 |  [sentry](https://github.com/getsentry/sentry) | Developer-first error tracking and performance monitoring | getsentry | 45976 |
-| 414 |  [celery](https://github.com/celery/celery) | Distributed Task Queue (development branch) | celery | 29351 |
-| 415 |  [mitmproxy](https://github.com/mitmproxy/mitmproxy) | An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers. | mitmproxy | 47564 |
+| 413 |  [sentry](https://github.com/getsentry/sentry) | Developer-first error tracking and performance monitoring | getsentry | 45986 |
+| 414 |  [celery](https://github.com/celery/celery) | Distributed Task Queue (development branch) | celery | 29364 |
+| 415 |  [mitmproxy](https://github.com/mitmproxy/mitmproxy) | An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers. | mitmproxy | 47586 |
 | 416 |  [httpstat](https://github.com/reorx/httpstat) | curl statistics made simple | reorx | 6222 |
 | 417 |  [kippo](https://github.com/desaster/kippo) | Kippo - SSH Honeypot | desaster | 1718 |
 | 418 |  [freeipa](https://github.com/freeipa/freeipa) | Mirror of FreeIPA, an integrated security information management solution | freeipa | 1306 |
-| 419 |  [borg](https://github.com/borgbackup/borg) | Deduplicating archiver with compression and authenticated encryption. | borgbackup | 14000 |
-| 420 |  [bup](https://github.com/bup/bup) | Very efficient backup system based on the git packfile format, providing fast incremental saves and global deduplication (among and within files, including virtual machine images). Please post problems or patches to the mailing list for discussion (see the end of the README below). | bup | 7380 |
+| 419 |  [borg](https://github.com/borgbackup/borg) | Deduplicating archiver with compression and authenticated encryption. | borgbackup | 14002 |
+| 420 |  [bup](https://github.com/bup/bup) | Very efficient backup system based on the git packfile format, providing fast incremental saves and global deduplication (among and within files, including virtual machine images). Please post problems or patches to the mailing list for discussion (see the end of the README below). | bup | 7382 |
 | 421 |  [salt-broker](https://github.com/pengyao/salt-broker) | A lightweight proxy for saltstack | pengyao | 24 |
-| 422 |  [wechat-python-sdk](https://github.com/doraemonext/wechat-python-sdk) | 微信公众平台 Python 开发包 [DEPRECATED] | doraemonext | 1344 |
+| 422 |  [wechat-python-sdk](https://github.com/doraemonext/wechat-python-sdk) | 微信公众平台 Python 开发包 [DEPRECATED] | doraemonext | 1343 |
 | 423 |  [WeRoBot](https://github.com/offu/WeRoBot) | WeRoBot 是一个微信公众号开发框架 | offu | 4658 |
 | 424 |  [python-weixin](https://github.com/gusibi/python-weixin) | 微信(weixin\|wechat) Python SDK 支持开放平台和公众平台 支持微信小程序云开发 | gusibi | 845 |
 | 425 |  [WXSender-Python](https://github.com/daoluan/WXSender-Python) | 模拟登录微信公众平台群发消息 | daoluan | 38 |
@@ -3117,7 +3116,7 @@
 | 482 |  [fabric-bolt](https://github.com/fabric-bolt/fabric-bolt) | Fabric deployments via a web interface | fabric-bolt | 409 |
 | 483 |  [ansible-snmp-facts](https://github.com/networklore/ansible-snmp-facts) | An Ansible module to gather facts from devices using SNMP | networklore | 26 |
 | 484 |  [django_supervisor_gunicorn_demo](https://github.com/duoduo369/django_supervisor_gunicorn_demo) | use gunicorn &amp;&amp; supervisor to deploy django | duoduo369 | 4 |
-| 485 |  [watchdog](https://github.com/gorakhargosh/watchdog) | Python library and shell utilities to monitor filesystem events. | gorakhargosh | 7469 |
+| 485 |  [watchdog](https://github.com/gorakhargosh/watchdog) | Python library and shell utilities to monitor filesystem events. | gorakhargosh | 7470 |
 | 486 |  [fabfiles](https://github.com/josephkern/fabfiles) | Automation and Orchestration | josephkern | 6 |
 | 487 |  [nagios-plugins-check_xs-license](https://github.com/nickanderson/nagios-plugins-check_xs-license) | Nagios plugin to check the status of Citrix Xenserver license | nickanderson | 4 |
 | 488 |  [moncli](https://github.com/smetj/moncli) | A generic monitoring client | smetj | 14 |
@@ -3174,10 +3173,10 @@
 | 3 |  [chatops-controller](https://github.com/github/chatops-controller) | A rails plugin to make creating chatops easy | github | 68 |
 | 4 |  [dotenv](https://github.com/bkeepers/dotenv) | A Ruby gem to load environment variables from `.env`. | bkeepers | 6767 |
 | 5 |  [terraform-landscape](https://github.com/coinbase/terraform-landscape) | Improve Terraform&#39;s plan output to be easier to read and understand | coinbase | 1623 |
-| 6 |  [zammad](https://github.com/zammad/zammad) | Zammad is a web based open source helpdesk/customer support system. | zammad | 6198 |
+| 6 |  [zammad](https://github.com/zammad/zammad) | Zammad is a web based open source helpdesk/customer support system. | zammad | 6199 |
 | 7 |  [flor](https://github.com/floraison/flor) | a workflow engine | floraison | 287 |
 | 8 |  [fugit](https://github.com/floraison/fugit) | time tools (cron, parsing, durations, ...) for Ruby, rufus-scheduler, and flor | floraison | 522 |
-| 9 |  [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) | A curated list of awesome awesomeness | bayandin | 33833 |
+| 9 |  [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) | A curated list of awesome awesomeness | bayandin | 33832 |
 | 10 |  [pghero](https://github.com/ankane/pghero) | A performance dashboard for Postgres | ankane | 8964 |
 | 11 |  [pgsync](https://github.com/ankane/pgsync) | Sync data from one Postgres database to another | ankane | 3483 |
 | 12 |  [omnibus](https://github.com/chef/omnibus) | Easily create full-stack installers for your project across a variety of platforms. | chef | 1317 |
@@ -3186,9 +3185,9 @@
 | 15 |  [madness](https://github.com/DannyBen/madness) | Instant Markdown Server | DannyBen | 174 |
 | 16 |  [docker-registry-browser](https://github.com/klausmeyer/docker-registry-browser) | Web Interface for the Docker Registry HTTP API V2 | klausmeyer | 701 |
 | 17 |  [manageiq](https://github.com/ManageIQ/manageiq) | ManageIQ Open-Source Management Platform | ManageIQ | 1403 |
-| 18 |  [huginn](https://github.com/huginn/huginn) | Create agents that monitor and act on your behalf.  Your agents are standing by! | huginn | 50759 |
+| 18 |  [huginn](https://github.com/huginn/huginn) | Create agents that monitor and act on your behalf.  Your agents are standing by! | huginn | 50764 |
 | 19 |  [cis-dil-benchmark](https://github.com/dev-sec/cis-dil-benchmark) | CIS Distribution Independent Linux Benchmark - InSpec Profile | dev-sec | 155 |
-| 20 |  [brew](https://github.com/Homebrew/brew) | 🍺 The Package Manager for Everywhere | Homebrew | 50563 |
+| 20 |  [brew](https://github.com/Homebrew/brew) | 🍺 The Package Manager for Everywhere | Homebrew | 50567 |
 | 21 |  [saltstack-formula-cookiecutter](https://github.com/mitodl/saltstack-formula-cookiecutter) | Cookiecutter template for well-structured SaltStack formulas | mitodl | 11 |
 | 22 |  [gitlab](https://github.com/NARKOZ/gitlab) | Ruby wrapper and CLI for the GitLab REST API | NARKOZ | 1082 |
 | 23 |  [asciidoctor-diagram](https://github.com/asciidoctor/asciidoctor-diagram) | :left_right_arrow: Asciidoctor diagram extension, with support for AsciiToSVG, BlockDiag (BlockDiag, SeqDiag, ActDiag, NwDiag), Ditaa, Erd, GraphViz, Mermaid, Msc, PlantUML, Shaape, SvgBob, Syntrax, UMLet, Vega, Vega-Lite and WaveDrom. | asciidoctor | 478 |
@@ -3196,21 +3195,21 @@
 | 25 |  [denv](https://github.com/cookpad/denv) | Loads environment variables to `ENV` from `.env` file | cookpad | 19 |
 | 26 |  [krane](https://github.com/Shopify/krane) | A command-line tool that helps you ship changes to a Kubernetes namespace and understand the result | Shopify | 1419 |
 | 27 |  [fluentd](https://github.com/fluent/fluentd) | Fluentd: Unified Logging Layer (project under CNCF) | fluent | 13640 |
-| 28 |  [Portus](https://github.com/SUSE/Portus) | Authorization service and frontend for Docker registry (v2) | SUSE | 2973 |
+| 28 |  [Portus](https://github.com/SUSE/Portus) | Authorization service and frontend for Docker registry (v2) | SUSE | 2972 |
 | 29 |  [guard](https://github.com/guard/guard) | Guard is a command line tool to easily handle events on file system modifications. | guard | 6421 |
 | 30 |  [doing](https://github.com/ttscoff/doing) |  | ttscoff | 1299 |
 | 31 |  [timetrap](https://github.com/samg/timetrap) | Simple command line timetracker | samg | 1512 |
 | 32 |  [bosh](https://github.com/cloudfoundry/bosh) | Cloud Foundry BOSH is an open source tool chain for release engineering, deployment and lifecycle management of large scale distributed services. | cloudfoundry | 2082 |
 | 33 |  [helpy](https://github.com/helpyio/helpy) | Helpy is a modern, open source helpdesk customer support application. Features include knowledgebase, community discussions and support tickets integrated with email. | helpyio | 2466 |
-| 34 |  [liquid](https://github.com/Shopify/liquid) | Liquid markup language. Safe, customer facing template language for flexible web apps. | Shopify | 11930 |
+| 34 |  [liquid](https://github.com/Shopify/liquid) | Liquid markup language. Safe, customer facing template language for flexible web apps. | Shopify | 11931 |
 | 35 |  [fpm](https://github.com/jordansissel/fpm) | Effing package management! Build packages for multiple platforms (deb, rpm, etc) with great ease and sanity. | jordansissel | 11524 |
 | 36 |  [krane](https://github.com/appvia/krane) | Kubernetes RBAC static analysis &amp; visualisation tool | appvia | 751 |
 | 37 |  [foreman](https://github.com/ddollar/foreman) | Manage Procfile-based applications | ddollar | 6164 |
 | 38 |  [lastpass-ansible](https://github.com/wkoszek/lastpass-ansible) | Unlock Ansible Vault with passwords stored in LastPass automatically | wkoszek | 22 |
 | 39 |  [apt-cacher-ng](https://github.com/Ragnarson/apt-cacher-ng) | Chef cookbook for apt-cacher-ng | Ragnarson | 3 |
 | 40 |  [ansible-windows-hardening](https://github.com/dev-sec/ansible-windows-hardening) | This Ansible role provides windows hardening configurations for the DevSec Windows baseline profile. | dev-sec | 156 |
-| 41 |  [tmuxinator](https://github.com/tmuxinator/tmuxinator) | Manage complex tmux sessions easily | tmuxinator | 13748 |
-| 42 |  [oxidized](https://github.com/ytti/oxidized) | Oxidized is a network device configuration backup tool. It&#39;s a RANCID replacement! | ytti | 3704 |
+| 41 |  [tmuxinator](https://github.com/tmuxinator/tmuxinator) | Manage complex tmux sessions easily | tmuxinator | 13747 |
+| 42 |  [oxidized](https://github.com/ytti/oxidized) | Oxidized is a network device configuration backup tool. It&#39;s a RANCID replacement! | ytti | 3707 |
 | 43 |  [loghouse](https://github.com/flant/loghouse) | Ready to use log management solution for Kubernetes storing data in ClickHouse and providing web UI. | flant | 931 |
 | 44 |  [docker-alerta](https://github.com/alerta/docker-alerta) | Run alerta in a docker container | alerta | 166 |
 | 45 |  [email-alert-service](https://github.com/alphagov/email-alert-service) | Message queue consumer that triggers email alerts for GOV.UK | alphagov | 5 |
@@ -3231,7 +3230,7 @@
 | 60 |  [pdnsui](https://github.com/leucos/pdnsui) | A Ramaze based PowerDNS web interface | leucos | 16 |
 | 61 |  [racktables-vlanparse](https://github.com/iavael/racktables-vlanparse) | Gem for parsing racktables-style vlan configuration of ports. | iavael | 3 |
 | 62 |  [racktables_api](https://github.com/xing/racktables_api) | REST access to racktables objects | xing | 33 |
-| 63 |  [gollum](https://github.com/gollum/gollum) | A simple, Git-powered wiki with a local frontend and support for many kinds of markup and content. | gollum | 14365 |
+| 63 |  [gollum](https://github.com/gollum/gollum) | A simple, Git-powered wiki with a local frontend and support for many kinds of markup and content. | gollum | 14364 |
 | 64 |  [nagios-plugin-iscsi_target](https://github.com/anchor/nagios-plugin-iscsi_target) | Nagios plugin to check the reachability of an iSCSI target | anchor | 3 |
 
 **[⬆ Back to Index](#-contents)**
@@ -3239,100 +3238,101 @@
 ## Rust
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [honk](https://github.com/daeuniverse/honk) | A Linux transparent proxy inspired by dae &amp; sing-box, with eBPF routing and its own TCP/IP stack. | daeuniverse | 2255 |
-| 2 |  [rbw](https://github.com/doy/rbw) | unofficial bitwarden cli | doy | 1633 |
-| 3 |  [uv](https://github.com/astral-sh/uv) | An extremely fast Python package and project manager, written in Rust. | astral-sh | 93208 |
-| 4 |  [codex](https://github.com/openai/codex) | Lightweight coding agent that runs in your terminal | openai | 137986 |
+| 1 |  [honk](https://github.com/daeuniverse/honk) | A Linux transparent proxy inspired by dae &amp; sing-box, with eBPF routing and its own TCP/IP stack. | daeuniverse | 2265 |
+| 2 |  [rbw](https://github.com/doy/rbw) | unofficial bitwarden cli | doy | 1634 |
+| 3 |  [uv](https://github.com/astral-sh/uv) | An extremely fast Python package and project manager, written in Rust. | astral-sh | 93233 |
+| 4 |  [codex](https://github.com/openai/codex) | Lightweight coding agent that runs in your terminal | openai | 138093 |
 | 5 |  [dockerfile-plus](https://github.com/edrevo/dockerfile-plus) | New commands for Dockerfile | edrevo | 268 |
-| 6 |  [greptimedb](https://github.com/GreptimeTeam/greptimedb) | The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. | GreptimeTeam | 6894 |
+| 6 |  [greptimedb](https://github.com/GreptimeTeam/greptimedb) | The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage. | GreptimeTeam | 6895 |
 | 7 |  [dra](https://github.com/devmatteini/dra) | A command line tool to download release assets from GitHub | devmatteini | 371 |
-| 8 |  [zola](https://github.com/getzola/zola) | A fast static site generator in a single binary with everything built-in. https://www.getzola.org | getzola | 17663 |
+| 8 |  [zola](https://github.com/getzola/zola) | A fast static site generator in a single binary with everything built-in. https://www.getzola.org | getzola | 17665 |
 | 9 |  [gitlab-ci-dashboard](https://github.com/larscom/gitlab-ci-dashboard) | Gitlab CI Dashboard will provide you a global overview of all pipelines, schedules and their status within a single group | larscom | 83 |
 | 10 |  [engine](https://github.com/Qovery/engine) | The Orchestration Engine To Deliver Self-Service Infrastructure ⚡️ | Qovery | 2484 |
-| 11 |  [atuin](https://github.com/atuinsh/atuin) | ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines | atuinsh | 33001 |
-| 12 |  [defguard](https://github.com/DefGuard/defguard) | Zero-Trust access management with true WireGuard® 2FA/MFA | DefGuard | 2942 |
+| 11 |  [atuin](https://github.com/atuinsh/atuin) | ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines | atuinsh | 33002 |
+| 12 |  [defguard](https://github.com/DefGuard/defguard) | Zero-Trust access management with true WireGuard® 2FA/MFA | DefGuard | 2943 |
 | 13 |  [bootc](https://github.com/bootc-dev/bootc) | Boot and upgrade via container images | bootc-dev | 2406 |
 | 14 |  [piping-server-rust](https://github.com/nwtgck/piping-server-rust) | Infinitely transfer between every device over pure HTTP with pipes or browsers | nwtgck | 308 |
-| 15 |  [navi](https://github.com/denisidoro/navi) | An interactive cheatsheet tool for the command-line | denisidoro | 17934 |
+| 15 |  [navi](https://github.com/denisidoro/navi) | An interactive cheatsheet tool for the command-line | denisidoro | 17935 |
 | 16 |  [diskonaut](https://github.com/imsnif/diskonaut) | Terminal disk space navigator 🔭 | imsnif | 3171 |
-| 17 |  [zoxide](https://github.com/ajeetdsouza/zoxide) | A smarter cd command. Supports all major shells. | ajeetdsouza | 41071 |
+| 17 |  [zoxide](https://github.com/ajeetdsouza/zoxide) | A smarter cd command. Supports all major shells. | ajeetdsouza | 41072 |
 | 18 |  [reshape](https://github.com/fabianlindfors/reshape) | An easy-to-use, zero-downtime schema migration tool for Postgres | fabianlindfors | 1859 |
-| 19 |  [neon](https://github.com/neondatabase/neon) | Neon: Serverless Postgres. We separated storage and compute to offer autoscaling, code-like database branching, and scale to zero. | neondatabase | 23489 |
+| 19 |  [neon](https://github.com/neondatabase/neon) | Neon: Serverless Postgres. We separated storage and compute to offer autoscaling, code-like database branching, and scale to zero. | neondatabase | 23492 |
 | 20 |  [suspicious-pods](https://github.com/edrevo/suspicious-pods) | Prints a list of k8s pods that might not be working correctly | edrevo | 96 |
 | 21 |  [kubectl-explorer](https://github.com/Pscheidl/kubectl-explorer) | Detects orphan configmaps and secrets in a Kubernetes cluster | Pscheidl | 60 |
-| 22 |  [rustdesk](https://github.com/rustdesk/rustdesk) | An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. | rustdesk | 134692 |
+| 22 |  [rustdesk](https://github.com/rustdesk/rustdesk) | An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. | rustdesk | 134928 |
 | 23 |  [carbonyl](https://github.com/fathyb/carbonyl) | Chromium running inside your terminal | fathyb | 19628 |
-| 24 |  [sozu](https://github.com/sozu-proxy/sozu) | Sōzu HTTP reverse proxy, configurable at runtime, fast and safe, built in Rust. It is awesome! | sozu-proxy | 3773 |
+| 24 |  [sozu](https://github.com/sozu-proxy/sozu) | Sōzu HTTP reverse proxy, configurable at runtime, fast and safe, built in Rust. It is awesome! | sozu-proxy | 3774 |
 | 25 |  [kuby](https://github.com/smartive/kuby) | &#34;kuby&#34; is a command line tool, written in Rust that helps with kubernetes managment. | smartive | 52 |
-| 26 |  [sniffnet](https://github.com/GyulyVGC/sniffnet) | Comfortably monitor your network traffic 🕵️‍♂️ | GyulyVGC | 43820 |
-| 27 |  [catfs](https://github.com/kahing/catfs) | Cache AnyThing filesystem written in Rust | kahing | 940 |
+| 26 |  [sniffnet](https://github.com/GyulyVGC/sniffnet) | Comfortably monitor your network traffic 🕵️‍♂️ | GyulyVGC | 43836 |
+| 27 |  [catfs](https://github.com/kahing/catfs) | Cache AnyThing filesystem written in Rust | kahing | 942 |
 | 28 |  [ruff](https://github.com/astral-sh/ruff) | An extremely fast Python linter and code formatter, written in Rust. | astral-sh | 51936 |
 | 29 |  [cloudformation-guard](https://github.com/aws-cloudformation/cloudformation-guard) | Guard offers a policy-as-code domain-specific language (DSL) to write rules and validate JSON- and YAML-formatted data such as CloudFormation Templates, K8s configurations, and Terraform JSON plans/configurations against those rules. | aws-cloudformation | 1397 |
-| 30 |  [rathole](https://github.com/rathole-org/rathole) | A lightweight and high-performance reverse proxy for NAT traversal, written in Rust. An alternative to frp and ngrok. | rathole-org | 14541 |
+| 30 |  [rathole](https://github.com/rathole-org/rathole) | A lightweight and high-performance reverse proxy for NAT traversal, written in Rust. An alternative to frp and ngrok. | rathole-org | 14543 |
 | 31 |  [mirrord](https://github.com/metalbear-co/mirrord) | Run any process, on your machine or in an AI agent&#39;s environment, as if it were a pod in your Kubernetes cluster: real env vars, DNS, network, traffic. | metalbear-co | 5456 |
 | 32 |  [krustlet](https://github.com/krustlet/krustlet) | Kubernetes Rust Kubelet | krustlet | 3598 |
-| 33 |  [wstunnel](https://github.com/erebe/wstunnel) | Tunnel all your traffic over Websocket or HTTP2 - Bypass firewalls/DPI - Static binary available | erebe | 7252 |
-| 34 |  [trow](https://github.com/Trow-Registry/trow) | Container Registry and Image Management for Kubernetes Clusters | Trow-Registry | 1032 |
-| 35 |  [procs](https://github.com/dalance/procs) | A modern replacement for ps written in Rust | dalance | 6388 |
-| 36 |  [parallel-disk-usage](https://github.com/KSXGitHub/parallel-disk-usage) | Highly parallelized, blazing fast directory tree analyzer | KSXGitHub | 750 |
-| 37 |  [diskus](https://github.com/sharkdp/diskus) | A minimal, fast alternative to &#39;du -sh&#39; | sharkdp | 1274 |
-| 38 |  [dua-cli](https://github.com/Byron/dua-cli) | View disk space usage and delete unwanted data, fast. | Byron | 6668 |
-| 39 |  [helix](https://github.com/helix-editor/helix) | A post-modern modal text editor. | helix-editor | 47315 |
-| 40 |  [oidbs](https://github.com/open-joinbase/oidbs) | Open IoT Database Benchmark Suite | open-joinbase | 5 |
-| 41 |  [ron](https://github.com/ron-rs/ron) | Rusty Object Notation | ron-rs | 4086 |
-| 42 |  [dekit](https://github.com/pvolok/dekit) | Process manager for dev and prod | pvolok | 2847 |
-| 43 |  [mullvadvpn-app](https://github.com/mullvad/mullvadvpn-app) | The Mullvad VPN client app for desktop and mobile | mullvad | 7863 |
-| 44 |  [hyperfine](https://github.com/sharkdp/hyperfine) | A command-line benchmarking tool | sharkdp | 29568 |
-| 45 |  [krill](https://github.com/NLnetLabs/krill) | RPKI Certificate Authority and Publication Server written in Rust | NLnetLabs | 374 |
-| 46 |  [tmux-thumbs](https://github.com/fcsonline/tmux-thumbs) | A lightning fast version of tmux-fingers written in Rust, copy/pasting tmux like vimium/vimperator | fcsonline | 1106 |
-| 47 |  [ruget](https://github.com/ksk001100/ruget) | Alternative to wget written in Rust | ksk001100 | 54 |
-| 48 |  [sd](https://github.com/chmln/sd) | Intuitive find &amp; replace CLI (sed alternative) | chmln | 7621 |
-| 49 |  [zellij](https://github.com/zellij-org/zellij) | A terminal workspace with batteries included | zellij-org | 36629 |
-| 50 |  [wezterm](https://github.com/wezterm/wezterm) | A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust | wezterm | 29908 |
-| 51 |  [dutree](https://github.com/nachoparker/dutree) | a tool to analyze file system usage written in Rust | nachoparker | 876 |
-| 52 |  [bottom](https://github.com/ClementTsang/bottom) | Yet another cross-platform graphical process/system monitor. | ClementTsang | 14472 |
-| 53 |  [bottlerocket](https://github.com/bottlerocket-os/bottlerocket) | An operating system designed for hosting containers | bottlerocket-os | 9714 |
-| 54 |  [ssd-benchmark-rs](https://github.com/sassman/ssd-benchmark-rs) | Super Simple Disk Benchmark - benchmarks the writing performance of your disk | sassman | 55 |
-| 55 |  [dust](https://github.com/bootandy/dust) | A more intuitive version of du in rust | bootandy | 12899 |
-| 56 |  [xh](https://github.com/ducaale/xh) | Friendly and fast tool for sending HTTP requests | ducaale | 8380 |
-| 57 |  [innernet](https://github.com/tonarino/innernet) | A private network system that uses WireGuard under the hood. | tonarino | 5590 |
-| 58 |  [onetun](https://github.com/aramperes/onetun) | User space WireGuard port-forward in Rust | aramperes | 1045 |
-| 59 |  [boringtun](https://github.com/cloudflare/boringtun) | Userspace WireGuard® Implementation in Rust | cloudflare | 7295 |
-| 60 |  [zeronsd](https://github.com/zerotier/zeronsd) | A DNS server for ZeroTier users | zerotier | 631 |
-| 61 |  [mdbook-pdf](https://github.com/HollowMan6/mdbook-pdf) | A backend for mdBook written in Rust for generating PDF based on headless chrome and Chrome DevTools Protocol. (用 Rust 编写的 mdBook 后端，基于headless chrome和Chrome开发工具协议生成PDF) | HollowMan6 | 215 |
-| 62 |  [ripgrep](https://github.com/BurntSushi/ripgrep) | ripgrep recursively searches directories for a regex pattern while respecting your gitignore | BurntSushi | 71012 |
-| 63 |  [mdbook-plantuml](https://github.com/sytsereitsma/mdbook-plantuml) | mdBook preprocessor to render PlantUML diagrams to png images in the book output directory | sytsereitsma | 91 |
-| 64 |  [mdbook-mermaid](https://github.com/badboy/mdbook-mermaid) | A preprocessor for mdbook to add mermaid support | badboy | 455 |
-| 65 |  [mdBook](https://github.com/rust-lang/mdBook) | Create book from markdown files. Like Gitbook but implemented in Rust | rust-lang | 22370 |
-| 66 |  [websocat](https://github.com/vi/websocat) | Command-line client for WebSockets, like netcat (or curl) for ws:// with advanced socat-like functions | vi | 8773 |
-| 67 |  [ktmpl](https://github.com/jimmycuadra/ktmpl) | Parameterized templates for Kubernetes manifests. | jimmycuadra | 104 |
-| 68 |  [firecracker](https://github.com/firecracker-microvm/firecracker) | Secure and fast microVMs for serverless computing. | firecracker-microvm | 38463 |
-| 69 |  [vector](https://github.com/vectordotdev/vector) | A high-performance observability data pipeline. | vectordotdev | 23160 |
-| 70 |  [kubie](https://github.com/kubie-org/kubie) | A more powerful alternative to kubectx and kubens | kubie-org | 2677 |
-| 71 |  [hermes](https://github.com/kjagiello/hermes) | Notifications for your Argo Workflows. | kjagiello | 39 |
-| 72 |  [netbox2netshot](https://github.com/scaleway/netbox2netshot) | Inventory synchronization tool between Netbox and Netshot | scaleway | 47 |
-| 73 |  [helm-charts](https://github.com/Joxit/helm-charts) | Official Helm Chart Repository for Joxit Applications | Joxit | 18 |
-| 74 |  [teller](https://github.com/tellerops/teller) | Cloud native secrets management for developers - never leave your command line for secrets. | tellerops | 3239 |
-| 75 |  [click](https://github.com/databricks/click) | The &#34;Command Line Interactive Controller for Kubernetes&#34; | databricks | 1509 |
-| 76 |  [dtop](https://github.com/calinyara/dtop) | Measure system utilization of applications and system performance | calinyara | 6 |
-| 77 |  [fd](https://github.com/sharkdp/fd) | A simple, fast and user-friendly alternative to &#39;find&#39; | sharkdp | 45431 |
-| 78 |  [hwatch](https://github.com/blacknon/hwatch) | hwatch: alternative watch command with history, diff view, JSONL logging, and change hooks. since 2018. | blacknon | 1098 |
-| 79 |  [kdash](https://github.com/kdash-rs/kdash) | A simple and fast dashboard for Kubernetes | kdash-rs | 2560 |
-| 80 |  [alacritty](https://github.com/alacritty/alacritty) | A cross-platform, OpenGL terminal emulator. | alacritty | 66512 |
-| 81 |  [mayastor](https://github.com/openebs/mayastor) | Dynamically provision Stateful Persistent Replicated Cluster-wide Fabric Volumes &amp; Filesystems for Kubernetes that is provisioned from an optimized NVME SPDK backend data storage stack. | openebs | 1085 |
-| 82 |  [stratovirt](https://github.com/openeuler-mirror/stratovirt) |  | openeuler-mirror | 430 |
-| 83 |  [cloud-hypervisor](https://github.com/cloud-hypervisor/cloud-hypervisor) | A Virtual Machine Monitor for modern Cloud workloads. Features include CPU, memory and device hotplug, support for running Windows and Linux guests, device offload with vhost-user and a minimal compact footprint. Written in Rust with a strong focus on security. | cloud-hypervisor | 6646 |
-| 84 |  [exa](https://github.com/ogham/exa) | A modern replacement for ‘ls’. | ogham | 24448 |
-| 85 |  [lsd](https://github.com/lsd-rs/lsd) | The next gen ls command | lsd-rs | 16459 |
-| 86 |  [starship](https://github.com/starship/starship) | ☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell! | starship | 61215 |
-| 87 |  [ssh-vault](https://github.com/ssh-vault/ssh-vault) | 🌰  encrypt/decrypt using ssh keys | ssh-vault | 512 |
-| 88 |  [deskduet](https://github.com/fcwu/deskduet) | A desktop for humans and AI, in harmony. Ubuntu and Debian desktops in the browser, with an agent API and MCP for AI agents. | fcwu | 4217 |
-| 89 |  [warp](https://github.com/warpdotdev/warp) | Warp is an agentic development environment, born out of the terminal. | warpdotdev | 66299 |
-| 90 |  [freshfetch](https://github.com/K4rakara/freshfetch) | A fresh take on neofetch | K4rakara | 513 |
-| 91 |  [tre](https://github.com/dduan/tre) | Tree command, improved. | dduan | 1231 |
-| 92 |  [angle-grinder](https://github.com/rcoh/angle-grinder) | Slice and dice logs on the command line | rcoh | 3768 |
-| 93 |  [stratisd](https://github.com/stratis-storage/stratisd) | Easy to use local storage management for Linux. | stratis-storage | 878 |
-| 94 |  [influxdb](https://github.com/influxdata/influxdb) | Scalable datastore for metrics, events, and real-time analytics | influxdata | 31855 |
+| 33 |  [kaf](https://github.com/birdayz/kaf) | CLI and terminal UI for Apache Kafka and Redpanda. No JVM required. | birdayz | 2443 |
+| 34 |  [wstunnel](https://github.com/erebe/wstunnel) | Tunnel all your traffic over Websocket or HTTP2 - Bypass firewalls/DPI - Static binary available | erebe | 7252 |
+| 35 |  [trow](https://github.com/Trow-Registry/trow) | Container Registry and Image Management for Kubernetes Clusters | Trow-Registry | 1032 |
+| 36 |  [procs](https://github.com/dalance/procs) | A modern replacement for ps written in Rust | dalance | 6371 |
+| 37 |  [parallel-disk-usage](https://github.com/KSXGitHub/parallel-disk-usage) | Highly parallelized, blazing fast directory tree analyzer | KSXGitHub | 750 |
+| 38 |  [diskus](https://github.com/sharkdp/diskus) | A minimal, fast alternative to &#39;du -sh&#39; | sharkdp | 1274 |
+| 39 |  [dua-cli](https://github.com/Byron/dua-cli) | View disk space usage and delete unwanted data, fast. | Byron | 6659 |
+| 40 |  [helix](https://github.com/helix-editor/helix) | A post-modern modal text editor. | helix-editor | 47318 |
+| 41 |  [oidbs](https://github.com/open-joinbase/oidbs) | Open IoT Database Benchmark Suite | open-joinbase | 5 |
+| 42 |  [ron](https://github.com/ron-rs/ron) | Rusty Object Notation | ron-rs | 4085 |
+| 43 |  [dekit](https://github.com/pvolok/dekit) | Process manager for dev and prod | pvolok | 2847 |
+| 44 |  [mullvadvpn-app](https://github.com/mullvad/mullvadvpn-app) | The Mullvad VPN client app for desktop and mobile | mullvad | 7871 |
+| 45 |  [hyperfine](https://github.com/sharkdp/hyperfine) | A command-line benchmarking tool | sharkdp | 29558 |
+| 46 |  [krill](https://github.com/NLnetLabs/krill) | RPKI Certificate Authority and Publication Server written in Rust | NLnetLabs | 374 |
+| 47 |  [tmux-thumbs](https://github.com/fcsonline/tmux-thumbs) | A lightning fast version of tmux-fingers written in Rust, copy/pasting tmux like vimium/vimperator | fcsonline | 1106 |
+| 48 |  [ruget](https://github.com/ksk001100/ruget) | Alternative to wget written in Rust | ksk001100 | 54 |
+| 49 |  [sd](https://github.com/chmln/sd) | Intuitive find &amp; replace CLI (sed alternative) | chmln | 7612 |
+| 50 |  [zellij](https://github.com/zellij-org/zellij) | A terminal workspace with batteries included | zellij-org | 36643 |
+| 51 |  [wezterm](https://github.com/wezterm/wezterm) | A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust | wezterm | 29909 |
+| 52 |  [dutree](https://github.com/nachoparker/dutree) | a tool to analyze file system usage written in Rust | nachoparker | 876 |
+| 53 |  [bottom](https://github.com/ClementTsang/bottom) | Yet another cross-platform graphical process/system monitor. | ClementTsang | 14465 |
+| 54 |  [bottlerocket](https://github.com/bottlerocket-os/bottlerocket) | An operating system designed for hosting containers | bottlerocket-os | 9714 |
+| 55 |  [ssd-benchmark-rs](https://github.com/sassman/ssd-benchmark-rs) | Super Simple Disk Benchmark - benchmarks the writing performance of your disk | sassman | 55 |
+| 56 |  [dust](https://github.com/bootandy/dust) | A more intuitive version of du in rust | bootandy | 12892 |
+| 57 |  [xh](https://github.com/ducaale/xh) | Friendly and fast tool for sending HTTP requests | ducaale | 8370 |
+| 58 |  [innernet](https://github.com/tonarino/innernet) | A private network system that uses WireGuard under the hood. | tonarino | 5591 |
+| 59 |  [onetun](https://github.com/aramperes/onetun) | User space WireGuard port-forward in Rust | aramperes | 1045 |
+| 60 |  [boringtun](https://github.com/cloudflare/boringtun) | Userspace WireGuard® Implementation in Rust | cloudflare | 7297 |
+| 61 |  [zeronsd](https://github.com/zerotier/zeronsd) | A DNS server for ZeroTier users | zerotier | 632 |
+| 62 |  [mdbook-pdf](https://github.com/HollowMan6/mdbook-pdf) | A backend for mdBook written in Rust for generating PDF based on headless chrome and Chrome DevTools Protocol. (用 Rust 编写的 mdBook 后端，基于headless chrome和Chrome开发工具协议生成PDF) | HollowMan6 | 215 |
+| 63 |  [ripgrep](https://github.com/BurntSushi/ripgrep) | ripgrep recursively searches directories for a regex pattern while respecting your gitignore | BurntSushi | 71014 |
+| 64 |  [mdbook-plantuml](https://github.com/sytsereitsma/mdbook-plantuml) | mdBook preprocessor to render PlantUML diagrams to png images in the book output directory | sytsereitsma | 91 |
+| 65 |  [mdbook-mermaid](https://github.com/badboy/mdbook-mermaid) | A preprocessor for mdbook to add mermaid support | badboy | 455 |
+| 66 |  [mdBook](https://github.com/rust-lang/mdBook) | Create book from markdown files. Like Gitbook but implemented in Rust | rust-lang | 22372 |
+| 67 |  [websocat](https://github.com/vi/websocat) | Command-line client for WebSockets, like netcat (or curl) for ws:// with advanced socat-like functions | vi | 8775 |
+| 68 |  [ktmpl](https://github.com/jimmycuadra/ktmpl) | Parameterized templates for Kubernetes manifests. | jimmycuadra | 104 |
+| 69 |  [firecracker](https://github.com/firecracker-microvm/firecracker) | Secure and fast microVMs for serverless computing. | firecracker-microvm | 38471 |
+| 70 |  [vector](https://github.com/vectordotdev/vector) | A high-performance observability data pipeline. | vectordotdev | 23151 |
+| 71 |  [kubie](https://github.com/kubie-org/kubie) | A more powerful alternative to kubectx and kubens | kubie-org | 2677 |
+| 72 |  [hermes](https://github.com/kjagiello/hermes) | Notifications for your Argo Workflows. | kjagiello | 39 |
+| 73 |  [netbox2netshot](https://github.com/scaleway/netbox2netshot) | Inventory synchronization tool between Netbox and Netshot | scaleway | 47 |
+| 74 |  [helm-charts](https://github.com/Joxit/helm-charts) | Official Helm Chart Repository for Joxit Applications | Joxit | 18 |
+| 75 |  [teller](https://github.com/tellerops/teller) | Cloud native secrets management for developers - never leave your command line for secrets. | tellerops | 3239 |
+| 76 |  [click](https://github.com/databricks/click) | The &#34;Command Line Interactive Controller for Kubernetes&#34; | databricks | 1509 |
+| 77 |  [dtop](https://github.com/calinyara/dtop) | Measure system utilization of applications and system performance | calinyara | 6 |
+| 78 |  [fd](https://github.com/sharkdp/fd) | A simple, fast and user-friendly alternative to &#39;find&#39; | sharkdp | 45433 |
+| 79 |  [hwatch](https://github.com/blacknon/hwatch) | hwatch: alternative watch command with history, diff view, JSONL logging, and change hooks. since 2018. | blacknon | 1098 |
+| 80 |  [kdash](https://github.com/kdash-rs/kdash) | A simple and fast dashboard for Kubernetes | kdash-rs | 2560 |
+| 81 |  [alacritty](https://github.com/alacritty/alacritty) | A cross-platform, OpenGL terminal emulator. | alacritty | 66519 |
+| 82 |  [mayastor](https://github.com/openebs/mayastor) | Dynamically provision Stateful Persistent Replicated Cluster-wide Fabric Volumes &amp; Filesystems for Kubernetes that is provisioned from an optimized NVME SPDK backend data storage stack. | openebs | 1085 |
+| 83 |  [stratovirt](https://github.com/openeuler-mirror/stratovirt) |  | openeuler-mirror | 430 |
+| 84 |  [cloud-hypervisor](https://github.com/cloud-hypervisor/cloud-hypervisor) | A Virtual Machine Monitor for modern Cloud workloads. Features include CPU, memory and device hotplug, support for running Windows and Linux guests, device offload with vhost-user and a minimal compact footprint. Written in Rust with a strong focus on security. | cloud-hypervisor | 6649 |
+| 85 |  [exa](https://github.com/ogham/exa) | A modern replacement for ‘ls’. | ogham | 24448 |
+| 86 |  [lsd](https://github.com/lsd-rs/lsd) | The next gen ls command | lsd-rs | 16450 |
+| 87 |  [starship](https://github.com/starship/starship) | ☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell! | starship | 61218 |
+| 88 |  [ssh-vault](https://github.com/ssh-vault/ssh-vault) | 🌰  encrypt/decrypt using ssh keys | ssh-vault | 512 |
+| 89 |  [deskduet](https://github.com/fcwu/deskduet) | A desktop for humans and AI, in harmony. Open an Ubuntu or Debian desktop in your browser, with video and sound, and take over any time. Your AI agent works on the same screen through MCP. | fcwu | 4218 |
+| 90 |  [warp](https://github.com/warpdotdev/warp) | Warp is an agentic development environment, born out of the terminal. | warpdotdev | 66310 |
+| 91 |  [freshfetch](https://github.com/K4rakara/freshfetch) | A fresh take on neofetch | K4rakara | 513 |
+| 92 |  [tre](https://github.com/dduan/tre) | Tree command, improved. | dduan | 1231 |
+| 93 |  [angle-grinder](https://github.com/rcoh/angle-grinder) | Slice and dice logs on the command line | rcoh | 3768 |
+| 94 |  [stratisd](https://github.com/stratis-storage/stratisd) | Easy to use local storage management for Linux. | stratis-storage | 878 |
+| 95 |  [influxdb](https://github.com/influxdata/influxdb) | Scalable datastore for metrics, events, and real-time analytics | influxdata | 31860 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -3357,14 +3357,14 @@
 ## Scala
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [bfg-repo-cleaner](https://github.com/rtyley/bfg-repo-cleaner) | Removes large or troublesome blobs like git-filter-branch does, but faster. And written in Scala | rtyley | 12232 |
+| 1 |  [bfg-repo-cleaner](https://github.com/rtyley/bfg-repo-cleaner) | Removes large or troublesome blobs like git-filter-branch does, but faster. And written in Scala | rtyley | 12234 |
 | 2 |  [kafka-lag-exporter](https://github.com/seglo/kafka-lag-exporter) | Monitor Kafka Consumer Group Latency with Kafka Lag Exporter | seglo | 664 |
 | 3 |  [gatling-mqtt](https://github.com/mnogu/gatling-mqtt) | A Gatling stress test plugin for MQTT | mnogu | 44 |
 | 4 |  [gatling](https://github.com/gatling/gatling) | Modern Load Testing as Code | gatling | 6974 |
 | 5 |  [docker-registry-cache](https://github.com/lhns/docker-registry-cache) | multi-registry docker image cache | lhns | 16 |
-| 6 |  [CMAK](https://github.com/yahoo/CMAK) | CMAK is a tool for managing Apache Kafka clusters | yahoo | 11910 |
+| 6 |  [CMAK](https://github.com/yahoo/CMAK) | CMAK is a tool for managing Apache Kafka clusters | yahoo | 11909 |
 | 7 |  [collins](https://github.com/tumblr/collins) | groovy kind of love | tumblr | 574 |
-| 8 |  [spark](https://github.com/apache/spark) | Apache Spark - A unified analytics engine for large-scale data processing | apache | 44768 |
+| 8 |  [spark](https://github.com/apache/spark) | Apache Spark - A unified analytics engine for large-scale data processing | apache | 44776 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -3381,21 +3381,21 @@
 ## Shell
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [ib-gateway-docker](https://github.com/gnzsnz/ib-gateway-docker) | Docker image with IB Gateway/TWS and IBC | gnzsnz | 1339 |
+| 1 |  [ib-gateway-docker](https://github.com/gnzsnz/ib-gateway-docker) | Docker image with IB Gateway/TWS and IBC | gnzsnz | 1340 |
 | 2 |  [dustinwin.github.io](https://github.com/DustinWin/dustinwin.github.io) | mihomo 和 sing-box 教程合集——安装、配置、自定义规则、DNS 分流 | DustinWin | 1594 |
-| 3 |  [ImmortalWrt-ImageBuilder](https://github.com/wukongdaily/ImmortalWrt-ImageBuilder) | 它是一个工作流。可快速构建 可选docker、可选1G~4G固件大小的 immortalWrt。它相当于一个云端的ImageBuilder,属于构建的范畴,不算是编译。目前也支持第三方插件的按需集成。 | wukongdaily | 2767 |
-| 4 |  [fnnas](https://github.com/ophub/fnnas) | Supports running FnNAS on Amlogic, Allwinner, and Rockchip devices. Support a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, s905l, rk3588, rk3568, rk3399, rk3328, h6, etc. | ophub | 3452 |
+| 3 |  [ImmortalWrt-ImageBuilder](https://github.com/wukongdaily/ImmortalWrt-ImageBuilder) | 它是一个工作流。可快速构建 可选docker、可选1G~4G固件大小的 immortalWrt。它相当于一个云端的ImageBuilder,属于构建的范畴,不算是编译。目前也支持第三方插件的按需集成。 | wukongdaily | 2770 |
+| 4 |  [fnnas](https://github.com/ophub/fnnas) | Supports running FnNAS on Amlogic, Allwinner, and Rockchip devices. Support a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, s905l, rk3588, rk3568, rk3399, rk3328, h6, etc. | ophub | 3456 |
 | 5 |  [alpine-image](https://github.com/wenerme/alpine-image) | AlpineLinux pre-build disk images | wenerme | 32 |
-| 6 |  [arc](https://github.com/AuxXxilium/arc) | Arc is a customized Redpill Loader for DSM 7.x (Xpenology) with enhanced hardwaresupport, addons, guided (semi-automated) installation and more. Multiple customization options are built-in. It is modified to run on different hardware (More informations in wiki). | AuxXxilium | 3622 |
+| 6 |  [arc](https://github.com/AuxXxilium/arc) | Arc is a customized Redpill Loader for DSM 7.x (Xpenology) with enhanced hardwaresupport, addons, guided (semi-automated) installation and more. Multiple customization options are built-in. It is modified to run on different hardware (More informations in wiki). | AuxXxilium | 3624 |
 | 7 |  [pixieboot](https://github.com/bebehei/pixieboot) | Repository to bootstrap a PXE server easily. Get with a few steps a working setup to boot over network. | bebehei | 34 |
-| 8 |  [docker_kspeeder](https://github.com/kspeeder/docker_kspeeder) | Docker镜像加速专家 多镜像并发下载，动态负载均衡，断点续传支持，Docker镜像代理服务 | kspeeder | 325 |
+| 8 |  [docker_kspeeder](https://github.com/kspeeder/docker_kspeeder) | Docker镜像加速专家 多镜像并发下载，动态负载均衡，断点续传支持，Docker镜像代理服务 | kspeeder | 326 |
 | 9 |  [openssh-rpms](https://github.com/boypt/openssh-rpms) | A script to backport openssh rpm package from upstream. | boypt | 558 |
 | 10 |  [kscb](https://github.com/dkruyt/kscb) | kscb is a sidecar container, that is based upon rclone with a crontab. The sidecar container in the pod has access to the PV mount and the data on it, we can mount it read only, so no danger there. Rclone can then easily copy/sync to a public/private storage provider | dkruyt | 9 |
 | 11 |  [helm-datree](https://github.com/datreeio/helm-datree) | A Helm plugin to validate charts against the Datree&#39;s CLI tool | datreeio | 116 |
 | 12 |  [dnsmasq](https://github.com/dockur/dnsmasq) | Dnsmasq in a Docker container. | dockur | 172 |
 | 13 |  [chrony](https://github.com/dockur/chrony) | 🕒 chronyd NTP server in a Docker container. | dockur | 121 |
 | 14 |  [samba](https://github.com/dockur/samba) | Samba SMB server in a Docker container. | dockur | 846 |
-| 15 |  [windows](https://github.com/dockur/windows) | Windows inside a Docker container. | dockur | 54552 |
+| 15 |  [windows](https://github.com/dockur/windows) | Windows inside a Docker container. | dockur | 54558 |
 | 16 |  [Linux-System-Information](https://github.com/tdulcet/Linux-System-Information) | ℹ️ Outputs system information on Linux, including distribution, computer model, processor, CPU sockets/cores/threads, total memory and swap space, disk space and graphics processor | tdulcet | 52 |
 | 17 |  [system-checks](https://github.com/m0zgen/system-checks) | ⚙ Checks and shows Linux system info - Distro name, IP, running processes and etc. Official site - system-checks.org | m0zgen | 66 |
 | 18 |  [st2-docker](https://github.com/StackStorm/st2-docker) | StackStorm docker-compose deployment | StackStorm | 204 |
@@ -3409,19 +3409,19 @@
 | 26 |  [images](https://github.com/devcontainers/images) | Repository for pre-built dev container images published under mcr.microsoft.com/devcontainers | devcontainers | 2158 |
 | 27 |  [filebrowser-docker](https://github.com/hurlenko/filebrowser-docker) | 🐳 filebrowser inside Docker container | hurlenko | 447 |
 | 28 |  [github-runner](https://github.com/knatnetwork/github-runner) | Simple Self-Hosted GitHub Actions Runner | knatnetwork | 46 |
-| 29 |  [trivy-action](https://github.com/aquasecurity/trivy-action) | Runs Trivy as GitHub action to scan your Docker container image for vulnerabilities | aquasecurity | 1492 |
+| 29 |  [trivy-action](https://github.com/aquasecurity/trivy-action) | Runs Trivy as GitHub action to scan your Docker container image for vulnerabilities | aquasecurity | 1494 |
 | 30 |  [json2env](https://github.com/decknroll/json2env) | Small, awesome pure shell + jq translator for JSON to environment variables. Even works in BusyBox. | decknroll | 14 |
 | 31 |  [workflow-webhook](https://github.com/distributhor/workflow-webhook) | A Github workflow action to call a webhook with payload data from the event. Support for JSON or URL encoded endpoints. | distributhor | 168 |
 | 32 |  [action-kaniko](https://github.com/aevea/action-kaniko) | Build and push docker images using Kaniko and GitHub actions | aevea | 125 |
 | 33 |  [alert.sh](https://github.com/issotina/alert.sh) | Desktop notification for CI pipelines | issotina | 10 |
-| 34 |  [super-linter](https://github.com/super-linter/super-linter) | Combination of multiple linters to run as a GitHub Action or standalone | super-linter | 10698 |
+| 34 |  [super-linter](https://github.com/super-linter/super-linter) | Combination of multiple linters to run as a GitHub Action or standalone | super-linter | 10702 |
 | 35 |  [super-linter](https://github.com/github/super-linter) | Combination of multiple linters to install as a GitHub Action | github | 160 |
-| 36 |  [easy-rsa](https://github.com/OpenVPN/easy-rsa) | easy-rsa - Simple shell based CA utility | OpenVPN | 4493 |
+| 36 |  [easy-rsa](https://github.com/OpenVPN/easy-rsa) | easy-rsa - Simple shell based CA utility | OpenVPN | 4494 |
 | 37 |  [minideb](https://github.com/bitnami/minideb) | A small image based on Debian designed for use in containers | bitnami | 2213 |
-| 38 |  [dockerfile-keepalived](https://github.com/visibilityspots/dockerfile-keepalived) | A docker image to run Keepalived | visibilityspots | 9 |
+| 38 |  [dockerfile-keepalived](https://github.com/visibilityspots/dockerfile-keepalived) | A docker image to run Keepalived | visibilityspots | 10 |
 | 39 |  [emqx-rel](https://github.com/emqx/emqx-rel) | Release Project for EMQX Broker prior to 4.3. Newer releases are built here: https://github.com/emqx/emqx | emqx | 192 |
 | 40 |  [redis-cluster](https://github.com/AliyunContainerService/redis-cluster) | HA Redis Cluster with Sentinel by Docker Compose | AliyunContainerService | 474 |
-| 41 |  [docker-redis-cluster](https://github.com/Grokzen/docker-redis-cluster) | Dockerfile for Redis Cluster (redis 3.0+) | Grokzen | 1515 |
+| 41 |  [docker-redis-cluster](https://github.com/Grokzen/docker-redis-cluster) | Dockerfile for Redis Cluster (redis 3.0+) | Grokzen | 1514 |
 | 42 |  [kafka-docker](https://github.com/wurstmeister/kafka-docker) | Dockerfile for Apache Kafka | wurstmeister | 6938 |
 | 43 |  [emqx-docker](https://github.com/emqx/emqx-docker) | An Open-Source, Cloud-Native, Distributed MQTT Message Broker for IoT. | emqx | 48 |
 | 44 |  [how-2-use-thingsboard](https://github.com/blackstar-baba/how-2-use-thingsboard) | Some docs help use thingsboard | blackstar-baba | 268 |
@@ -3437,11 +3437,11 @@
 | 54 |  [zinc](https://github.com/robobenklein/zinc) | A blazing-fast, pure ZSH, mixed asynchronous powerline prompt that&#39;s easily extensible and extremely configurable. | robobenklein | 38 |
 | 55 |  [autoenv](https://github.com/hyperupcall/autoenv) | Directory-based environments. | hyperupcall | 6064 |
 | 56 |  [shellcheck-binaries](https://github.com/vscode-shellcheck/shellcheck-binaries) | ShellCheck binaries repackaged in .tar.gz format | vscode-shellcheck | 3 |
-| 57 |  [public-image-mirror](https://github.com/DaoCloud/public-image-mirror) | 很多镜像都在国外。比如 gcr 。国内下载很慢，需要加速。致力于提供连接全世界的稳定可靠安全的容器镜像服务。 | DaoCloud | 15478 |
+| 57 |  [public-image-mirror](https://github.com/DaoCloud/public-image-mirror) | 很多镜像都在国外。比如 gcr 。国内下载很慢，需要加速。致力于提供连接全世界的稳定可靠安全的容器镜像服务。 | DaoCloud | 15480 |
 | 58 |  [aria2-static-build](https://github.com/abcfy2/aria2-static-build) | aria2 static build, support cross compile | abcfy2 | 104 |
 | 59 |  [bats-core](https://github.com/bats-core/bats-core) | Bash Automated Testing System | bats-core | 6392 |
 | 60 |  [kyverno-registries](https://github.com/jvanzyl/kyverno-registries) |  | jvanzyl | 10 |
-| 61 |  [awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) | 🖥 📊 🕹 🛠 A curated list of command line apps | agarrharr | 20696 |
+| 61 |  [awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) | 🖥 📊 🕹 🛠 A curated list of command line apps | agarrharr | 20698 |
 | 62 |  [bash-it](https://github.com/Bash-it/bash-it) | A community Bash framework. | Bash-it | 15317 |
 | 63 |  [awesome-kubernetes](https://github.com/ramitsurana/awesome-kubernetes) | A curated list for awesome kubernetes sources :ship::tada: | ramitsurana | 16156 |
 | 64 |  [java](https://github.com/paketo-buildpacks/java) | A Cloud Native Buildpack with an order definition suitable for Java applications | paketo-buildpacks | 151 |
@@ -3451,17 +3451,17 @@
 | 68 |  [prometheus-kubernetes](https://github.com/kayrus/prometheus-kubernetes) | Most common Prometheus deployment example with alerts for Kubernetes cluster | kayrus | 437 |
 | 69 |  [docker-baseimage-kasmvnc](https://github.com/linuxserver/docker-baseimage-kasmvnc) | Base Images for remote web based Linux desktops using KasmVNC for many popular distros. | linuxserver | 567 |
 | 70 |  [home-ops](https://github.com/toboshii/home-ops) | My home Kubernetes cluster managed by GitOps (Flux), deployed on Talos Linux. | toboshii | 399 |
-| 71 |  [Docker-OSX](https://github.com/sickcodes/Docker-OSX) | Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/CD for OS X Security Research! Docker mac Containers. | sickcodes | 53046 |
+| 71 |  [Docker-OSX](https://github.com/sickcodes/Docker-OSX) | Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/CD for OS X Security Research! Docker mac Containers. | sickcodes | 53047 |
 | 72 |  [docker-vault](https://github.com/hashicorp/docker-vault) | Official Docker images for Vault | hashicorp | 499 |
 | 73 |  [workspaces-images](https://github.com/kasmtech/workspaces-images) |  | kasmtech | 1246 |
 | 74 |  [workspaces-core-images](https://github.com/kasmtech/workspaces-core-images) |  | kasmtech | 565 |
 | 75 |  [pigsty](https://github.com/pgsty/pigsty) | Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 13 kernel forks and 632 PG extensions. Best-of-breed products integrated as a platform. Self-host Postgres like a Pro! | pgsty | 5996 |
 | 76 |  [Ultimate.Hosts.Blacklist](https://github.com/Ultimate-Hosts-Blacklist/Ultimate.Hosts.Blacklist) | The Ultimate Unified Hosts file for protecting your network, computer, smartphones and Wi-Fi devices against millions of bad web sites. Protect your children and family from gaining access to bad web sites and protect your devices and pc from being infected with Malware or Ransomware. | Ultimate-Hosts-Blacklist | 1652 |
-| 77 |  [flux2-kustomize-helm-example](https://github.com/fluxcd/flux2-kustomize-helm-example) | A GitOps workflow example for multi-env deployments with Flux, Kustomize and Helm. | fluxcd | 1308 |
+| 77 |  [flux2-kustomize-helm-example](https://github.com/fluxcd/flux2-kustomize-helm-example) | A GitOps workflow example for multi-env deployments with Flux, Kustomize and Helm. | fluxcd | 1307 |
 | 78 |  [packages](https://github.com/zloeber/packages) | Cloud Posse installer and distribution of native apps, binaries and alpine packages | zloeber | 1 |
 | 79 |  [ghr-installer](https://github.com/zloeber/ghr-installer) | Github Releases Installer | zloeber | 5 |
 | 80 |  [KubeStitch](https://github.com/zloeber/KubeStitch) | Kubernetes deployment stitcher | zloeber | 21 |
-| 81 |  [sdkman-cli](https://github.com/sdkman/sdkman-cli) | The SDKMAN! Command Line Interface | sdkman | 6897 |
+| 81 |  [sdkman-cli](https://github.com/sdkman/sdkman-cli) | The SDKMAN! Command Line Interface | sdkman | 6896 |
 | 82 |  [Taskfile](https://github.com/adriancooney/Taskfile) | Repository for the Taskfile template. | adriancooney | 398 |
 | 83 |  [k8s-gitops](https://github.com/npawelek/k8s-gitops) | Kubernetes with GitOps! | npawelek | 16 |
 | 84 |  [awesome-cs-courses-zh](https://github.com/apachecn/awesome-cs-courses-zh) | 计算机公开课推荐 | apachecn | 869 |
@@ -3473,9 +3473,9 @@
 | 90 |  [kubernetes-helm-chart-cassandra](https://github.com/MySocialApp/kubernetes-helm-chart-cassandra) | Kubernetes Helm Chart for Cassandra | MySocialApp | 29 |
 | 91 |  [nginx-s3-gateway](https://github.com/nginx/nginx-s3-gateway) | NGINX S3 Gateway | nginx | 767 |
 | 92 |  [triton](https://github.com/TritonDataCenter/triton) | Triton DataCenter: a cloud management platform with first class support for containers. | TritonDataCenter | 1373 |
-| 93 |  [docker-autoheal](https://github.com/willfarrell/docker-autoheal) | Monitor and restart unhealthy docker containers. | willfarrell | 2036 |
+| 93 |  [docker-autoheal](https://github.com/willfarrell/docker-autoheal) | Monitor and restart unhealthy docker containers. | willfarrell | 2037 |
 | 94 |  [primehub](https://github.com/myelintek/primehub) | open-source MLOps platform | myelintek | 411 |
-| 95 |  [docker-rollout](https://github.com/wowu/docker-rollout) | 🚀 Zero Downtime Deployment for Docker Compose | wowu | 3393 |
+| 95 |  [docker-rollout](https://github.com/wowu/docker-rollout) | 🚀 Zero Downtime Deployment for Docker Compose | wowu | 3394 |
 | 96 |  [mongo-express-docker](https://github.com/mongo-express/mongo-express-docker) | a dockerized mongo-express for viewing mongoDB in the browser | mongo-express | 219 |
 | 97 |  [semtag](https://github.com/nico2sh/semtag) | A sematic tag script for Git | nico2sh | 317 |
 | 98 |  [docker-compose](https://github.com/lancachenet/docker-compose) | Docker-compose for a full-stack lancache | lancachenet | 405 |
@@ -3495,8 +3495,8 @@
 | 112 |  [scripts](https://github.com/muzi502/scripts) | 一些常用的弱智脚本 | muzi502 | 27 |
 | 113 |  [awesome-k8s-tools](https://github.com/vilaca/awesome-k8s-tools) | List of container/k8s tools. | vilaca | 1073 |
 | 114 |  [fast-apt-mirror.sh](https://github.com/vegardit/fast-apt-mirror.sh) | fast-apt-mirror.sh is a self-contained Bash script that helps you to easily and quickly determine and configure a fast APT repository mirror on Debian, Ubuntu and Pop!_OS systems. | vegardit | 76 |
-| 115 |  [tfenv](https://github.com/tfutils/tfenv) | Terraform version manager | tfutils | 5000 |
-| 116 |  [alpine-pkg-glibc](https://github.com/sgerrand/alpine-pkg-glibc) | A glibc compatibility layer package for Alpine Linux | sgerrand | 2168 |
+| 115 |  [tfenv](https://github.com/tfutils/tfenv) | Terraform version manager | tfutils | 4999 |
+| 116 |  [alpine-pkg-glibc](https://github.com/sgerrand/alpine-pkg-glibc) | A glibc compatibility layer package for Alpine Linux | sgerrand | 2169 |
 | 117 |  [strip-docker-image](https://github.com/mvanholsteijn/strip-docker-image) | Utility to strip Docker images to their bare minimum size. | mvanholsteijn | 342 |
 | 118 |  [tsharkVM](https://github.com/H21lab/tsharkVM) | tshark + ELK analytics virtual machine | H21lab | 68 |
 | 119 |  [docsify-server](https://github.com/programster/docsify-server) | A project to make it easey to deploy Docsify through Docker. | programster | 2 |
@@ -3505,12 +3505,12 @@
 | 122 |  [docker-tailscale](https://github.com/mvisonneau/docker-tailscale) | Run a Tailscale agent/relay in a container | mvisonneau | 89 |
 | 123 |  [vmbuilder](https://github.com/francismunch/vmbuilder) | Build Proxmox VM&#39;s from cloud images in just a couple of minutes | francismunch | 133 |
 | 124 |  [wiremind-grafana-dashboards](https://github.com/wiremind/wiremind-grafana-dashboards) | Set of useful Grafana Dashboards used at Wiremind | wiremind | 15 |
-| 125 |  [tmux-config](https://github.com/samoshkin/tmux-config) | Tmux configuration, that supercharges your tmux to build cozy and cool terminal environment | samoshkin | 2310 |
+| 125 |  [tmux-config](https://github.com/samoshkin/tmux-config) | Tmux configuration, that supercharges your tmux to build cozy and cool terminal environment | samoshkin | 2311 |
 | 126 |  [kubectl-sshd](https://github.com/ottoyiu/kubectl-sshd) | A kubectl plugin that utilize dropbear to run a temporary SSH server on any Running Pod in your Kubernetes cluster. | ottoyiu | 27 |
-| 127 |  [static-binaries](https://github.com/andrew-d/static-binaries) | Various *nix tools built as statically-linked binaries | andrew-d | 3789 |
-| 128 |  [bashtop](https://github.com/aristocratos/bashtop) | Linux/OSX/FreeBSD resource monitor | aristocratos | 11115 |
+| 127 |  [static-binaries](https://github.com/andrew-d/static-binaries) | Various *nix tools built as statically-linked binaries | andrew-d | 3790 |
+| 128 |  [bashtop](https://github.com/aristocratos/bashtop) | Linux/OSX/FreeBSD resource monitor | aristocratos | 11113 |
 | 129 |  [gatling-docker](https://github.com/pedroxs/gatling-docker) | Run Gatling over Docker with InfluxDB and Grafana | pedroxs | 25 |
-| 130 |  [self-host](https://github.com/bitwarden/self-host) | Bitwarden&#39;s self-hosted release repository | bitwarden | 792 |
+| 130 |  [self-host](https://github.com/bitwarden/self-host) | Bitwarden&#39;s self-hosted release repository | bitwarden | 794 |
 | 131 |  [ThingsboardSupport](https://github.com/den1jkee/ThingsboardSupport) |  | den1jkee | 2 |
 | 132 |  [tb-exporter](https://github.com/oats-center/tb-exporter) | Simple ThingsBoard data exporter | oats-center | 13 |
 | 133 |  [tb-scripts](https://github.com/ICS-Energy-Team/tb-scripts) | Bash scripts for managing Thingsboard database and server | ICS-Energy-Team | 8 |
@@ -3534,7 +3534,7 @@
 | 151 |  [kubectl-container](https://github.com/Piotr1215/kubectl-container) | kubectl with plugins and auto-completion | Piotr1215 | 16 |
 | 152 |  [docker-draw.io](https://github.com/fjudith/docker-draw.io) | Dockerized draw.io based on tomcat:9-jre11 &amp; tomcat:9-jre8-alpine official image. | fjudith | 431 |
 | 153 |  [huaweicloud_ddns](https://github.com/lllvcs/huaweicloud_ddns) | 基于华为云API实现的纯Shell动态域名客户端，支持在线查询或通过网卡获取IP地址 | lllvcs | 34 |
-| 154 |  [static-curl](https://github.com/moparisthebest/static-curl) | fully static builds of curl, runs anywhere | moparisthebest | 666 |
+| 154 |  [static-curl](https://github.com/moparisthebest/static-curl) | fully static builds of curl, runs anywhere | moparisthebest | 665 |
 | 155 |  [kubectl-plugin-ssh-jump](https://github.com/yokawasa/kubectl-plugin-ssh-jump) | A kubectl plugin to access nodes or remote services using a SSH jump Pod | yokawasa | 186 |
 | 156 |  [wireguard-go-builder](https://github.com/P3TERX/wireguard-go-builder) | Compiling the wireguard-go binary from source. With this binary, users are able to create WireGuard sessions without installing the kernel module. | P3TERX | 82 |
 | 157 |  [kubectl-plugin-socks5-proxy](https://github.com/yokawasa/kubectl-plugin-socks5-proxy) | This is a kubectl plugin that creates a local SOCKS5 proxy through which you can access to pods/services in a Kubernetes cluster. Please [✩Star] if you&#39;re using it! | yokawasa | 63 |
@@ -3542,14 +3542,14 @@
 | 159 |  [rancher-cleanup](https://github.com/rancher/rancher-cleanup) |  | rancher | 215 |
 | 160 |  [docker-tls](https://github.com/smallstep/docker-tls) | TLS Certificate Management solutions for common Docker services. Including ACME enrollment, renewal, and reloading. Works with smallstep/certificates. | smallstep | 54 |
 | 161 |  [zerotier-docker](https://github.com/zyclonite/zerotier-docker) | ZeroTier One as Docker Image | zyclonite | 411 |
-| 162 |  [ztncui-aio](https://github.com/key-networks/ztncui-aio) | Licensed Under AGPL v3 | key-networks | 419 |
+| 162 |  [ztncui-aio](https://github.com/key-networks/ztncui-aio) | Licensed Under AGPL v3 | key-networks | 418 |
 | 163 |  [kubernetes-zerotier-bridge](https://github.com/leunamnauj/kubernetes-zerotier-bridge) | Kubernetes Zerotier bridge | leunamnauj | 82 |
 | 164 |  [zerotier-planet](https://github.com/Jonnyan404/zerotier-planet) | 一分钟自建zerotier-planet | Jonnyan404 | 1527 |
 | 165 |  [docker-zerotier-planet](https://github.com/xubiaolin/docker-zerotier-planet) | 一分钟私有部署zerotier-planet服务 | xubiaolin | 4091 |
 | 166 |  [simple-app-on-kubernetes](https://github.com/carvel-dev/simple-app-on-kubernetes) | K8s simple Go app example deployed with k14s tools | carvel-dev | 33 |
 | 167 |  [kubectl-node-shell](https://github.com/kvaps/kubectl-node-shell) | Exec into node via kubectl | kvaps | 1834 |
-| 168 |  [unbound-docker](https://github.com/MatthewVance/unbound-docker) | Unbound DNS Server Docker Image | MatthewVance | 735 |
-| 169 |  [longhorn](https://github.com/longhorn/longhorn) | Cloud-Native distributed storage built on and for Kubernetes | longhorn | 8108 |
+| 168 |  [unbound-docker](https://github.com/MatthewVance/unbound-docker) | Unbound DNS Server Docker Image | MatthewVance | 734 |
+| 169 |  [longhorn](https://github.com/longhorn/longhorn) | Cloud-Native distributed storage built on and for Kubernetes | longhorn | 8110 |
 | 170 |  [salt-bootstrap](https://github.com/saltstack/salt-bootstrap) | Generic Salt Bootstrap Script | saltstack | 953 |
 | 171 |  [docker-salt-master](https://github.com/cdalvaro/docker-salt-master) | 🐳🧂 Dockerized Salt Master - Boost your @saltstack master service with the power of @docker | cdalvaro | 159 |
 | 172 |  [docker-mdbook](https://github.com/allfunc/docker-mdbook) | A set of tool for mdbook. | allfunc | 12 |
@@ -3583,7 +3583,7 @@
 | 200 |  [argo-cd-helmfile](https://github.com/travisghansen/argo-cd-helmfile) | Integration between argo-cd and helmfile | travisghansen | 266 |
 | 201 |  [kube-backup](https://github.com/pieterlange/kube-backup) | :floppy_disk: Kubernetes resource state sync to git | pieterlange | 492 |
 | 202 |  [harness-cd-community](https://github.com/harness/harness-cd-community) | Retired: Harness CD Community Edition is a modern self-service continuous delivery solution that allows developers to deploy, verify and automatically rollback Kubernetes and other cloud-native applications on any public or private cloud infrastructure of their choice. | harness | 212 |
-| 203 |  [ShellCrash](https://github.com/juewuy/ShellCrash) | Run sing-box/mihomo as client in shell | juewuy | 13745 |
+| 203 |  [ShellCrash](https://github.com/juewuy/ShellCrash) | Run sing-box/mihomo as client in shell | juewuy | 13747 |
 | 204 |  [helm3-charts](https://github.com/sonatype/helm3-charts) | Helm3 charts for Nexus IQ | sonatype | 132 |
 | 205 |  [k8s-kateyes](https://github.com/nagarkarv/k8s-kateyes) | Kateyes for Kubernetes cluster | nagarkarv | 12 |
 | 206 |  [kubernetes-examples](https://github.com/ContainerSolutions/kubernetes-examples) | Minimal self-contained examples of standard Kubernetes features and patterns in YAML | ContainerSolutions | 1419 |
@@ -3601,29 +3601,29 @@
 | 218 |  [kube-s3](https://github.com/freegroup/kube-s3) | Kubernetes pods used shared S3 storage | freegroup | 220 |
 | 219 |  [tmux-pain-control](https://github.com/tmux-plugins/tmux-pain-control) | standard pane key-bindings for tmux | tmux-plugins | 873 |
 | 220 |  [tmux-yank](https://github.com/tmux-plugins/tmux-yank) | Tmux plugin for copying to system clipboard. Works on OSX, Linux and Cygwin. | tmux-plugins | 3129 |
-| 221 |  [.tmux](https://github.com/gpakosz/.tmux) | Oh my tmux! My self-contained, pretty &amp; versatile tmux configuration made with 💛🩷💙🖤❤️🤍 | gpakosz | 25495 |
+| 221 |  [.tmux](https://github.com/gpakosz/.tmux) | Oh my tmux! My self-contained, pretty &amp; versatile tmux configuration made with 💛🩷💙🖤❤️🤍 | gpakosz | 25493 |
 | 222 |  [tmux-continuum](https://github.com/tmux-plugins/tmux-continuum) | Continuous saving of tmux environment. Automatic restore when tmux is started. Automatic tmux start when computer is turned on. | tmux-plugins | 4120 |
 | 223 |  [tmuxifier](https://github.com/jimeh/tmuxifier) | Tmuxify your Tmux. Powerful session, window &amp; pane management for Tmux. | jimeh | 1492 |
 | 224 |  [vim-tmux-navigator](https://github.com/christoomey/vim-tmux-navigator) | Seamless navigation between tmux panes and vim splits | christoomey | 6324 |
 | 225 |  [tmux-config](https://github.com/tony/tmux-config) | :green_book: Example tmux configuration - screen + vim key-bindings, system stat, cpu load bar. | tony | 1875 |
-| 226 |  [tmux-powerline](https://github.com/erikw/tmux-powerline) | ⚡️ A tmux plugin giving you a hackable status bar consisting of dynamic &amp; beautiful looking powerline segments, written purely in bash. | erikw | 3846 |
+| 226 |  [tmux-powerline](https://github.com/erikw/tmux-powerline) | ⚡️ A tmux plugin giving you a hackable status bar consisting of dynamic &amp; beautiful looking powerline segments, written purely in bash. | erikw | 3845 |
 | 227 |  [complete-alias](https://github.com/cykerway/complete-alias) | automagical shell alias completion; | cykerway | 820 |
-| 228 |  [linux-malware-detect](https://github.com/rfxn/linux-malware-detect) | Multi-engine Linux malware scanner with five detection stages (MD5, HEX pattern, YARA, ClamAV, statistical), real-time inotify monitoring, quarantine, and multi-channel alerting | rfxn | 1577 |
+| 228 |  [linux-malware-detect](https://github.com/rfxn/linux-malware-detect) | Multi-engine Linux malware scanner with five detection stages (MD5, HEX pattern, YARA, ClamAV, statistical), real-time inotify monitoring, quarantine, and multi-channel alerting | rfxn | 1578 |
 | 229 |  [jsproxy](https://github.com/EtherDream/jsproxy) | An online proxy based on ServiceWorker | EtherDream | 9312 |
 | 230 |  [kubefarm](https://github.com/aenix-io/kubefarm) | Automated Kubernetes deployment and the PXE-bootable servers farm | aenix-io | 350 |
-| 231 |  [oh-my-fish](https://github.com/oh-my-fish/oh-my-fish) | The Fish Shell Framework | oh-my-fish | 11437 |
-| 232 |  [fisher](https://github.com/jorgebucaran/fisher) | A plugin manager for Fish | jorgebucaran | 9486 |
-| 233 |  [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home. | ohmyzsh | 191170 |
-| 234 |  [powerlevel10k](https://github.com/romkatv/powerlevel10k) | A Zsh theme | romkatv | 55454 |
+| 231 |  [oh-my-fish](https://github.com/oh-my-fish/oh-my-fish) | The Fish Shell Framework | oh-my-fish | 11438 |
+| 232 |  [fisher](https://github.com/jorgebucaran/fisher) | A plugin manager for Fish | jorgebucaran | 9483 |
+| 233 |  [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home. | ohmyzsh | 191167 |
+| 234 |  [powerlevel10k](https://github.com/romkatv/powerlevel10k) | A Zsh theme | romkatv | 55452 |
 | 235 |  [helm-secrets](https://github.com/jkroepke/helm-secrets) | A helm plugin that help manage secrets with Git workflow and store them anywhere | jkroepke | 2047 |
 | 236 |  [arx](https://github.com/solidsnack/arx) | Bundles code and a job to run for local or remote execution. | solidsnack | 201 |
-| 237 |  [securityonion](https://github.com/Security-Onion-Solutions/securityonion) | Security Onion is a free and open platform for threat hunting, enterprise security monitoring, and log management. It includes our own interfaces for alerting, dashboards, hunting, PCAP, detections, and case management. It also includes other tools such as osquery, CyberChef, Elasticsearch, Logstash, Kibana, Suricata, and Zeek. | Security-Onion-Solutions | 5053 |
+| 237 |  [securityonion](https://github.com/Security-Onion-Solutions/securityonion) | Security Onion is a free and open platform for threat hunting, enterprise security monitoring, and log management. It includes our own interfaces for alerting, dashboards, hunting, PCAP, detections, and case management. It also includes other tools such as osquery, CyberChef, Elasticsearch, Logstash, Kibana, Suricata, and Zeek. | Security-Onion-Solutions | 5054 |
 | 238 |  [apisix-helm-chart](https://github.com/apache/apisix-helm-chart) | Apache APISIX Helm Chart | apache | 293 |
 | 239 |  [kubectl-plugins](https://github.com/luksa/kubectl-plugins) | My own plugins for kubectl | luksa | 373 |
 | 240 |  [xfcevdi](https://github.com/melroy89/xfcevdi) | Debian Docker image with XFCE (+more!) leveraging X2Go protocol. (Mirror of: https://gitlab.melroy.org/melroy/xfcevdi) | melroy89 | 24 |
 | 241 |  [tmux-logging](https://github.com/tmux-plugins/tmux-logging) | Easy logging and screen capturing for Tmux. | tmux-plugins | 1264 |
 | 242 |  [Kubernetes-configs](https://github.com/HariSekhon/Kubernetes-configs) | Advanced Kubernetes YAML configs - Best Practices, Tips &amp; Tricks, Production-Ready Checklist - experience from several production environments. AWS, GCP, Azure, ArgoCD, GKE, EKS, AKS, Nginx, Traefik, Kong, Cert Manager, CI/CD, Jenkins, Artifactory, TeamCity, GitHub Actions, Cloud SQL, FluxCD, Spinnaker, Selenium Grid, Moon, Helm + Kustomize | HariSekhon | 542 |
-| 243 |  [netshoot](https://github.com/nicolaka/netshoot) | a Docker + Kubernetes network trouble-shooting swiss-army container | nicolaka | 11135 |
+| 243 |  [netshoot](https://github.com/nicolaka/netshoot) | a Docker + Kubernetes network trouble-shooting swiss-army container | nicolaka | 11138 |
 | 244 |  [kube-tmux](https://github.com/jonmosco/kube-tmux) | Kubernetes status line for tmux | jonmosco | 387 |
 | 245 |  [shpod](https://github.com/jpetazzo/shpod) | Container image to get a consistent training environment to work on Kubernetes. | jpetazzo | 200 |
 | 246 |  [kubectl-datree](https://github.com/datreeio/kubectl-datree) | A kubectl plugin that extends Datree to test resources within the cluster | datreeio | 54 |
@@ -3634,7 +3634,7 @@
 | 251 |  [git-sync](https://github.com/kubernetes/git-sync) | A sidecar app which clones a git repo and keeps it in sync with the upstream. | kubernetes | 2753 |
 | 252 |  [skywalking-helm](https://github.com/apache/skywalking-helm) | Apache SkyWalking Kubernetes Deployment Helm Chart | apache | 548 |
 | 253 |  [thingsboard-ce-k8s](https://github.com/thingsboard/thingsboard-ce-k8s) | ThingsBoard Community Edition Kubernetes scripts and docs | thingsboard | 94 |
-| 254 |  [kuboard-press](https://github.com/eip-work/kuboard-press) | Kuboard v4 官方文档（zh/en 双语）：Kuboard 是基于 Kubernetes 的微服务管理界面。本仓库为 v4 版本文档站源码，涵盖安装升级、集群管理、工作负载、网络、存储、Kuboard MCP 等。 | eip-work | 25284 |
+| 254 |  [kuboard-press](https://github.com/eip-work/kuboard-press) | Kuboard v4 官方文档（zh/en 双语）：Kuboard 是基于 Kubernetes 的微服务管理界面。本仓库为 v4 版本文档站源码，涵盖安装升级、集群管理、工作负载、网络、存储、Kuboard MCP 等。 | eip-work | 25287 |
 | 255 |  [cnab-spec](https://github.com/cnabio/cnab-spec) | Cloud Native Application Bundle Specification | cnabio | 972 |
 | 256 |  [docker-gitlab](https://github.com/sameersbn/docker-gitlab) | Dockerized GitLab | sameersbn | 8116 |
 | 257 |  [Zeus](https://github.com/DenizParlak/Zeus) | AWS Auditing &amp; Hardening Tool | DenizParlak | 715 |
@@ -3652,10 +3652,10 @@
 | 269 |  [fuse-nfs-crossbuild-scripts](https://github.com/Daniel-Abrecht/fuse-nfs-crossbuild-scripts) | fuse-nfs for windows using dokany | Daniel-Abrecht | 42 |
 | 270 |  [preseed](https://github.com/panticz/preseed) | Automatic Ubuntu installation | panticz | 61 |
 | 271 |  [rear](https://github.com/rear/rear) | Relax-and-Recover - Linux bare metal disaster recovery and system migration solution (cfr. mksysb, ignite) | rear | 1132 |
-| 272 |  [Hackintosh](https://github.com/daliansky/Hackintosh) | Hackintosh long-term maintenance model EFI and installation tutorial | daliansky | 10021 |
+| 272 |  [Hackintosh](https://github.com/daliansky/Hackintosh) | Hackintosh long-term maintenance model EFI and installation tutorial | daliansky | 10020 |
 | 273 |  [apt-cacher-ng-remap](https://github.com/hudecof/apt-cacher-ng-remap) | Apt-Cacher-Ng Repmar is  list of linux mirrors for various distros | hudecof | 12 |
 | 274 |  [macOS-Simple-KVM](https://github.com/foxlet/macOS-Simple-KVM) | Tools to set up a quick macOS VM in QEMU, accelerated by KVM. | foxlet | 13935 |
-| 275 |  [OSX-KVM](https://github.com/kholia/OSX-KVM) | Run macOS on QEMU/KVM. With OpenCore + Monterey + Ventura + Sonoma support now! Only commercial (paid) support is available now to avoid spammy issues. No Mac system is required. | kholia | 23881 |
+| 275 |  [OSX-KVM](https://github.com/kholia/OSX-KVM) | Run macOS on QEMU/KVM. With OpenCore + Monterey + Ventura + Sonoma support now! Only commercial (paid) support is available now to avoid spammy issues. No Mac system is required. | kholia | 23883 |
 | 276 |  [docker-apt-cacher-ng](https://github.com/sameersbn/docker-apt-cacher-ng) | Dockerfile to create a Docker container image for Apt-Cacher NG | sameersbn | 243 |
 | 277 |  [rclonebrowser-docker](https://github.com/romancin/rclonebrowser-docker) | A repository for creating a docker container including RClone Browser with GUI interface. | romancin | 86 |
 | 278 |  [caddy-docker](https://github.com/abiosoft/caddy-docker) | Docker container for Caddy | abiosoft | 787 |
@@ -3665,13 +3665,13 @@
 | 282 |  [glancesautoinstall](https://github.com/nicolargo/glancesautoinstall) | Glances Auto Install script | nicolargo | 66 |
 | 283 |  [wemux](https://github.com/zolrath/wemux) | Multi-User Tmux Made Easy | zolrath | 3693 |
 | 284 |  [syno-acme](https://github.com/andyzhshg/syno-acme) | 通过acme协议更新群晖HTTPS泛域名证书的自动脚本 | andyzhshg | 774 |
-| 285 |  [acme.sh](https://github.com/acmesh-official/acme.sh) | A pure Unix shell script ACME client for SSL / TLS certificate automation | acmesh-official | 48042 |
+| 285 |  [acme.sh](https://github.com/acmesh-official/acme.sh) | A pure Unix shell script ACME client for SSL / TLS certificate automation | acmesh-official | 48048 |
 | 286 |  [babun](https://github.com/babun/babun) | Babun - a Windows shell you will love! | babun | 8514 |
 | 287 |  [wazuh-packages](https://github.com/wazuh/wazuh-packages) | Wazuh - Tools for packages creation | wazuh | 117 |
 | 288 |  [zabbix](https://github.com/pengyao/zabbix) |  | pengyao | 40 |
 | 289 |  [kolide-quickstart](https://github.com/kolide/kolide-quickstart) | [DEPRECATED] A quickstart demo for Kolide tools | kolide | 51 |
 | 290 |  [tpm](https://github.com/tmux-plugins/tpm) | Tmux Plugin Manager | tmux-plugins | 15229 |
-| 291 |  [tmux-resurrect](https://github.com/tmux-plugins/tmux-resurrect) | Persists tmux environment across system restarts. | tmux-plugins | 13175 |
+| 291 |  [tmux-resurrect](https://github.com/tmux-plugins/tmux-resurrect) | Persists tmux environment across system restarts. | tmux-plugins | 13178 |
 | 292 |  [argparse-bash](https://github.com/nhoffman/argparse-bash) | Use python&#39;s argparse module in shell scripts | nhoffman | 177 |
 | 293 |  [bash-argsparse](https://github.com/Anvil/bash-argsparse) | An high level argument parsing library for bash | Anvil | 194 |
 | 294 |  [pdns_api.sh](https://github.com/silkeh/pdns_api.sh) | A simple DNS hook that lets Dehydrated talk to the PowerDNS API. | silkeh | 49 |
@@ -3706,22 +3706,22 @@
 | 323 |  [windows-openstack-image](https://github.com/larsks/windows-openstack-image) |  | larsks | 18 |
 | 324 |  [mi-centos-7](https://github.com/TritonDataCenter/mi-centos-7) |  | TritonDataCenter | 65 |
 | 325 |  [packages](https://github.com/firehol/packages) | Pre-built packages for distributions that do not provide them | firehol | 27 |
-| 326 |  [blocklist-ipsets](https://github.com/firehol/blocklist-ipsets) | ipsets dynamically updated with firehol&#39;s update-ipsets.sh script | firehol | 4025 |
+| 326 |  [blocklist-ipsets](https://github.com/firehol/blocklist-ipsets) | ipsets dynamically updated with firehol&#39;s update-ipsets.sh script | firehol | 4024 |
 | 327 |  [firehol](https://github.com/firehol/firehol) | A firewall for humans... | firehol | 1606 |
-| 328 |  [grml-etc-core](https://github.com/grml/grml-etc-core) | Grmls core configuration files for zsh, vim, screen… | grml | 317 |
-| 329 |  [lynis](https://github.com/CISOfy/lynis) | Lynis - Security auditing tool for Linux, macOS, and UNIX-based systems. Assists with compliance testing (HIPAA/ISO27001/PCI DSS) and system hardening. Agentless, and installation optional. | CISOfy | 16905 |
+| 328 |  [grml-etc-core](https://github.com/grml/grml-etc-core) | Grmls core configuration files for zsh, vim, screen… | grml | 319 |
+| 329 |  [lynis](https://github.com/CISOfy/lynis) | Lynis - Security auditing tool for Linux, macOS, and UNIX-based systems. Assists with compliance testing (HIPAA/ISO27001/PCI DSS) and system hardening. Agentless, and installation optional. | CISOfy | 16908 |
 | 330 |  [clonezilla](https://github.com/stevenshiau/clonezilla) | Clonezilla is a partition or disk clone tool similar to Norton Ghost®. It saves and restores only used blocks in hard drive. Two types of Clonezilla are available, Clonezilla live and Clonezilla SE (Server Edition). | stevenshiau | 1045 |
 | 331 |  [add-to-check_mk](https://github.com/wrossmann/add-to-check_mk) | Shell script to add new hosts to Check_MK via command line. [assumes OMD] | wrossmann | 22 |
 | 332 |  [tftpboot](https://github.com/ERPXE/tftpboot) | ERPXE project simplifies the process of installing and customizing a Multi-Boot PXE server. | ERPXE | 36 |
 | 333 |  [nagios-plugins](https://github.com/jonschipp/nagios-plugins) | A collection of Nagios Plugins I&#39;ve written | jonschipp | 108 |
 | 334 |  [runit-rpm](https://github.com/imeyer/runit-rpm) | RPM spec for runit (http://smarden.org/runit/) | imeyer | 91 |
-| 335 |  [d3](https://github.com/d3/d3) | Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: | d3 | 114118 |
+| 335 |  [d3](https://github.com/d3/d3) | Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: | d3 | 114123 |
 | 336 |  [virtual-hypervisor](https://github.com/matelakat/virtual-hypervisor) |  | matelakat | 6 |
 | 337 |  [check_mk_agent_msi_package](https://github.com/lsexperts/check_mk_agent_msi_package) |  | lsexperts | 2 |
 | 338 |  [nagios-growl](https://github.com/tgrange/nagios-growl) | bash script to connect remote nagios server to growl notifications | tgrange | 1 |
 | 339 |  [cmkcli](https://github.com/FlorianHeigl/cmkcli) | CLI to Check_MK data | FlorianHeigl | 3 |
-| 340 |  [omd](https://github.com/ConSol-Monitoring/omd) | OMD - Open Monitoring Distribution Labs Edition. | ConSol-Monitoring | 194 |
-| 341 |  [perf-tools](https://github.com/brendangregg/perf-tools) | Performance analysis tools based on Linux perf_events (aka perf) and ftrace | brendangregg | 10493 |
+| 340 |  [omd](https://github.com/ConSol-Monitoring/omd) | OMD - Open Monitoring Distribution Labs Edition. | ConSol-Monitoring | 195 |
+| 341 |  [perf-tools](https://github.com/brendangregg/perf-tools) | Performance analysis tools based on Linux perf_events (aka perf) and ftrace | brendangregg | 10494 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -3756,7 +3756,7 @@
 ## Starlark
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [distroless](https://github.com/GoogleContainerTools/distroless) | 🥑  Language focused docker images, minus the operating system. | GoogleContainerTools | 23351 |
+| 1 |  [distroless](https://github.com/GoogleContainerTools/distroless) | 🥑  Language focused docker images, minus the operating system. | GoogleContainerTools | 23352 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -3765,7 +3765,7 @@
 |---	|---	|---	|---	|---	|
 | 1 |  [welcometomygarden](https://github.com/WelcometoMyGarden/welcometomygarden) | Welcome To My Garden is a network of citizens offering camping spots in their gardens to slow travellers. | WelcometoMyGarden | 118 |
 | 2 |  [caasa](https://github.com/knrdl/caasa) | Container as a Service admin | knrdl | 86 |
-| 3 |  [headscale-ui](https://github.com/gurucomputing/headscale-ui) | A web frontend for the headscale Tailscale-compatible coordination server | gurucomputing | 2751 |
+| 3 |  [headscale-ui](https://github.com/gurucomputing/headscale-ui) | A web frontend for the headscale Tailscale-compatible coordination server | gurucomputing | 2752 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -3773,9 +3773,9 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [scarf](https://github.com/awizemann/scarf) | Native macOS and iOS App for the Hermes AI agent — multi-window, multi-server (local + remote over SSH). Chat, dashboard, sessions, memory, cron, MCP, and more. | awizemann | 942 |
-| 2 |  [tart](https://github.com/openai/tart) | macOS and Linux VMs on Apple Silicon to use in CI and other automations | openai | 8252 |
+| 2 |  [tart](https://github.com/openai/tart) | macOS and Linux VMs on Apple Silicon to use in CI and other automations | openai | 8266 |
 | 3 |  [munki](https://github.com/munki/munki) | Managed software installation for macOS — | munki | 3495 |
-| 4 |  [awesome-mac](https://github.com/jaywcjlove/awesome-mac) |  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use. | jaywcjlove | 120689 |
+| 4 |  [awesome-mac](https://github.com/jaywcjlove/awesome-mac) |  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use. | jaywcjlove | 120837 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -3792,16 +3792,16 @@
 |---	|---	|---	|---	|---	|
 | 1 |  [smithery-cli](https://github.com/arcadeai-labs/smithery-cli) | Install, manage and develop MCP servers and skills for agents | arcadeai-labs | 848 |
 | 2 |  [mcp-youtube-transcript](https://github.com/sinco-lab/mcp-youtube-transcript) | TypeScript MCP server for retrieving YouTube transcripts in Claude Desktop, Cursor, Cline, Codex, and other MCP clients | sinco-lab | 40 |
-| 3 |  [immich](https://github.com/immich-app/immich) | High performance self-hosted photo and video management solution. | immich-app | 121225 |
-| 4 |  [dockge](https://github.com/louislam/dockge) | A fancy, easy-to-use and reactive self-hosted docker compose.yaml stack-oriented manager | louislam | 25001 |
-| 5 |  [opencode](https://github.com/anomalyco/opencode) | The open source coding agent. | anomalyco | 232521 |
-| 6 |  [openclaw](https://github.com/openclaw/openclaw) | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | openclaw | 396024 |
+| 3 |  [immich](https://github.com/immich-app/immich) | High performance self-hosted photo and video management solution. | immich-app | 121287 |
+| 4 |  [dockge](https://github.com/louislam/dockge) | A fancy, easy-to-use and reactive self-hosted docker compose.yaml stack-oriented manager | louislam | 25013 |
+| 5 |  [opencode](https://github.com/anomalyco/opencode) | The open source coding agent. | anomalyco | 232663 |
+| 6 |  [openclaw](https://github.com/openclaw/openclaw) | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | openclaw | 396074 |
 | 7 |  [visualsubnetcalc](https://github.com/ckabalan/visualsubnetcalc) | Visual Subnet Calculator | ckabalan | 373 |
-| 8 |  [allinssl](https://github.com/allinssl/allinssl) | AllinSSL 是一个集证书申请、管理、部署和监控于一体的SSL证书全生命周期管理工具。AllinSSL is an all-in-one SSL certificate lifecycle management tool that integrates certificate application, management, deployment, and monitoring. | allinssl | 3642 |
-| 9 |  [gemini-cli](https://github.com/google-gemini/gemini-cli) | An open-source AI agent that brings the power of Gemini directly into your terminal. | google-gemini | 109914 |
-| 10 |  [developer-roadmap](https://github.com/nilbuild/developer-roadmap) | Interactive roadmaps, guides and other educational content to help developers grow in their careers. | nilbuild | 373703 |
-| 11 |  [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents | ChromeDevTools | 63409 |
-| 12 |  [homarr](https://github.com/homarr-labs/homarr) | A modern and easy to use dashboard. 80+ integrations. 20K+ icons built in. Authentication out of the box. No YAML, drag and drop configuration. | homarr-labs | 5533 |
+| 8 |  [allinssl](https://github.com/allinssl/allinssl) | AllinSSL 是一个集证书申请、管理、部署和监控于一体的SSL证书全生命周期管理工具。AllinSSL is an all-in-one SSL certificate lifecycle management tool that integrates certificate application, management, deployment, and monitoring. | allinssl | 3643 |
+| 9 |  [gemini-cli](https://github.com/google-gemini/gemini-cli) | An open-source AI agent that brings the power of Gemini directly into your terminal. | google-gemini | 109927 |
+| 10 |  [developer-roadmap](https://github.com/nilbuild/developer-roadmap) | Interactive roadmaps, guides and other educational content to help developers grow in their careers. | nilbuild | 373755 |
+| 11 |  [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents | ChromeDevTools | 63496 |
+| 12 |  [homarr](https://github.com/homarr-labs/homarr) | A modern and easy to use dashboard. 80+ integrations. 20K+ icons built in. Authentication out of the box. No YAML, drag and drop configuration. | homarr-labs | 5547 |
 | 13 |  [docs-to-pdf](https://github.com/jean-humann/docs-to-pdf) | Generate PDF for document website 🧑‍🔧 | jean-humann | 166 |
 | 14 |  [pulumi-cloud](https://github.com/pulumi/pulumi-cloud) | A highly productive multi-cloud framework for containers, serverless, and data | pulumi | 131 |
 | 15 |  [file-changes-action](https://github.com/trilom/file-changes-action) | This action can be added, and you will get outputs of all of the files that have changed in your repository for you to use. | trilom | 167 |
@@ -3812,161 +3812,161 @@
 | 20 |  [setup-qemu-action](https://github.com/docker/setup-qemu-action) | GitHub Action to install QEMU static binaries | docker | 605 |
 | 21 |  [pulumi-eks](https://github.com/pulumi/pulumi-eks) | A Pulumi component for easily creating and managing an Amazon EKS Cluster | pulumi | 189 |
 | 22 |  [github-action](https://github.com/tailscale/github-action) | A GitHub Action to connect your workflow to your Tailscale network. | tailscale | 979 |
-| 23 |  [vitepress](https://github.com/vuejs/vitepress) | Vite &amp; Vue powered static site generator. | vuejs | 18578 |
+| 23 |  [vitepress](https://github.com/vuejs/vitepress) | Vite &amp; Vue powered static site generator. | vuejs | 18580 |
 | 24 |  [setup-gcloud](https://github.com/google-github-actions/setup-gcloud) | A GitHub Action for installing and configuring the gcloud CLI. | google-github-actions | 1920 |
-| 25 |  [docusaurus](https://github.com/meta/docusaurus) | Easy to maintain open source documentation websites. | meta | 66898 |
+| 25 |  [docusaurus](https://github.com/meta/docusaurus) | Easy to maintain open source documentation websites. | meta | 66906 |
 | 26 |  [helmfile-action](https://github.com/helmfile/helmfile-action) | helmfile-action | helmfile | 35 |
-| 27 |  [setup-buildx-action](https://github.com/docker/setup-buildx-action) | GitHub Action to set up Docker Buildx | docker | 1406 |
-| 28 |  [build-push-action](https://github.com/docker/build-push-action) | GitHub Action to build and push Docker images with Buildx | docker | 5450 |
+| 27 |  [setup-buildx-action](https://github.com/docker/setup-buildx-action) | GitHub Action to set up Docker Buildx | docker | 1407 |
+| 28 |  [build-push-action](https://github.com/docker/build-push-action) | GitHub Action to build and push Docker images with Buildx | docker | 5452 |
 | 29 |  [multicloud](https://github.com/serverless/multicloud) | The serverless @multicloud library provides an easy way to write your serverless handlers 1 time and deploy them to multiple cloud providers include Azure &amp; AWS. | serverless | 93 |
 | 30 |  [Serverless-Devs](https://github.com/Serverless-Devs/Serverless-Devs) | :fire: Serverless Devs: Serverless developer tool ( Serverless Devs: Serverless 开发者工具 ) | Serverless-Devs | 1830 |
 | 31 |  [cache](https://github.com/actions/cache) | Cache dependencies and build outputs in GitHub Actions | actions | 5615 |
 | 32 |  [dotenv](https://github.com/xom9ikk/dotenv) | GitHub Action to read .env file and add variables to GITHUB_ENV | xom9ikk | 59 |
 | 33 |  [github-app-token](https://github.com/tibdex/github-app-token) | Impersonate a GitHub App in a GitHub Action | tibdex | 564 |
 | 34 |  [checkout](https://github.com/actions/checkout) | Action for checking out a repo | actions | 9068 |
-| 35 |  [clash-verge](https://github.com/zzzgydi/clash-verge) | A Clash GUI based on tauri. Supports Windows, macOS and Linux. | zzzgydi | 21810 |
+| 35 |  [clash-verge](https://github.com/zzzgydi/clash-verge) | A Clash GUI based on tauri. Supports Windows, macOS and Linux. | zzzgydi | 21807 |
 | 36 |  [RedisInsight](https://github.com/redis/RedisInsight) | Redis GUI by Redis | redis | 8965 |
 | 37 |  [marp-cli](https://github.com/marp-team/marp-cli) | A CLI interface for Marp and Marpit based converters | marp-team | 3969 |
 | 38 |  [karma](https://github.com/prymitive/karma) | Alert dashboard for Prometheus Alertmanager | prymitive | 2702 |
-| 39 |  [gitlab-ci-local](https://github.com/firecow/gitlab-ci-local) | Tired of pushing to test your .gitlab-ci.yml? | firecow | 4178 |
-| 40 |  [renovate](https://github.com/renovatebot/renovate) | Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io | renovatebot | 23480 |
-| 41 |  [marktext](https://github.com/marktext/marktext) | 📝A simple and elegant markdown editor, available for Linux, macOS and Windows. | marktext | 64894 |
+| 39 |  [gitlab-ci-local](https://github.com/firecow/gitlab-ci-local) | Tired of pushing to test your .gitlab-ci.yml? | firecow | 4179 |
+| 40 |  [renovate](https://github.com/renovatebot/renovate) | Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io | renovatebot | 23481 |
+| 41 |  [marktext](https://github.com/marktext/marktext) | 📝A simple and elegant markdown editor, available for Linux, macOS and Windows. | marktext | 64906 |
 | 42 |  [metadata-action](https://github.com/docker/metadata-action) | GitHub Action to extract metadata (tags, labels) from Git reference and GitHub events for Docker | docker | 1163 |
-| 43 |  [backstage](https://github.com/backstage/backstage) | Backstage is an open framework for building developer portals | backstage | 35033 |
+| 43 |  [backstage](https://github.com/backstage/backstage) | Backstage is an open framework for building developer portals | backstage | 35038 |
 | 44 |  [GithubX](https://github.com/riskers/GithubX) | Chrome Extension Enhanced Github | riskers | 185 |
 | 45 |  [next-route-visualizer](https://github.com/DiiiaZoTe/next-route-visualizer) |  | DiiiaZoTe | 501 |
 | 46 |  [next-terminal](https://github.com/next-terminal/next-terminal) | A simple, secure, easy-to-use bastion and session auditing system. Supports RDP, SSH, VNC, Telnet, HTTP, records and replays sessions for auditing and compliance. | next-terminal | 5695 |
 | 47 |  [piping-server](https://github.com/nwtgck/piping-server) | Infinitely transfer between every device over pure HTTP with pipes or browsers | nwtgck | 3172 |
-| 48 |  [openobserve](https://github.com/openobserve/openobserve) | Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative to Datadog, Splunk, and Elasticsearch with 140x lower storage costs and single binary deployment. | openobserve | 23396 |
-| 49 |  [console](https://github.com/redpanda-data/console) | Redpanda Console is a developer-friendly UI for managing your Kafka/Redpanda workloads. Console gives you a simple, interactive approach for gaining visibility into your topics, masking data, managing consumer groups, and exploring real-time data with time-travel debugging. | redpanda-data | 4360 |
+| 48 |  [openobserve](https://github.com/openobserve/openobserve) | Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative to Datadog, Splunk, and Elasticsearch with 140x lower storage costs and single binary deployment. | openobserve | 23401 |
+| 49 |  [console](https://github.com/redpanda-data/console) | Redpanda Console is a developer-friendly UI for managing your Kafka/Redpanda workloads. Console gives you a simple, interactive approach for gaining visibility into your topics, masking data, managing consumer groups, and exploring real-time data with time-travel debugging. | redpanda-data | 4359 |
 | 50 |  [migrate](https://github.com/graphile/migrate) | Opinionated SQL-powered productive roll-forward migration tool for PostgreSQL. | graphile | 836 |
-| 51 |  [postbird](https://github.com/Paxa/postbird) | Open source PostgreSQL GUI client for macOS, Linux and Windows | Paxa | 1728 |
+| 51 |  [postbird](https://github.com/Paxa/postbird) | Open source PostgreSQL GUI client for macOS, Linux and Windows | Paxa | 1732 |
 | 52 |  [m9sweeper](https://github.com/m9sweeper/m9sweeper) | m9sweeper is a free and easy kubernetes security platform. | m9sweeper | 265 |
 | 53 |  [jabos](https://github.com/srfrnk/jabos) | Just Another Boring Ops System - Jabos attempts to be a fully automated K8s GitOps framework. | srfrnk | 3 |
 | 54 |  [kong-manager](https://github.com/Kong/kong-manager) | Admin GUI for Kong Gateway (Official) | Kong | 464 |
-| 55 |  [browserless](https://github.com/browserless/browserless) | Deploy headless browsers in Docker. Run on our cloud or bring your own. Free for non-commercial uses. | browserless | 14013 |
+| 55 |  [browserless](https://github.com/browserless/browserless) | Deploy headless browsers in Docker. Run on our cloud or bring your own. Free for non-commercial uses. | browserless | 14015 |
 | 56 |  [deepops](https://github.com/origin-brain/deepops) | Observe any stack, any service and any data,  using any UI components you prefer, never missing any X factors and resolve them before they become real problems. | origin-brain | 3960 |
 | 57 |  [novatec-service-dependency-graph-panel](https://github.com/NovatecConsulting/novatec-service-dependency-graph-panel) | A Grafana panel for visualizing a Service Dependency Graph. | NovatecConsulting | 213 |
 | 58 |  [grafana-network-weathermap](https://github.com/knightss27/grafana-network-weathermap) | A fully featured and customizable network weathermap plugin for Grafana (9.0+). | knightss27 | 173 |
-| 59 |  [budibase](https://github.com/Budibase/budibase) | AI agents, automations and apps that run your operations. Model agnostic. | Budibase | 28468 |
+| 59 |  [budibase](https://github.com/Budibase/budibase) | AI agents, automations and apps that run your operations. Model agnostic. | Budibase | 28470 |
 | 60 |  [grafana-checkmk-datasource](https://github.com/Checkmk/grafana-checkmk-datasource) | CheckMK data source for Grafana | Checkmk | 103 |
 | 61 |  [cloudeye-grafana](https://github.com/huaweicloud/cloudeye-grafana) |  | huaweicloud | 19 |
 | 62 |  [node-red-contrib-auth-saml](https://github.com/open-rpa/node-red-contrib-auth-saml) |  | open-rpa | 4 |
 | 63 |  [kafkaVision](https://github.com/oslabs-beta/kafkaVision) | A visualization and optimization insight tool for Apache Kafka | oslabs-beta | 71 |
-| 64 |  [cli](https://github.com/devcontainers/cli) | A reference implementation for the specification that can create and configure a dev container from a devcontainer.json. | devcontainers | 3058 |
+| 64 |  [cli](https://github.com/devcontainers/cli) | A reference implementation for the specification that can create and configure a dev container from a devcontainer.json. | devcontainers | 3059 |
 | 65 |  [argo-ui](https://github.com/argoproj/argo-ui) | Argoproj shared React components | argoproj | 250 |
 | 66 |  [remote-kubernetes](https://github.com/okteto/remote-kubernetes) | Remote Kubernetes Development in VS Code with Okteto | okteto | 79 |
 | 67 |  [kubeman](https://github.com/walmartlabs/kubeman) | The Hero that Kubernetes deserves | walmartlabs | 166 |
 | 68 |  [ctk](https://github.com/ctk-hq/ctk) | Generate Docker Compose and Kubernetes manifests visually, or let an AI agent do the building | ctk-hq | 301 |
 | 69 |  [che](https://github.com/eclipse-che/che) | Kubernetes based Cloud Development Environments for Enterprise Teams | eclipse-che | 7174 |
 | 70 |  [zoonavigator](https://github.com/elkozmon/zoonavigator) | Web-based ZooKeeper UI | elkozmon | 571 |
-| 71 |  [headlamp](https://github.com/kubernetes-sigs/headlamp) | A Kubernetes web UI that is fully-featured, user-friendly and extensible | kubernetes-sigs | 7753 |
+| 71 |  [headlamp](https://github.com/kubernetes-sigs/headlamp) | A Kubernetes web UI that is fully-featured, user-friendly and extensible | kubernetes-sigs | 7759 |
 | 72 |  [garden](https://github.com/garden-io/garden) | Automation for Kubernetes development and testing. Spin up production-like environments for development, testing, and CI on demand. Use the same configuration and workflows at every step of the process. Speed up your builds and test runs via shared result caching | garden-io | 3623 |
 | 73 |  [grafanaplugin](https://github.com/taosdata/grafanaplugin) | TDengine datasource plugin for grafana | taosdata | 67 |
-| 74 |  [restic-browser](https://github.com/emuell/restic-browser) | A GUI to browse and restore restic backup repositories. | emuell | 1340 |
+| 74 |  [restic-browser](https://github.com/emuell/restic-browser) | A GUI to browse and restore restic backup repositories. | emuell | 1341 |
 | 75 |  [rclone-rc-web-gui](https://github.com/retifrav/rclone-rc-web-gui) | Web UI for rclone rc. | retifrav | 126 |
 | 76 |  [tui.editor](https://github.com/nhn/tui.editor) | 🍞📝 Markdown WYSIWYG Editor. GFM Standard + Chart &amp; UML Extensible. | nhn | 17977 |
-| 77 |  [oneuptime](https://github.com/OneUptime/oneuptime) | Complete open-source monitoring and observability platform. | OneUptime | 7887 |
+| 77 |  [oneuptime](https://github.com/OneUptime/oneuptime) | Complete open-source monitoring and observability platform. | OneUptime | 7888 |
 | 78 |  [apiproxy](https://github.com/xu4wang/apiproxy) | Forward RESTFUL API to another host. It&#39;s man in the middle who can monitor and modify the header and body of the API Request &amp; Response. Good for protocol study and adaptation. | xu4wang | 4 |
-| 79 |  [directus](https://github.com/directus/directus) | The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth &amp; more. | directus | 39002 |
+| 79 |  [directus](https://github.com/directus/directus) | The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth &amp; more. | directus | 39006 |
 | 80 |  [exoframe](https://github.com/exoframejs/exoframe) | Exoframe is a self-hosted tool that allows simple one-command deployments using Docker | exoframejs | 1153 |
 | 81 |  [graphic-walker](https://github.com/Kanaries/graphic-walker) | An open source alternative to Tableau. Embeddable visual analytic | Kanaries | 3514 |
 | 82 |  [skywalking-grafana-plugins](https://github.com/apache/skywalking-grafana-plugins) | SkyWalking Grafana Plugins provide extensions for Apache SkyWalking to visualize telemetry data on Grafana. | apache | 32 |
 | 83 |  [react-resume-site](https://github.com/hua1995116/react-resume-site) | 木及简历，一款markdown的在线简历工具。 https://www.mujicv.com | hua1995116 | 2338 |
 | 84 |  [react-resume-site](https://github.com/cage1016/react-resume-site) | 木及简历\|一款用 `Markdown`就能写出好看简历(resume)的在线工具。 | cage1016 | 3 |
 | 85 |  [batnoter](https://github.com/batnoter/batnoter) | An open source, markdown-based, self-hosted note taking webapp. | batnoter | 2419 |
-| 86 |  [mermaid-live-editor](https://github.com/mermaid-js/mermaid-live-editor) | Edit, preview and share mermaid charts/diagrams. New implementation of the live editor. | mermaid-js | 6946 |
-| 87 |  [marp](https://github.com/marp-team/marp) | The entrance repository of Markdown presentation ecosystem | marp-team | 12840 |
+| 86 |  [mermaid-live-editor](https://github.com/mermaid-js/mermaid-live-editor) | Edit, preview and share mermaid charts/diagrams. New implementation of the live editor. | mermaid-js | 6948 |
+| 87 |  [marp](https://github.com/marp-team/marp) | The entrance repository of Markdown presentation ecosystem | marp-team | 12842 |
 | 88 |  [ohmyform](https://github.com/ohmyform/ohmyform) | ✏️ Free open source alternative to TypeForm, TellForm, or Google Forms ⛺ | ohmyform | 2879 |
-| 89 |  [sql-translator](https://github.com/whoiskatrin/sql-translator) | SQL Translator is a tool for converting natural language queries into SQL code using artificial intelligence. This project is 100% free and open source. | whoiskatrin | 4318 |
+| 89 |  [sql-translator](https://github.com/whoiskatrin/sql-translator) | SQL Translator is a tool for converting natural language queries into SQL code using artificial intelligence. This project is 100% free and open source. | whoiskatrin | 4317 |
 | 90 |  [zui](https://github.com/superdb/zui) | Zui is a powerful desktop application for exploring and working with data. The official front-end to the Zed lake. | superdb | 1989 |
 | 91 |  [markdown-links](https://github.com/tchayen/markdown-links) | Command that displays a graph of local links between markdown files | tchayen | 279 |
 | 92 |  [kouncil](https://github.com/Consdata/kouncil) | Powerful dashboard for your Kafka. Monitor status, manage groups, topics, send messages and diagnose problems. All in one user friendly web dashboard. | Consdata | 293 |
-| 93 |  [Zettlr](https://github.com/Zettlr/Zettlr) | Your One-Stop Publication Workbench | Zettlr | 14022 |
+| 93 |  [Zettlr](https://github.com/Zettlr/Zettlr) | Your One-Stop Publication Workbench | Zettlr | 14023 |
 | 94 |  [hokus](https://github.com/julianoappelklein/hokus) | A modern CMS for Hugo | julianoappelklein | 606 |
-| 95 |  [dillinger](https://github.com/joemccann/dillinger) | The last Markdown editor, ever. | joemccann | 8298 |
-| 96 |  [clients](https://github.com/bitwarden/clients) | Bitwarden client apps (web, browser extension, desktop, and cli). | bitwarden | 14430 |
+| 95 |  [dillinger](https://github.com/joemccann/dillinger) | The last Markdown editor, ever. | joemccann | 8299 |
+| 96 |  [clients](https://github.com/bitwarden/clients) | Bitwarden client apps (web, browser extension, desktop, and cli). | bitwarden | 14435 |
 | 97 |  [web](https://github.com/bitwarden/web) | The website vault (vault.bitwarden.com). | bitwarden | 2631 |
 | 98 |  [keeweb-connect](https://github.com/keeweb/keeweb-connect) | Browser extension for KeeWeb | keeweb | 120 |
 | 99 |  [amazon-s3-data-replication-hub-plugin](https://github.com/awslabs/amazon-s3-data-replication-hub-plugin) | The Amazon S3 Transfer Plugin for Data Transfer Hub(https://github.com/awslabs/data-transfer-hub). Transfer objects from S3(in other partition), Alibaba Cloud OSS, Tencent COS, Qiniu Kodo into Amazon S3. | awslabs | 46 |
 | 100 |  [wg-access-server](https://github.com/Place1/wg-access-server) | An all-in-one WireGuard VPN solution with a web ui for connecting devices | Place1 | 1845 |
 | 101 |  [cloudbeaver](https://github.com/dbeaver/cloudbeaver) | Cloud Database Manager | dbeaver | 5262 |
 | 102 |  [promlens](https://github.com/prometheus/promlens) | PromLens – The query builder, analyzer, and explainer for PromQL | prometheus | 675 |
-| 103 |  [mattermost](https://github.com/mattermost/mattermost) | Mattermost is an open source platform for secure collaboration across the entire software development lifecycle.. | mattermost | 39838 |
-| 104 |  [socket.io](https://github.com/socketio/socket.io) | Bidirectional and low-latency communication for every platform | socketio | 63288 |
+| 103 |  [mattermost](https://github.com/mattermost/mattermost) | Mattermost is an open source platform for secure collaboration across the entire software development lifecycle.. | mattermost | 39848 |
+| 104 |  [socket.io](https://github.com/socketio/socket.io) | Bidirectional and low-latency communication for every platform | socketio | 63293 |
 | 105 |  [puppeteer](https://github.com/puppeteer/puppeteer) | JavaScript API for Chrome and Firefox | puppeteer | 95963 |
-| 106 |  [asciiflow](https://github.com/lewish/asciiflow) | ASCIIFlow | lewish | 6055 |
+| 106 |  [asciiflow](https://github.com/lewish/asciiflow) | ASCIIFlow | lewish | 6060 |
 | 107 |  [wetty](https://github.com/butlerx/wetty) | Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better) | butlerx | 5495 |
 | 108 |  [hygieia](https://github.com/hygieia/hygieia) | CapitalOne  DevOps Dashboard | hygieia | 3800 |
 | 109 |  [grafana-tree-panel](https://github.com/pgillich/grafana-tree-panel) | Tree panel plugin for Grafana | pgillich | 6 |
-| 110 |  [dashboard-icons](https://github.com/homarr-labs/dashboard-icons) | 3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw. | homarr-labs | 9240 |
+| 110 |  [dashboard-icons](https://github.com/homarr-labs/dashboard-icons) | 3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw. | homarr-labs | 9245 |
 | 111 |  [dalvany-image-panel](https://github.com/Dalvany/dalvany-image-panel) | Image panel for Grafana | Dalvany | 21 |
 | 112 |  [datart](https://github.com/running-elephant/datart) | Datart is a next generation Data Visualization Open Platform | running-elephant | 2307 |
 | 113 |  [startup-page](https://github.com/timh-dev/startup-page) | A custom startup page for your browser. | timh-dev | 532 |
-| 114 |  [flame](https://github.com/pawelmalak/flame) | Flame is self-hosted startpage for your server. Easily manage your apps and bookmarks with built-in editors. | pawelmalak | 6698 |
+| 114 |  [flame](https://github.com/pawelmalak/flame) | Flame is self-hosted startpage for your server. Easily manage your apps and bookmarks with built-in editors. | pawelmalak | 6700 |
 | 115 |  [kubernate-examples](https://github.com/laurci/kubernate-examples) | Examples on how to use Kubernate | laurci | 5 |
-| 116 |  [code-server](https://github.com/coder/code-server) | VS Code in the browser | coder | 80067 |
-| 117 |  [forma](https://github.com/yldm-tech/forma) | Forma — survey and experience management, being rewritten in Go and TanStack | yldm-tech | 857 |
+| 116 |  [code-server](https://github.com/coder/code-server) | VS Code in the browser | coder | 80077 |
+| 117 |  [forma](https://github.com/yldm-tech/forma) | Forma — survey and experience management, being rewritten in Go and TanStack | yldm-tech | 858 |
 | 118 |  [wechaty](https://github.com/wechaty/wechaty) | Conversational RPA SDK for Chatbot Makers. Join our Discord: https://discord.gg/7q8NBZbQzt | wechaty | 23656 |
-| 119 |  [wg-easy](https://github.com/wg-easy/wg-easy) | The easiest way to run WireGuard VPN + Web-based Admin UI. | wg-easy | 27734 |
+| 119 |  [wg-easy](https://github.com/wg-easy/wg-easy) | The easiest way to run WireGuard VPN + Web-based Admin UI. | wg-easy | 27740 |
 | 120 |  [wayne](https://github.com/Qihoo360/wayne) | Kubernetes multi-cluster management and publishing platform | Qihoo360 | 3688 |
 | 121 |  [yaml-language-server](https://github.com/redhat-developer/yaml-language-server) | Language Server for YAML Files | redhat-developer | 1546 |
 | 122 |  [netdata-grafana-datasource-plugin](https://github.com/netdata/netdata-grafana-datasource-plugin) | Netdata Grafana Datasource Plugin | netdata | 51 |
 | 123 |  [permission-manager](https://github.com/sighupio/permission-manager) | Permission Manager is a project that brings sanity to Kubernetes RBAC and Users management, Web UI FTW | sighupio | 1377 |
-| 124 |  [beekeeper-studio](https://github.com/beekeeper-studio/beekeeper-studio) | Modern and easy to use database GUI &amp; SQL client for MySQL, Postgres, SQLite, SQL Server, ClickHouse, and more. Linux, MacOS, and Windows. | beekeeper-studio | 23980 |
+| 124 |  [beekeeper-studio](https://github.com/beekeeper-studio/beekeeper-studio) | Modern and easy to use database GUI &amp; SQL client for MySQL, Postgres, SQLite, SQL Server, ClickHouse, and more. Linux, MacOS, and Windows. | beekeeper-studio | 23981 |
 | 125 |  [k8s-env-injector](https://github.com/shopstic/k8s-env-injector) | A Kubernetes Admission Controller to inject node labels as environment variables for Pods. | shopstic | 2 |
 | 126 |  [dnsmasq-webgui](https://github.com/balucio/dnsmasq-webgui) | Simple web gui for dnsmasq | balucio | 45 |
 | 127 |  [actions-mdbook](https://github.com/peaceiris/actions-mdbook) | GitHub Actions for mdBook (rust-lang/mdBook) ⚡️ Setup mdBook quickly and build your site fast. Linux (Ubuntu), macOS, and Windows are supported. | peaceiris | 327 |
-| 128 |  [Trilium](https://github.com/TriliumNext/Trilium) | Build your personal knowledge base with Trilium Notes | TriliumNext | 39414 |
+| 128 |  [Trilium](https://github.com/TriliumNext/Trilium) | Build your personal knowledge base with Trilium Notes | TriliumNext | 39435 |
 | 129 |  [gitbook](https://github.com/GitbookIO/gitbook) | The open source frontend for GitBook doc sites | GitbookIO | 29126 |
 | 130 |  [honkit](https://github.com/honkit/honkit) | :book: HonKit is building beautiful books using Markdown - Fork of GitBook | honkit | 3537 |
 | 131 |  [apisix-dashboard](https://github.com/apache/apisix-dashboard) | Dashboard for Apache APISIX | apache | 1222 |
-| 132 |  [mermaid](https://github.com/mermaid-js/mermaid) | Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown | mermaid-js | 91416 |
+| 132 |  [mermaid](https://github.com/mermaid-js/mermaid) | Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown | mermaid-js | 91429 |
 | 133 |  [kui](https://github.com/kubernetes-retired/kui) | A hybrid command-line/UI development experience for cloud-native development | kubernetes-retired | 2889 |
 | 134 |  [fetch-gh-release-asset](https://github.com/dsaltares/fetch-gh-release-asset) | Github Action to download an asset from a Github release | dsaltares | 125 |
 | 135 |  [kstone-dashboard](https://github.com/kstone-io/kstone-dashboard) | Kstone Dashboard is a web-based UI for managing Kstone. It can help users to manage etcd based kstone and enjoy monitoring, inspection, visualization, backup and other features. | kstone-io | 19 |
-| 136 |  [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | Open-source, secure collaboration for defense and government. | RocketChat | 46562 |
+| 136 |  [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | Open-source, secure collaboration for defense and government. | RocketChat | 46566 |
 | 137 |  [neo4j-browser](https://github.com/neo4j/neo4j-browser) | Neo4j Browser is the general purpose user interface for working with Neo4j. Query, visualize, administrate and monitor the database. | neo4j | 828 |
 | 138 |  [examples](https://github.com/pulumi/examples) | Infrastructure, containers, and serverless apps to AWS, Azure, GCP, and Kubernetes... all deployed with Pulumi | pulumi | 2585 |
 | 139 |  [kconmon](https://github.com/Stono/kconmon) | A Kubernetes node connectivity monitoring tool | Stono | 287 |
 | 140 |  [proxy-chain](https://github.com/apify/proxy-chain) | TypeScript/Node.js implementation of a proxy server (think Squid) with support for SSL, HTTP/HTTPS, SOCKS5, authentication, and upstream proxy chaining. | apify | 1062 |
 | 141 |  [laf](https://github.com/labring/laf) | Laf is a vibrant cloud development platform that provides essential tools like cloud functions, databases, and storage solutions. It enables developers to quickly unleash their creativity and bring innovative ideas to life with ease. | labring | 7529 |
-| 142 |  [hub](https://github.com/artifacthub/hub) | Find, install and publish Cloud Native packages | artifacthub | 2124 |
-| 143 |  [rancher-desktop](https://github.com/rancher-sandbox/rancher-desktop) | Container Management and Kubernetes on the Desktop | rancher-sandbox | 7441 |
+| 142 |  [hub](https://github.com/artifacthub/hub) | Find, install and publish Cloud Native packages | artifacthub | 2125 |
+| 143 |  [rancher-desktop](https://github.com/rancher-sandbox/rancher-desktop) | Container Management and Kubernetes on the Desktop | rancher-sandbox | 7442 |
 | 144 |  [kuberhaus](https://github.com/stephenlacy/kuberhaus) | Kubernetes resource dashboard with node/pod layout and resource requests | stephenlacy | 56 |
 | 145 |  [validkube](https://github.com/komodorio/validkube) | ValidKube combines the best open-source tools to help ensure Kubernetes YAML best practices, hygiene &amp; security. | komodorio | 832 |
 | 146 |  [kubernate](https://github.com/laurci/kubernate) | Kubernetes+Generate = Kubernate❤️ | laurci | 117 |
-| 147 |  [autocomplete](https://github.com/withfig/autocomplete) | IDE-style autocomplete for your existing terminal &amp; shell | withfig | 25207 |
-| 148 |  [n8n](https://github.com/n8n-io/n8n) | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. | n8n-io | 213878 |
+| 147 |  [autocomplete](https://github.com/withfig/autocomplete) | IDE-style autocomplete for your existing terminal &amp; shell | withfig | 25208 |
+| 148 |  [n8n](https://github.com/n8n-io/n8n) | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. | n8n-io | 213961 |
 | 149 |  [yacd](https://github.com/haishanh/yacd) | Yet Another Clash Dashboard | haishanh | 4826 |
-| 150 |  [vercel](https://github.com/vercel/vercel) | Develop. Preview. Ship. | vercel | 16759 |
-| 151 |  [playwright](https://github.com/microsoft/playwright) | Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. | microsoft | 102343 |
+| 150 |  [vercel](https://github.com/vercel/vercel) | Develop. Preview. Ship. | vercel | 16763 |
+| 151 |  [playwright](https://github.com/microsoft/playwright) | Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. | microsoft | 102399 |
 | 152 |  [MQTT-Explorer](https://github.com/thomasnordquist/MQTT-Explorer) | An all-round MQTT client that provides a structured topic overview | thomasnordquist | 4123 |
-| 153 |  [gitpod](https://github.com/gitpod-io/gitpod) | The developer platform for on-demand cloud development environments to create software faster and more securely. | gitpod-io | 13804 |
-| 154 |  [MQTTX](https://github.com/emqx/MQTTX) | A Powerful and All-in-One MQTT 5.0 client toolbox for Desktop, CLI and WebSocket. | emqx | 5124 |
-| 155 |  [redis-commander](https://github.com/joeferner/redis-commander) | Redis management tool written in node.js | joeferner | 3999 |
-| 156 |  [helm-dashboard](https://github.com/komodorio/helm-dashboard) | The missing UI for Helm - visualize your releases | komodorio | 5872 |
-| 157 |  [signoz](https://github.com/SigNoz/signoz) | SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz Cloud) it helps you build more resilient apps. | SigNoz | 32833 |
-| 158 |  [tabler](https://github.com/tabler/tabler) | Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 6,500+ icons, dark mode, RTL. | tabler | 42242 |
-| 159 |  [jsonhero-web](https://github.com/triggerdotdev/jsonhero-web) | JSON Hero is an open-source, beautiful JSON explorer for the web that lets you browse, search and navigate your JSON files at speed. 🚀. Built with 💜 by the Trigger.dev team. | triggerdotdev | 10902 |
+| 153 |  [gitpod](https://github.com/gitpod-io/gitpod) | The developer platform for on-demand cloud development environments to create software faster and more securely. | gitpod-io | 13806 |
+| 154 |  [MQTTX](https://github.com/emqx/MQTTX) | A Powerful and All-in-One MQTT 5.0 client toolbox for Desktop, CLI and WebSocket. | emqx | 5125 |
+| 155 |  [redis-commander](https://github.com/joeferner/redis-commander) | Redis management tool written in node.js | joeferner | 4000 |
+| 156 |  [helm-dashboard](https://github.com/komodorio/helm-dashboard) | The missing UI for Helm - visualize your releases | komodorio | 5873 |
+| 157 |  [signoz](https://github.com/SigNoz/signoz) | SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz Cloud) it helps you build more resilient apps. | SigNoz | 32837 |
+| 158 |  [tabler](https://github.com/tabler/tabler) | Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 6,500+ icons, dark mode, RTL. | tabler | 42249 |
+| 159 |  [jsonhero-web](https://github.com/triggerdotdev/jsonhero-web) | JSON Hero is an open-source, beautiful JSON explorer for the web that lets you browse, search and navigate your JSON files at speed. 🚀. Built with 💜 by the Trigger.dev team. | triggerdotdev | 10901 |
 | 160 |  [actions-gh-pages](https://github.com/peaceiris/actions-gh-pages) | GitHub Actions for GitHub Pages 🚀 Deploy static files and publish your site easily. Static-Site-Generators-friendly. | peaceiris | 5379 |
 | 161 |  [monokle](https://github.com/kubeshop/monokle) | Monokle is a set of OSS tools designed to help create and maintain high-quality Kubernetes configurations throughout the application lifecycle | kubeshop | 2139 |
-| 162 |  [tabby](https://github.com/Eugeny/tabby) | A terminal for a more modern age | Eugeny | 75823 |
-| 163 |  [hoppscotch](https://github.com/hoppscotch/hoppscotch) | Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem &amp; Cloud • Web, Desktop &amp; CLI • Open-Source Alternative to Postman, Insomnia | hoppscotch | 81094 |
+| 162 |  [tabby](https://github.com/Eugeny/tabby) | A terminal for a more modern age | Eugeny | 75834 |
+| 163 |  [hoppscotch](https://github.com/hoppscotch/hoppscotch) | Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem &amp; Cloud • Web, Desktop &amp; CLI • Open-Source Alternative to Postman, Insomnia | hoppscotch | 81105 |
 | 164 |  [kdbxweb](https://github.com/keeweb/kdbxweb) | Web Kdbx library | keeweb | 459 |
 | 165 |  [multrin](https://github.com/sentialx/multrin) | Organize apps windows in tabs like in abandoned Windows Sets and more | sentialx | 2290 |
 | 166 |  [lesspass](https://github.com/lesspass/lesspass) | :key: stateless open source password manager | lesspass | 6099 |
-| 167 |  [Motrix](https://github.com/agalwood/Motrix) | A full-featured download manager. | agalwood | 59478 |
+| 167 |  [Motrix](https://github.com/agalwood/Motrix) | A full-featured download manager. | agalwood | 59539 |
 | 168 |  [log.io](https://github.com/NarrativeScience-old/log.io) | Real-time log monitoring in your browser | NarrativeScience-old | 4823 |
 | 169 |  [outline-apps](https://github.com/OutlineFoundation/outline-apps) | Outline Client and Manager. Outline Manager makes it easy to create your own VPN server. Outline Client lets you share access to your VPN with anyone in your network, giving them access to the free and open internet. | OutlineFoundation | 9305 |
 | 170 |  [novatec-grafana-discrete-panel](https://github.com/NovatecConsulting/novatec-grafana-discrete-panel) | Extended version of the Grafana Discrete Panel Plugin | NovatecConsulting | 9 |
-| 171 |  [redash](https://github.com/getredash/redash) | Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data. | getredash | 28920 |
-| 172 |  [portainer](https://github.com/portainer/portainer) | Making Docker and Kubernetes management easy. | portainer | 38981 |
+| 171 |  [redash](https://github.com/getredash/redash) | Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data. | getredash | 28923 |
+| 172 |  [portainer](https://github.com/portainer/portainer) | Making Docker and Kubernetes management easy. | portainer | 38988 |
 | 173 |  [grafana-zabbix](https://github.com/grafana/grafana-zabbix) | Zabbix plugin for Grafana | grafana | 2261 |
-| 174 |  [SwitchHosts](https://github.com/oldj/SwitchHosts) | Switch hosts quickly! | oldj | 27546 |
-| 175 |  [kibana](https://github.com/elastic/kibana) | Your window into all of your data | elastic | 21418 |
+| 174 |  [SwitchHosts](https://github.com/oldj/SwitchHosts) | Switch hosts quickly! | oldj | 27550 |
+| 175 |  [kibana](https://github.com/elastic/kibana) | Your window into all of your data | elastic | 21423 |
 | 176 |  [jqTree](https://github.com/mbraak/jqTree) | Tree widget for jQuery | mbraak | 1021 |
-| 177 |  [form2js](https://github.com/maxatwork/form2js) | Parse browser forms into structured JavaScript objects. Six adapters — React hooks, vanilla DOM, jQuery, FormData, and more. One coherent API. | maxatwork | 632 |
+| 177 |  [form2js](https://github.com/maxatwork/form2js) | Parse browser forms into structured JavaScript objects. Six adapters — React hooks, vanilla DOM, jQuery, FormData, and more. One coherent API. | maxatwork | 633 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -3984,19 +3984,19 @@
 | 1 |  [editorconfig-vim](https://github.com/editorconfig/editorconfig-vim) | EditorConfig plugin for Vim | editorconfig | 3165 |
 | 2 |  [vimrc](https://github.com/amix/vimrc) | The ultimate Vim configuration (vimrc) | amix | 31791 |
 | 3 |  [vim-helm](https://github.com/towolf/vim-helm) | vim syntax for helm templates (yaml + gotmpl + sprig + custom) | towolf | 242 |
-| 4 |  [vim-plug](https://github.com/junegunn/vim-plug) | :hibiscus: Minimalist Vim Plugin Manager | junegunn | 35791 |
+| 4 |  [vim-plug](https://github.com/junegunn/vim-plug) | :hibiscus: Minimalist Vim Plugin Manager | junegunn | 35790 |
 | 5 |  [spf13-vim](https://github.com/spf13/spf13-vim) | The ultimate vim distribution | spf13 | 15463 |
-| 6 |  [neovim](https://github.com/neovim/neovim) | Vim-fork focused on extensibility and usability | neovim | 104313 |
+| 6 |  [neovim](https://github.com/neovim/neovim) | Vim-fork focused on extensibility and usability | neovim | 104310 |
 | 7 |  [vim-polyglot](https://github.com/vim-polyglot/vim-polyglot) | A solid language pack for Vim. | vim-polyglot | 5704 |
 | 8 |  [ansible-vim](https://github.com/pearofducks/ansible-vim) | A vim plugin for syntax highlighting Ansible&#39;s common filetypes | pearofducks | 823 |
 | 9 |  [vim-addon-manager](https://github.com/MarcWeber/vim-addon-manager) | manage and install vim plugins (including their dependencies) in a sane way. If you have any trouble contact me. Usually I reply within 24 hours | MarcWeber | 666 |
 | 10 |  [vim-terraform](https://github.com/hashivim/vim-terraform) | basic vim/terraform integration | hashivim | 1107 |
 | 11 |  [fisa-vim-config](https://github.com/fisadev/fisa-vim-config) | my vim configuration (lot of python, autocompletition, fuzzy finder, debugger, ...) | fisadev | 1463 |
-| 12 |  [ale](https://github.com/dense-analysis/ale) | Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support | dense-analysis | 14033 |
+| 12 |  [ale](https://github.com/dense-analysis/ale) | Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support | dense-analysis | 14032 |
 | 13 |  [nerdtree](https://github.com/preservim/nerdtree) | A tree explorer plugin for vim. | preservim | 20090 |
 | 14 |  [Vundle.vim](https://github.com/VundleVim/Vundle.vim) | Vundle, the plug-in manager for Vim | VundleVim | 23891 |
-| 15 |  [vim-pathogen](https://github.com/tpope/vim-pathogen) | pathogen.vim: manage your runtimepath | tpope | 12100 |
-| 16 |  [vim-surround](https://github.com/tpope/vim-surround) | surround.vim: Delete/change/add parentheses/quotes/XML-tags/much more with ease | tpope | 14106 |
+| 15 |  [vim-pathogen](https://github.com/tpope/vim-pathogen) | pathogen.vim: manage your runtimepath | tpope | 12099 |
+| 16 |  [vim-surround](https://github.com/tpope/vim-surround) | surround.vim: Delete/change/add parentheses/quotes/XML-tags/much more with ease | tpope | 14107 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -4014,7 +4014,7 @@
 | 2 |  [Dockerfile.vim](https://github.com/ekalinin/Dockerfile.vim) | Vim syntax file &amp; snippets for Docker&#39;s Dockerfile | ekalinin | 705 |
 | 3 |  [nvim-ide](https://github.com/MashMB/nvim-ide) | Neovim as IDE in Docker container. | MashMB | 225 |
 | 4 |  [dotfiles](https://github.com/int32bit/dotfiles) | A set of vim, zsh, git, and tmux configuration files. | int32bit | 712 |
-| 5 |  [salt-vim](https://github.com/vmware-archive/salt-vim) | Vim files for editing Salt files | vmware-archive | 247 |
+| 5 |  [salt-vim](https://github.com/vmware-archive/salt-vim) | Vim files for editing Salt files | vmware-archive | 246 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -4030,10 +4030,10 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [DBAPI](https://github.com/freakchick/DBAPI) | Build rest API with SQL in one minute | freakchick | 803 |
-| 2 |  [it-tools](https://github.com/CorentinTh/it-tools) | Collection of handy online tools for developers, with great UX. | CorentinTh | 41484 |
+| 2 |  [it-tools](https://github.com/CorentinTh/it-tools) | Collection of handy online tools for developers, with great UX. | CorentinTh | 41490 |
 | 3 |  [TenSunS](https://github.com/starsliao/TenSunS) | 🦄后羿 - TenSunS(原ConsulManager)：基于Consul的运维平台：更优雅的Consul管理UI&amp;多云与自建ECS/MySQL/Redis同步Prometheus/JumpServer&amp;ECS/MySQL/Redis云监控指标采集&amp;Blackbox站点监控维护&amp;漏洞通知/资源到期余额告警&amp;各类资源Grafana看板展示 | starsliao | 1647 |
 | 4 |  [homer](https://github.com/homer-dashboard/homer) | A very simple static homepage for your server. | homer-dashboard | 11789 |
-| 5 |  [flatnotes](https://github.com/dullage/flatnotes) | A self-hosted, database-less note taking web app that utilises a flat folder of markdown files for storage. | dullage | 3296 |
+| 5 |  [flatnotes](https://github.com/dullage/flatnotes) | A self-hosted, database-less note taking web app that utilises a flat folder of markdown files for storage. | dullage | 3295 |
 | 6 |  [kafka-console-ui](https://github.com/xxd763795151/kafka-console-ui) | 一款快捷易用的轻量级kafka可视化管理平台 | xxd763795151 | 606 |
 | 7 |  [Yacht](https://github.com/Yacht-sh/Yacht) | A web interface for managing docker containers with an emphasis on templating to provide 1 click deployments. Think of it like a decentralized app store for servers that anyone can make packages for. | Yacht-sh | 3873 |
 | 8 |  [wolf](https://github.com/iGeeky/wolf) | Wolf is an authentication and authorization system based on Role-Based Access Control (RBAC) for http applications or http restful apis.  Wolf是一个基于角色访问控制（RBAC）的认证和授权系统，适用于http应用或http restful api | iGeeky | 484 |
@@ -4041,8 +4041,8 @@
 | 10 |  [alerta-webui](https://github.com/alerta/alerta-webui) | Alerta Web UI 7.0 | alerta | 126 |
 | 11 |  [etcd-manage-ui](https://github.com/etcd-manage/etcd-manage-ui) | etcd-manage web ui | etcd-manage | 80 |
 | 12 |  [etcdmanager](https://github.com/gtamas/etcdmanager) | A cross-platform GUI and ETCD client | gtamas | 521 |
-| 13 |  [dashy](https://github.com/lissy93/dashy) | 🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more! | lissy93 | 27199 |
-| 14 |  [statping](https://github.com/statping/statping) | Status Page for monitoring your websites and applications with beautiful graphs, analytics, and plugins. Run on any type of environment. | statping | 7295 |
+| 13 |  [dashy](https://github.com/lissy93/dashy) | 🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more! | lissy93 | 27205 |
+| 14 |  [statping](https://github.com/statping/statping) | Status Page for monitoring your websites and applications with beautiful graphs, analytics, and plugins. Run on any type of environment. | statping | 7294 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -4052,7 +4052,7 @@
 | 1 |  [home-ops](https://github.com/bjw-s-labs/home-ops) | My home or for-home infrastructure written as code, adhering to GitOps practices. Mirror of https://git.bjw-s.dev/bjw-s/home-ops | bjw-s-labs | 875 |
 | 2 |  [k8ssandra](https://github.com/k8ssandra/k8ssandra) | K8ssandra is an open-source distribution of Apache Cassandra for Kubernetes including API services and operational tooling. | k8ssandra | 463 |
 | 3 |  [RHEL7-CIS](https://github.com/ansible-lockdown/RHEL7-CIS) | Automated CIS Benchmark Compliance Remediation for RHEL 7 with Ansible | ansible-lockdown | 487 |
-| 4 |  [k3s-ansible](https://github.com/k3s-io/k3s-ansible) |  | k3s-io | 2903 |
+| 4 |  [k3s-ansible](https://github.com/k3s-io/k3s-ansible) |  | k3s-io | 2902 |
 
 **[⬆ Back to Index](#-contents)**
 
